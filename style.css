@@ -1,0 +1,84 @@
+:root{
+  --bg:#14161a; --panel:#1b1e23; --panel2:#22262c; --line:#2c3138; --text:#e6e8eb; --muted:#8b939e;
+  --accent:#d8a441; --accent2:#f0c46a; --ok:#6fbf73;
+  --r:10px; --font:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--text);font:14px/1.45 var(--font)}
+a{color:var(--accent2)}
+.hidden{display:none!important}
+
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 24px;border-bottom:1px solid var(--line);background:var(--panel);position:sticky;top:0;z-index:5}
+.brand{display:flex;align-items:center;gap:12px}
+.logo{width:36px;height:36px;background:url(icons/mods/numismatics.webp) center/contain no-repeat;image-rendering:pixelated}
+h1{font-size:18px;margin:0;letter-spacing:.2px}
+.sub{margin:0;color:var(--muted);font-size:12px}
+.tabs{display:flex;gap:4px}
+.tabs a{color:var(--muted);text-decoration:none;padding:7px 14px;border-radius:8px}
+.tabs a.active,.tabs a:hover{color:var(--text);background:var(--panel2)}
+
+main{max-width:1400px;margin:0 auto;padding:18px 24px}
+.page{display:flex;gap:18px;align-items:flex-start}
+#page-coins{flex-direction:column}
+
+.side{width:260px;flex:none;background:var(--panel);border:1px solid var(--line);border-radius:var(--r);position:sticky;top:84px;max-height:calc(100vh - 104px);display:flex;flex-direction:column}
+.side-head{padding:10px 14px;color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.6px;border-bottom:1px solid var(--line)}
+.mods{list-style:none;margin:0;padding:6px;overflow:auto}
+.mods li{display:flex;align-items:center;gap:9px;padding:6px 8px;border-radius:7px;cursor:pointer;user-select:none}
+.mods li:hover{background:var(--panel2)}
+.mods li.on{background:#2d2a20;color:var(--accent2)}
+.mods li .n{margin-left:auto;color:var(--muted);font-size:12px}
+.mods li.sep{height:1px;background:var(--line);padding:0;margin:6px 4px;cursor:default}
+.mico{width:22px;height:22px;flex:none;background-size:contain;background-repeat:no-repeat;background-position:center;image-rendering:pixelated;border-radius:4px}
+.mico.all{background:var(--panel2);display:grid;place-items:center;font-size:12px;color:var(--muted)}
+
+.content{flex:1;min-width:0}
+.controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px}
+input,select{background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:8px 10px;font:inherit}
+input:focus,select:focus{outline:none;border-color:var(--accent)}
+#q{flex:1;min-width:220px}
+.qty,.chk{color:var(--muted);display:flex;align-items:center;gap:6px}
+.status{color:var(--muted);margin:6px 0 10px;font-size:13px}
+.status.err{color:#e57373}
+
+.list{display:flex;flex-direction:column;gap:4px}
+.row{display:grid;grid-template-columns:40px 1fr auto;gap:12px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:8px 12px}
+.row:hover{border-color:#3a4049}
+.ico{width:40px;height:40px;background-repeat:no-repeat;image-rendering:auto}
+.ico.none{background:var(--panel2);border-radius:6px;opacity:.6;background-size:24px;background-position:center;image-rendering:pixelated}
+.name{min-width:0}
+.name b{display:block;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{color:var(--muted);font-size:12px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.meta .mtag{display:inline-flex;align-items:center;gap:5px}
+.meta .mtag i{width:14px;height:14px;background-size:contain;background-repeat:no-repeat;image-rendering:pixelated}
+.meta code{font-size:11px;color:#6d7580}
+.price{text-align:right;white-space:nowrap}
+.price .main{font-size:15px;font-weight:600;color:var(--accent2)}
+.price .main small{color:var(--muted);font-weight:400;font-size:12px}
+.price .na{color:var(--muted);font-size:12px}
+.coinsrow{display:flex;gap:6px;justify-content:flex-end;margin-top:3px}
+.coin{display:inline-flex;align-items:center;gap:3px;background:var(--panel2);border-radius:6px;padding:1px 6px 1px 3px;font-size:12px}
+.coin i{width:18px;height:18px;display:inline-block;background-repeat:no-repeat}
+.more{text-align:center;color:var(--muted);padding:14px}
+
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:16px 20px;width:100%}
+.card h2{margin:0 0 8px;font-size:16px}
+table.coins{border-collapse:collapse;margin-top:8px}
+table.coins td,table.coins th{padding:7px 14px;border-bottom:1px solid var(--line);text-align:left}
+table.coins th{color:var(--muted);font-weight:500;font-size:12px}
+table.coins i{width:28px;height:28px;display:inline-block;vertical-align:middle;background-repeat:no-repeat}
+.calc{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.calc label{display:flex;gap:8px;align-items:center;color:var(--muted)}
+.calc-out{display:flex;gap:6px;flex-wrap:wrap}
+
+.foot{color:var(--muted);font-size:12px;text-align:center;padding:24px}
+
+@media (max-width:860px){
+  .page{flex-direction:column}
+  .side{width:100%;position:static;max-height:220px}
+  main{padding:12px}
+  .top{padding:10px 12px}
+  .row{grid-template-columns:36px 1fr;}
+  .price{grid-column:1/-1;text-align:left}
+  .coinsrow{justify-content:flex-start}
+}

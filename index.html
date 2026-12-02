@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>States &amp; Nations — экономика</title>
+<meta name="description" content="Цены всех предметов сборки States & Nations в шестерёнках и монетах Create: Numismatics">
+<link rel="icon" href="icons/mods/numismatics.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <span class="logo" aria-hidden="true"></span>
+    <div>
+      <h1>States &amp; Nations</h1>
+      <p class="sub">Вики по экономике · цены в монетах Create: Numismatics</p>
+    </div>
+  </div>
+  <nav class="tabs">
+    <a href="#/" data-page="prices" class="active">Цены</a>
+    <a href="#/coins" data-page="coins">Монеты</a>
+  </nav>
+</header>
+
+<main>
+  <!-- ЦЕНЫ -->
+  <section id="page-prices" class="page">
+    <aside class="side">
+      <div class="side-head">Моды</div>
+      <ul id="mods" class="mods"></ul>
+    </aside>
+
+    <div class="content">
+      <div class="controls">
+        <input id="q" type="search" placeholder="Поиск: название, англ. название или ID" autocomplete="off">
+        <select id="cat" aria-label="Категория"><option value="">Все категории</option></select>
+        <select id="sort" aria-label="Сортировка">
+          <option value="name">По названию: А → Я</option>
+          <option value="name-desc">По названию: Я → А</option>
+          <option value="price-asc">Сначала дешёвые</option>
+          <option value="price-desc">Сначала дорогие</option>
+          <option value="mod">По моду</option>
+        </select>
+        <label class="qty">Кол-во
+          <select id="qty"><option>1</option><option>16</option><option>64</option></select>
+        </label>
+        <label class="chk"><input id="priced" type="checkbox" checked> только с ценой</label>
+      </div>
+      <div id="status" class="status">Загружаю цены из таблицы…</div>
+      <div id="list" class="list"></div>
+      <div id="more" class="more"></div>
+    </div>
+  </section>
+
+  <!-- МОНЕТЫ -->
+  <section id="page-coins" class="page hidden">
+    <div class="card">
+      <h2>Номиналы Create: Numismatics</h2>
+      <p>Все цены на сайте указаны в <b>шестерёнках</b>. Рядом — та же сумма, разложенная по монетам.</p>
+      <table class="coins" id="coin-table"></table>
+    </div>
+    <div class="card">
+      <h2>Калькулятор</h2>
+      <div class="calc">
+        <label>Сумма в шестерёнках <input id="calc-in" type="number" min="0" step="any" value="10"></label>
+        <div id="calc-out" class="calc-out"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  Цены берутся напрямую из Google-таблицы — правки в ней появляются здесь сами после обновления страницы.
+  <span id="src"></span>
+</footer>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
