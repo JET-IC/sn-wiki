@@ -2,8 +2,8 @@
 window.SN_CONFIG = {
   // ID Google-таблицы с ценами (из ссылки docs.google.com/spreadsheets/d/<ID>/edit)
   sheetId: '184ogb4yG3kRrU-e7Ou9mYoMsIsYQ8WyMzLSy9ChZLas',
-  // Имя листа с ценами
-  sheetName: 'Цены',
+  // Номер листа «Цены» (число после gid= в адресе таблицы, когда открыт этот лист)
+  sheetGid: '276184221',
   // Запасной файл, если таблица недоступна (снимок цен в репозитории)
   fallbackCsv: 'data/prices.csv',
   // Название мода, который считается «оригинальным» Майнкрафтом

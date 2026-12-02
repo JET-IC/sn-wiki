@@ -59,7 +59,7 @@ function toRows(table) {
 }
 
 async function loadData() {
-  const url = `https://docs.google.com/spreadsheets/d/${C.sheetId}/gviz/tq?tqx=out:csv&sheet=${encodeURIComponent(C.sheetName)}&_=${Date.now()}`;
+  const url = `https://docs.google.com/spreadsheets/d/${C.sheetId}/export?format=csv&gid=${C.sheetGid}`;
   try {
     const r = await fetch(url, { cache: 'no-store' });
     if (!r.ok) throw new Error(r.status);
