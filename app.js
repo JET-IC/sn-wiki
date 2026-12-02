@@ -65,7 +65,6 @@ async function loadData() {
     if (!r.ok) throw new Error(r.status);
     const t = await r.text();
     if (t.trimStart().startsWith('<')) throw new Error('таблица закрыта');
-    $('#src').innerHTML = ` Источник: <a href="https://docs.google.com/spreadsheets/d/${C.sheetId}/edit" target="_blank" rel="noopener">Google-таблица</a>.`;
     return toRows(parseCSV(t));
   } catch (e) {
     console.warn('Sheet failed, using fallback', e);
