@@ -4,7 +4,7 @@
 Акациевая древесина,Minecraft,Блоки,0.06,0.96,Базовая цена (сырьё/добыча),Acacia Wood,minecraft:acacia_wood
 Акациевая кнопка,Minecraft,Блоки,0.0182,0.29,Рецепт: minecraft:crafting_shapeless,Acacia Button,minecraft:acacia_button
 Акациевая плита,Minecraft,Блоки,0.0091,0.15,Рецепт: minecraft:crafting_shaped,Acacia Slab,minecraft:acacia_slab
-Акациевая подвесная табличка,Minecraft,Блоки,0.3752,6.0,Рецепт: minecraft:crafting_shaped,Acacia Hanging Sign,minecraft:acacia_hanging_sign
+Акациевая подвесная табличка,Minecraft,Блоки,0.3752,6,Рецепт: minecraft:crafting_shaped,Acacia Hanging Sign,minecraft:acacia_hanging_sign
 Акациевая табличка,Minecraft,Блоки,0.04,0.64,Рецепт: minecraft:crafting_shaped,Acacia Sign,minecraft:acacia_sign
 Акациевое бревно,Minecraft,Блоки,0.06,0.96,Базовая цена (сырьё/добыча),Acacia Log,minecraft:acacia_log
 Акациевые ворота,Minecraft,Блоки,0.0803,1.28,Рецепт: minecraft:crafting_shaped,Acacia Fence Gate,minecraft:acacia_fence_gate
@@ -16,7 +16,7 @@
 Активирующие рельсы,Minecraft,Блоки,1.14,18.24,Рецепт: minecraft:crafting_shaped,Activator Rail,minecraft:activator_rail
 Алмазная руда,Minecraft,Блоки,14.4,230.4,Базовая цена (сырьё/добыча),Diamond Ore,minecraft:diamond_ore
 Алмазный блок,Minecraft,Блоки,118.8,1900.8,Рецепт: minecraft:crafting_shaped,Block of Diamond,minecraft:diamond_block
-Аметистовая друза,Minecraft,Блоки,0.5,8.0,Базовая цена (сырьё/добыча),Amethyst Cluster,minecraft:amethyst_cluster
+Аметистовая друза,Minecraft,Блоки,0.5,8,Базовая цена (сырьё/добыча),Amethyst Cluster,minecraft:amethyst_cluster
 Аметистовый блок,Minecraft,Блоки,1.32,21.12,Рецепт: minecraft:crafting_shaped,Block of Amethyst,minecraft:amethyst_block
 Андезит,Minecraft,Блоки,0.01,0.16,Базовая цена (сырьё/добыча),Andesite,minecraft:andesite
 Андезитовая ограда,Minecraft,Блоки,0.01,0.16,Рецепт: minecraft:stonecutting,Andesite Wall,minecraft:andesite_wall
@@ -27,7 +27,7 @@
 Багровая кнопка,Minecraft,Блоки,0.0182,0.29,Рецепт: minecraft:crafting_shapeless,Crimson Button,minecraft:crimson_button
 Багровая ножка,Minecraft,Блоки,0.06,0.96,Базовая цена (сырьё/добыча),Crimson Stem,minecraft:crimson_stem
 Багровая плита,Minecraft,Блоки,0.0091,0.15,Рецепт: minecraft:crafting_shaped,Crimson Slab,minecraft:crimson_slab
-Багровая подвесная табличка,Minecraft,Блоки,0.3752,6.0,Рецепт: minecraft:crafting_shaped,Crimson Hanging Sign,minecraft:crimson_hanging_sign
+Багровая подвесная табличка,Minecraft,Блоки,0.3752,6,Рецепт: minecraft:crafting_shaped,Crimson Hanging Sign,minecraft:crimson_hanging_sign
 Багровая табличка,Minecraft,Блоки,0.04,0.64,Рецепт: minecraft:crafting_shaped,Crimson Sign,minecraft:crimson_sign
 Багровые ворота,Minecraft,Блоки,0.0803,1.28,Рецепт: minecraft:crafting_shaped,Crimson Fence Gate,minecraft:crimson_fence_gate
 Багровые гифы,Minecraft,Блоки,0.06,0.96,Базовая цена (сырьё/добыча),Crimson Hyphae,minecraft:crimson_hyphae
@@ -67,7 +67,7 @@
 Берёзовая древесина,Minecraft,Блоки,0.06,0.96,Базовая цена (сырьё/добыча),Birch Wood,minecraft:birch_wood
 Берёзовая кнопка,Minecraft,Блоки,0.0182,0.29,Рецепт: minecraft:crafting_shapeless,Birch Button,minecraft:birch_button
 Берёзовая плита,Minecraft,Блоки,0.0091,0.15,Рецепт: minecraft:crafting_shaped,Birch Slab,minecraft:birch_slab
-Берёзовая подвесная табличка,Minecraft,Блоки,0.3752,6.0,Рецепт: minecraft:crafting_shaped,Birch Hanging Sign,minecraft:birch_hanging_sign
+Берёзовая подвесная табличка,Minecraft,Блоки,0.3752,6,Рецепт: minecraft:crafting_shaped,Birch Hanging Sign,minecraft:birch_hanging_sign
 Берёзовая табличка,Minecraft,Блоки,0.04,0.64,Рецепт: minecraft:crafting_shaped,Birch Sign,minecraft:birch_sign
 Берёзовое бревно,Minecraft,Блоки,0.06,0.96,Базовая цена (сырьё/добыча),Birch Log,minecraft:birch_log
 Берёзовые ворота,Minecraft,Блоки,0.0803,1.28,Рецепт: minecraft:crafting_shaped,Birch Fence Gate,minecraft:birch_fence_gate
@@ -128,7 +128,7 @@
 Вишнёвая древесина,Minecraft,Блоки,0.06,0.96,Базовая цена (сырьё/добыча),Cherry Wood,minecraft:cherry_wood
 Вишнёвая кнопка,Minecraft,Блоки,0.0182,0.29,Рецепт: minecraft:crafting_shapeless,Cherry Button,minecraft:cherry_button
 Вишнёвая плита,Minecraft,Блоки,0.0091,0.15,Рецепт: minecraft:crafting_shaped,Cherry Slab,minecraft:cherry_slab
-Вишнёвая подвесная табличка,Minecraft,Блоки,0.3752,6.0,Рецепт: minecraft:crafting_shaped,Cherry Hanging Sign,minecraft:cherry_hanging_sign
+Вишнёвая подвесная табличка,Minecraft,Блоки,0.3752,6,Рецепт: minecraft:crafting_shaped,Cherry Hanging Sign,minecraft:cherry_hanging_sign
 Вишнёвая табличка,Minecraft,Блоки,0.04,0.64,Рецепт: minecraft:crafting_shaped,Cherry Sign,minecraft:cherry_sign
 Вишнёвое бревно,Minecraft,Блоки,0.06,0.96,Базовая цена (сырьё/добыча),Cherry Log,minecraft:cherry_log
 Вишнёвые ворота,Minecraft,Блоки,0.0803,1.28,Рецепт: minecraft:crafting_shaped,Cherry Fence Gate,minecraft:cherry_fence_gate
@@ -239,7 +239,7 @@
 Дубовая древесина,Minecraft,Блоки,0.06,0.96,Базовая цена (сырьё/добыча),Oak Wood,minecraft:oak_wood
 Дубовая кнопка,Minecraft,Блоки,0.0182,0.29,Рецепт: minecraft:crafting_shapeless,Oak Button,minecraft:oak_button
 Дубовая плита,Minecraft,Блоки,0.0091,0.15,Рецепт: minecraft:crafting_shaped,Oak Slab,minecraft:oak_slab
-Дубовая подвесная табличка,Minecraft,Блоки,0.3752,6.0,Рецепт: minecraft:crafting_shaped,Oak Hanging Sign,minecraft:oak_hanging_sign
+Дубовая подвесная табличка,Minecraft,Блоки,0.3752,6,Рецепт: minecraft:crafting_shaped,Oak Hanging Sign,minecraft:oak_hanging_sign
 Дубовая табличка,Minecraft,Блоки,0.04,0.64,Рецепт: minecraft:crafting_shaped,Oak Sign,minecraft:oak_sign
 Дубовое бревно,Minecraft,Блоки,0.06,0.96,Базовая цена (сырьё/добыча),Oak Log,minecraft:oak_log
 Дубовые ворота,Minecraft,Блоки,0.0803,1.28,Рецепт: minecraft:crafting_shaped,Oak Fence Gate,minecraft:oak_fence_gate
@@ -253,7 +253,7 @@
 Еловая древесина,Minecraft,Блоки,0.06,0.96,Базовая цена (сырьё/добыча),Spruce Wood,minecraft:spruce_wood
 Еловая кнопка,Minecraft,Блоки,0.0182,0.29,Рецепт: minecraft:crafting_shapeless,Spruce Button,minecraft:spruce_button
 Еловая плита,Minecraft,Блоки,0.0091,0.15,Рецепт: minecraft:crafting_shaped,Spruce Slab,minecraft:spruce_slab
-Еловая подвесная табличка,Minecraft,Блоки,0.3752,6.0,Рецепт: minecraft:crafting_shaped,Spruce Hanging Sign,minecraft:spruce_hanging_sign
+Еловая подвесная табличка,Minecraft,Блоки,0.3752,6,Рецепт: minecraft:crafting_shaped,Spruce Hanging Sign,minecraft:spruce_hanging_sign
 Еловая табличка,Minecraft,Блоки,0.04,0.64,Рецепт: minecraft:crafting_shaped,Spruce Sign,minecraft:spruce_sign
 Еловое бревно,Minecraft,Блоки,0.06,0.96,Базовая цена (сырьё/добыча),Spruce Log,minecraft:spruce_log
 Еловые ворота,Minecraft,Блоки,0.0803,1.28,Рецепт: minecraft:crafting_shaped,Spruce Fence Gate,minecraft:spruce_fence_gate
@@ -299,15 +299,15 @@
 Зелёный шалкеровый ящик,Minecraft,Блоки,17.84,285.44,Правило: как другой цвет + краситель,Green Shulker Box,minecraft:green_shulker_box
 Земля,Minecraft,Блоки,0.005,0.08,Базовая цена (сырьё/добыча),Dirt,minecraft:dirt
 Золотая руда,Minecraft,Блоки,2.79,44.64,Базовая цена (сырьё/добыча),Gold Ore,minecraft:gold_ore
-Золотой блок,Minecraft,Блоки,24.75,396.0,Рецепт: minecraft:crafting_shaped,Block of Gold,minecraft:gold_block
-Золочёный чернит,Minecraft,Блоки,1.5,24.0,Базовая цена (сырьё/добыча),Gilded Blackstone,minecraft:gilded_blackstone
+Золотой блок,Minecraft,Блоки,24.75,396,Рецепт: minecraft:crafting_shaped,Block of Gold,minecraft:gold_block
+Золочёный чернит,Minecraft,Блоки,1.5,24,Базовая цена (сырьё/добыча),Gilded Blackstone,minecraft:gilded_blackstone
 Изумрудная руда,Minecraft,Блоки,7.2,115.2,Базовая цена (сырьё/добыча),Emerald Ore,minecraft:emerald_ore
 Изумрудный блок,Minecraft,Блоки,59.4,950.4,Рецепт: minecraft:crafting_shaped,Block of Emerald,minecraft:emerald_block
 Искажённая дверь,Minecraft,Блоки,0.0363,0.58,Рецепт: minecraft:crafting_shaped,Warped Door,minecraft:warped_door
 Искажённая кнопка,Minecraft,Блоки,0.0182,0.29,Рецепт: minecraft:crafting_shapeless,Warped Button,minecraft:warped_button
 Искажённая ножка,Minecraft,Блоки,0.06,0.96,Базовая цена (сырьё/добыча),Warped Stem,minecraft:warped_stem
 Искажённая плита,Minecraft,Блоки,0.0091,0.15,Рецепт: minecraft:crafting_shaped,Warped Slab,minecraft:warped_slab
-Искажённая подвесная табличка,Minecraft,Блоки,0.3752,6.0,Рецепт: minecraft:crafting_shaped,Warped Hanging Sign,minecraft:warped_hanging_sign
+Искажённая подвесная табличка,Minecraft,Блоки,0.3752,6,Рецепт: minecraft:crafting_shaped,Warped Hanging Sign,minecraft:warped_hanging_sign
 Искажённая табличка,Minecraft,Блоки,0.04,0.64,Рецепт: minecraft:crafting_shaped,Warped Sign,minecraft:warped_sign
 Искажённые ворота,Minecraft,Блоки,0.0803,1.28,Рецепт: minecraft:crafting_shaped,Warped Fence Gate,minecraft:warped_fence_gate
 Искажённые гифы,Minecraft,Блоки,0.06,0.96,Базовая цена (сырьё/добыча),Warped Hyphae,minecraft:warped_hyphae
@@ -405,7 +405,7 @@
 Лук-батун,Minecraft,Блоки,0.02,0.32,Базовая цена (сырьё/добыча),Allium,minecraft:allium
 Люк из джунглевого дерева,Minecraft,Блоки,0.0545,0.87,Рецепт: minecraft:crafting_shaped,Jungle Trapdoor,minecraft:jungle_trapdoor
 Люк из тёмного дуба,Minecraft,Блоки,0.0545,0.87,Рецепт: minecraft:crafting_shaped,Dark Oak Trapdoor,minecraft:dark_oak_trapdoor
-Лягушачья икра,Minecraft,Блоки,0.5,8.0,Базовая цена (сырьё/добыча),Frogspawn,minecraft:frogspawn
+Лягушачья икра,Minecraft,Блоки,0.5,8,Базовая цена (сырьё/добыча),Frogspawn,minecraft:frogspawn
 Лёд,Minecraft,Блоки,0.03,0.48,Базовая цена (сырьё/добыча),Ice,minecraft:ice
 Магма,Minecraft,Блоки,0.05,0.8,Базовая цена (сырьё/добыча),Magma Block,minecraft:magma_block
 Магнетит,Minecraft,Блоки,205.71,3291.36,Рецепт: minecraft:crafting_shaped,Lodestone,minecraft:lodestone
@@ -417,7 +417,7 @@
 Мангровая древесина,Minecraft,Блоки,0.06,0.96,Базовая цена (сырьё/добыча),Mangrove Wood,minecraft:mangrove_wood
 Мангровая кнопка,Minecraft,Блоки,0.0182,0.29,Рецепт: minecraft:crafting_shapeless,Mangrove Button,minecraft:mangrove_button
 Мангровая плита,Minecraft,Блоки,0.0091,0.15,Рецепт: minecraft:crafting_shaped,Mangrove Slab,minecraft:mangrove_slab
-Мангровая подвесная табличка,Minecraft,Блоки,0.3752,6.0,Рецепт: minecraft:crafting_shaped,Mangrove Hanging Sign,minecraft:mangrove_hanging_sign
+Мангровая подвесная табличка,Minecraft,Блоки,0.3752,6,Рецепт: minecraft:crafting_shaped,Mangrove Hanging Sign,minecraft:mangrove_hanging_sign
 Мангровая табличка,Minecraft,Блоки,0.04,0.64,Рецепт: minecraft:crafting_shaped,Mangrove Sign,minecraft:mangrove_sign
 Мангровое бревно,Minecraft,Блоки,0.06,0.96,Базовая цена (сырьё/добыча),Mangrove Log,minecraft:mangrove_log
 Мангровые ворота,Minecraft,Блоки,0.0803,1.28,Рецепт: minecraft:crafting_shaped,Mangrove Fence Gate,minecraft:mangrove_fence_gate
@@ -467,7 +467,7 @@
 Низкая трава,Minecraft,Блоки,0.002,0.03,Базовая цена (сырьё/добыча),Short Grass,minecraft:short_grass
 Ножка гриба,Minecraft,Блоки,0.03,0.48,Базовая цена (сырьё/добыча),Mushroom Stem,minecraft:mushroom_stem
 Нотный блок,Minecraft,Блоки,0.3102,4.96,Рецепт: minecraft:crafting_shaped,Note Block,minecraft:note_block
-Обсидиан,Minecraft,Блоки,0.5,8.0,Базовая цена (сырьё/добыча),Obsidian,minecraft:obsidian
+Обсидиан,Minecraft,Блоки,0.5,8,Базовая цена (сырьё/добыча),Obsidian,minecraft:obsidian
 Обтёсанная акациевая древесина,Minecraft,Блоки,0.06,0.96,Базовая цена (сырьё/добыча),Stripped Acacia Wood,minecraft:stripped_acacia_wood
 Обтёсанная берёзовая древесина,Minecraft,Блоки,0.06,0.96,Базовая цена (сырьё/добыча),Stripped Birch Wood,minecraft:stripped_birch_wood
 Обтёсанная вишнёвая древесина,Minecraft,Блоки,0.06,0.96,Базовая цена (сырьё/добыча),Stripped Cherry Wood,minecraft:stripped_cherry_wood
@@ -573,8 +573,8 @@
 Плотная грязь,Minecraft,Блоки,0.0115,0.18,Рецепт: dndesires:sanding,Packed Mud,minecraft:packed_mud
 Плотный лёд,Minecraft,Блоки,0.0345,0.55,Рецепт: dndesires:freezing,Packed Ice,minecraft:packed_ice
 Повреждённая наковальня,Minecraft,Блоки,20,320,Базовая цена (сырьё/добыча),Chipped Anvil,minecraft:chipped_anvil
-Подвесная табличка из джунглевого дерева,Minecraft,Блоки,0.3752,6.0,Рецепт: minecraft:crafting_shaped,Jungle Hanging Sign,minecraft:jungle_hanging_sign
-Подвесная табличка из тёмного дуба,Minecraft,Блоки,0.3752,6.0,Рецепт: minecraft:crafting_shaped,Dark Oak Hanging Sign,minecraft:dark_oak_hanging_sign
+Подвесная табличка из джунглевого дерева,Minecraft,Блоки,0.3752,6,Рецепт: minecraft:crafting_shaped,Jungle Hanging Sign,minecraft:jungle_hanging_sign
+Подвесная табличка из тёмного дуба,Minecraft,Блоки,0.3752,6,Рецепт: minecraft:crafting_shaped,Dark Oak Hanging Sign,minecraft:dark_oak_hanging_sign
 Подзол,Minecraft,Блоки,0.01,0.16,Базовая цена (сырьё/добыча),Podzol,minecraft:podzol
 Подмостки,Minecraft,Блоки,0.0128,0.2,Рецепт: minecraft:crafting_shaped,Scaffolding,minecraft:scaffolding
 Подозрительный гравий,Minecraft,Блоки,0.0115,0.18,Рецепт: supplementaries:sus_crafting,Suspicious Gravel,minecraft:suspicious_gravel
@@ -853,12 +853,12 @@
 Железные ботинки,Minecraft,Броня,4.4,70.4,Рецепт: minecraft:crafting_shaped,Iron Boots,minecraft:iron_boots
 Железные поножи,Minecraft,Броня,7.7,123.2,Рецепт: minecraft:crafting_shaped,Iron Leggings,minecraft:iron_leggings
 Железный нагрудник,Minecraft,Броня,8.8,140.8,Рецепт: minecraft:crafting_shaped,Iron Chestplate,minecraft:iron_chestplate
-Железный шлем,Minecraft,Броня,5.5,88.0,Рецепт: minecraft:crafting_shaped,Iron Helmet,minecraft:iron_helmet
+Железный шлем,Minecraft,Броня,5.5,88,Рецепт: minecraft:crafting_shaped,Iron Helmet,minecraft:iron_helmet
 Золотая конская броня,Minecraft,Броня,8,128,Базовая цена (сырьё/добыча),Golden Horse Armor,minecraft:golden_horse_armor
 Золотой нагрудник,Minecraft,Броня,22,352,Рецепт: minecraft:crafting_shaped,Golden Chestplate,minecraft:golden_chestplate
-Золотой шлем,Minecraft,Броня,13.75,220.0,Рецепт: minecraft:crafting_shaped,Golden Helmet,minecraft:golden_helmet
+Золотой шлем,Minecraft,Броня,13.75,220,Рецепт: minecraft:crafting_shaped,Golden Helmet,minecraft:golden_helmet
 Золотые ботинки,Minecraft,Броня,11,176,Рецепт: minecraft:crafting_shaped,Golden Boots,minecraft:golden_boots
-Золотые поножи,Minecraft,Броня,19.25,308.0,Рецепт: minecraft:crafting_shaped,Golden Leggings,minecraft:golden_leggings
+Золотые поножи,Minecraft,Броня,19.25,308,Рецепт: minecraft:crafting_shaped,Golden Leggings,minecraft:golden_leggings
 Кожаная конская броня,Minecraft,Броня,1.16,18.56,Рецепт: minecraft:crafting_shaped,Leather Horse Armor,minecraft:leather_horse_armor
 Кожаная куртка,Minecraft,Броня,1.32,21.12,Рецепт: minecraft:crafting_shaped,Leather Tunic,minecraft:leather_chestplate
 Кожаные ботинки,Minecraft,Броня,0.66,10.56,Рецепт: minecraft:crafting_shaped,Leather Boots,minecraft:leather_boots
@@ -891,7 +891,7 @@
 Незеритовый нагрудник,Minecraft,Броня,321.86,5149.76,Рецепт: minecraft:smithing_transform,Netherite Chestplate,minecraft:netherite_chestplate
 Незеритовый шлем,Minecraft,Броня,278.3,4452.8,Рецепт: minecraft:smithing_transform,Netherite Helmet,minecraft:netherite_helmet
 Стойка для брони,Minecraft,Броня,0.2,3.2,Базовая цена (сырьё/добыча),Armor Stand,minecraft:armor_stand
-Черепаший панцирь,Minecraft,Броня,2.75,44.0,Рецепт: minecraft:crafting_shaped,Turtle Shell,minecraft:turtle_helmet
+Черепаший панцирь,Minecraft,Броня,2.75,44,Рецепт: minecraft:crafting_shaped,Turtle Shell,minecraft:turtle_helmet
 Бутылочка мёда,Minecraft,Еда,0.1,1.6,Базовая цена (сырьё/добыча),Honey Bottle,minecraft:honey_bottle
 Гнилая плоть,Minecraft,Еда,0.01,0.16,Базовая цена (сырьё/добыча),Rotten Flesh,minecraft:rotten_flesh
 Жареная баранина,Minecraft,Еда,0.0735,1.18,Рецепт: minecraft:smelting,Cooked Mutton,minecraft:cooked_mutton
@@ -906,7 +906,7 @@
 Иглобрюх,Minecraft,Еда,0.06,0.96,Базовая цена (сырьё/добыча),Pufferfish,minecraft:pufferfish
 Картофель,Minecraft,Еда,0.02,0.32,Базовая цена (сырьё/добыча),Potato,minecraft:potato
 Ломтик арбуза,Minecraft,Еда,0.01,0.16,Базовая цена (сырьё/добыча),Melon Slice,minecraft:melon_slice
-Лосось в ведре,Minecraft,Еда,3.5,56.0,Правило: ведро + рыба,Bucket of Salmon,minecraft:salmon_bucket
+Лосось в ведре,Minecraft,Еда,3.5,56,Правило: ведро + рыба,Bucket of Salmon,minecraft:salmon_bucket
 Морковь,Minecraft,Еда,0.02,0.32,Базовая цена (сырьё/добыча),Carrot,minecraft:carrot
 Паучий глаз,Minecraft,Еда,0.08,1.28,Базовая цена (сырьё/добыча),Spider Eye,minecraft:spider_eye
 Печенье,Minecraft,Еда,0.0096,0.15,Рецепт: minecraft:crafting_shaped,Cookie,minecraft:cookie
@@ -927,7 +927,7 @@
 Сырая треска,Minecraft,Еда,0.05,0.8,Базовая цена (сырьё/добыча),Raw Cod,minecraft:cod
 Сырой лосось,Minecraft,Еда,0.05,0.8,Базовая цена (сырьё/добыча),Raw Salmon,minecraft:salmon
 Торт,Minecraft,Еда,0.5972,9.56,Рецепт: minecraft:crafting_shaped,Cake,minecraft:cake
-Треска в ведре,Minecraft,Еда,3.5,56.0,Правило: ведро + рыба,Bucket of Cod,minecraft:cod_bucket
+Треска в ведре,Minecraft,Еда,3.5,56,Правило: ведро + рыба,Bucket of Cod,minecraft:cod_bucket
 Тропическая рыба,Minecraft,Еда,0.05,0.8,Базовая цена (сырьё/добыча),Tropical Fish,minecraft:tropical_fish
 Тушёные грибы,Minecraft,Еда,0.069,1.1,Рецепт: farmersdelight:cooking,Mushroom Stew,minecraft:mushroom_stew
 Тушёный кролик,Minecraft,Еда,0.1761,2.82,Рецепт: minecraft:crafting_shapeless,Rabbit Stew,minecraft:rabbit_stew
@@ -979,11 +979,11 @@
 Бирюзовый сухой бетон,Minecraft,Материалы,0.014,0.22,Рецепт: minecraft:crafting_shapeless,Cyan Concrete Powder,minecraft:cyan_concrete_powder
 Блок рудного железа,Minecraft,Материалы,9.21,147.36,Рецепт: minecraft:crafting_shaped,Block of Raw Iron,minecraft:raw_iron_block
 Блок рудного золота,Minecraft,Материалы,23.02,368.32,Рецепт: minecraft:crafting_shaped,Block of Raw Gold,minecraft:raw_gold_block
-Блок рудной меди,Minecraft,Материалы,5.75,92.0,Рецепт: minecraft:crafting_shaped,Block of Raw Copper,minecraft:raw_copper_block
+Блок рудной меди,Minecraft,Материалы,5.75,92,Рецепт: minecraft:crafting_shaped,Block of Raw Copper,minecraft:raw_copper_block
 Блок слизи,Minecraft,Материалы,1.48,23.68,Рецепт: minecraft:crafting_shaped,Slime Block,minecraft:slime_block
 Большегрузная весовая пластина,Minecraft,Материалы,2.2,35.2,Рецепт: minecraft:crafting_shaped,Heavy Weighted Pressure Plate,minecraft:heavy_weighted_pressure_plate
 Ведро с рыхлым снегом,Minecraft,Материалы,3.79,60.64,Рецепт: dndesires:freezing,Powder Snow Bucket,minecraft:powder_snow_bucket
-Весовая пластина,Minecraft,Материалы,5.5,88.0,Рецепт: minecraft:crafting_shaped,Light Weighted Pressure Plate,minecraft:light_weighted_pressure_plate
+Весовая пластина,Minecraft,Материалы,5.5,88,Рецепт: minecraft:crafting_shaped,Light Weighted Pressure Plate,minecraft:light_weighted_pressure_plate
 Вихревой стержень,Minecraft,Материалы,1,16,Базовая цена (сырьё/добыча),Breeze Rod,minecraft:breeze_rod
 Вишнёвая нажимная пластина,Minecraft,Материалы,0.0363,0.58,Рецепт: minecraft:crafting_shaped,Cherry Pressure Plate,minecraft:cherry_pressure_plate
 Глиняный черепок «Обтёсывание»,Minecraft,Материалы,3,48,Базовая цена (сырьё/добыча),Scrape Pottery Sherd,minecraft:scrape_pottery_sherd
@@ -994,7 +994,7 @@
 Железный слиток,Minecraft,Материалы,1,16,Базовая цена (сырьё/добыча),Iron Ingot,minecraft:iron_ingot
 Жёлтый сухой бетон,Minecraft,Материалы,0.0126,0.2,Рецепт: minecraft:crafting_shapeless,Yellow Concrete Powder,minecraft:yellow_concrete_powder
 Зелёный сухой бетон,Minecraft,Материалы,0.0113,0.18,Рецепт: minecraft:crafting_shapeless,Green Concrete Powder,minecraft:green_concrete_powder
-Золотой слиток,Minecraft,Материалы,2.5,40.0,Базовая цена (сырьё/добыча),Gold Ingot,minecraft:gold_ingot
+Золотой слиток,Minecraft,Материалы,2.5,40,Базовая цена (сырьё/добыча),Gold Ingot,minecraft:gold_ingot
 Искажённая нажимная пластина,Minecraft,Материалы,0.0363,0.58,Рецепт: minecraft:crafting_shaped,Warped Pressure Plate,minecraft:warped_pressure_plate
 Каменная нажимная пластина,Minecraft,Материалы,0.0025,0.04,Рецепт: minecraft:crafting_shaped,Stone Pressure Plate,minecraft:stone_pressure_plate
 Кожа,Minecraft,Материалы,0.15,2.4,Базовая цена (сырьё/добыча),Leather,minecraft:leather
@@ -1011,7 +1011,7 @@
 Кусочек золота,Minecraft,Материалы,0.0368,0.59,Рецепт: create:splashing,Gold Nugget,minecraft:gold_nugget
 Лаймовый сухой бетон,Minecraft,Материалы,0.0134,0.21,Рецепт: minecraft:crafting_shapeless,Lime Concrete Powder,minecraft:lime_concrete_powder
 Мангровая нажимная пластина,Minecraft,Материалы,0.0363,0.58,Рецепт: minecraft:crafting_shaped,Mangrove Pressure Plate,minecraft:mangrove_pressure_plate
-Медный слиток,Minecraft,Материалы,0.625,10.0,Базовая цена (сырьё/добыча),Copper Ingot,minecraft:copper_ingot
+Медный слиток,Minecraft,Материалы,0.625,10,Базовая цена (сырьё/добыча),Copper Ingot,minecraft:copper_ingot
 Нажимная пластина из джунглевого дерева,Minecraft,Материалы,0.0363,0.58,Рецепт: minecraft:crafting_shaped,Jungle Pressure Plate,minecraft:jungle_pressure_plate
 Нажимная пластина из полированного чернита,Minecraft,Материалы,0.022,0.35,Рецепт: minecraft:crafting_shaped,Polished Blackstone Pressure Plate,minecraft:polished_blackstone_pressure_plate
 Нажимная пластина из тёмного дуба,Minecraft,Материалы,0.0363,0.58,Рецепт: minecraft:crafting_shaped,Dark Oak Pressure Plate,minecraft:dark_oak_pressure_plate
@@ -1050,7 +1050,7 @@
 Золотой меч,Minecraft,Оружие и боеприпасы,5.51,88.16,Рецепт: minecraft:crafting_shaped,Golden Sword,minecraft:golden_sword
 Каменный меч,Minecraft,Оружие и боеприпасы,0.033,0.53,Рецепт: minecraft:crafting_shaped,Stone Sword,minecraft:stone_sword
 Лук,Minecraft,Оружие и боеприпасы,0.165,2.64,Рецепт: minecraft:crafting_shaped,Bow,minecraft:bow
-Незеритовый меч,Minecraft,Оружие и боеприпасы,234.75,3756.0,Рецепт: minecraft:smithing_transform,Netherite Sword,minecraft:netherite_sword
+Незеритовый меч,Minecraft,Оружие и боеприпасы,234.75,3756,Рецепт: minecraft:smithing_transform,Netherite Sword,minecraft:netherite_sword
 Огненный заряд,Minecraft,Оружие и боеприпасы,0.1326,2.12,Рецепт: minecraft:crafting_shapeless,Fire Charge,minecraft:fire_charge
 Панцирь шалкера,Minecraft,Оружие и боеприпасы,8,128,Базовая цена (сырьё/добыча),Shulker Shell,minecraft:shulker_shell
 Порох,Minecraft,Оружие и боеприпасы,0.15,2.4,Базовая цена (сырьё/добыча),Gunpowder,minecraft:gunpowder
@@ -1059,7 +1059,7 @@
 Фейерверк,Minecraft,Оружие и боеприпасы,0.0611,0.98,Рецепт: minecraft:crafting_shapeless,Firework Rocket,minecraft:firework_rocket
 Акациевая грузовая лодка,Minecraft,Прочее,0.2595,4.15,Рецепт: minecraft:crafting_shapeless,Acacia Boat with Chest,minecraft:acacia_chest_boat
 Акациевая лодка,Minecraft,Прочее,0.0908,1.45,Рецепт: minecraft:crafting_shaped,Acacia Boat,minecraft:acacia_boat
-Аксолотль в ведре,Minecraft,Прочее,3.5,56.0,Правило: ведро + рыба,Bucket of Axolotl,minecraft:axolotl_bucket
+Аксолотль в ведре,Minecraft,Прочее,3.5,56,Правило: ведро + рыба,Bucket of Axolotl,minecraft:axolotl_bucket
 Алмаз,Minecraft,Прочее,12,192,Базовая цена (сырьё/добыча),Diamond,minecraft:diamond
 Бамбуковый плот,Minecraft,Прочее,0.1497,2.4,Рецепт: minecraft:crafting_shaped,Bamboo Raft,minecraft:bamboo_raft
 Белый краситель,Minecraft,Прочее,0.0115,0.18,Рецепт: refurbished_furniture:cutting_board_slicing,White Dye,minecraft:white_dye
@@ -1069,7 +1069,7 @@
 Бирюзовый краситель,Minecraft,Прочее,0.022,0.35,Рецепт: minecraft:crafting_shapeless,Cyan Dye,minecraft:cyan_dye
 Бумага,Minecraft,Прочее,0.0165,0.26,Рецепт: minecraft:crafting_shapeless,Paper,minecraft:paper
 Бутылочка,Minecraft,Прочее,0.115,1.84,Рецепт: create:emptying,Glass Bottle,minecraft:glass_bottle
-Вагонетка,Minecraft,Прочее,5.5,88.0,Рецепт: minecraft:crafting_shaped,Minecart,minecraft:minecart
+Вагонетка,Minecraft,Прочее,5.5,88,Рецепт: minecraft:crafting_shaped,Minecart,minecraft:minecart
 Вагонетка с динамитом,Minecraft,Прочее,7.01,112.16,Рецепт: minecraft:crafting_shapeless,Minecart with TNT,minecraft:tnt_minecart
 Ведро,Minecraft,Прочее,3.3,52.8,Рецепт: minecraft:crafting_shaped,Bucket,minecraft:bucket
 Ведро воды,Minecraft,Прочее,3.3,52.8,Правило: ведро + 1000 мБ жидкости,Water Bucket,minecraft:water_bucket
@@ -1099,7 +1099,7 @@
 Глиняный черепок «Череп»,Minecraft,Прочее,3,48,Базовая цена (сырьё/добыча),Skull Pottery Sherd,minecraft:skull_pottery_sherd
 Глиняный черепок «Шахтёр»,Minecraft,Прочее,3,48,Базовая цена (сырьё/добыча),Miner Pottery Sherd,minecraft:miner_pottery_sherd
 Глиняный черепок «Шмыг»,Minecraft,Прочее,3,48,Базовая цена (сырьё/добыча),Snort Pottery Sherd,minecraft:snort_pottery_sherd
-Головастик в ведре,Minecraft,Прочее,3.5,56.0,Правило: ведро + рыба,Bucket of Tadpole,minecraft:tadpole_bucket
+Головастик в ведре,Minecraft,Прочее,3.5,56,Правило: ведро + рыба,Bucket of Tadpole,minecraft:tadpole_bucket
 Голубой краситель,Minecraft,Прочее,0.0115,0.18,Рецепт: refurbished_furniture:cutting_board_slicing,Light Blue Dye,minecraft:light_blue_dye
 Грузовая вагонетка,Minecraft,Прочее,6.21,99.36,Рецепт: minecraft:crafting_shapeless,Minecart with Chest,minecraft:chest_minecart
 Грузовая лодка из джунглевого дерева,Minecraft,Прочее,0.2595,4.15,Рецепт: minecraft:crafting_shapeless,Jungle Boat with Chest,minecraft:jungle_chest_boat
@@ -1115,7 +1115,7 @@
 Загрузочная вагонетка,Minecraft,Прочее,12.28,196.48,Рецепт: minecraft:crafting_shapeless,Minecart with Hopper,minecraft:hopper_minecart
 Звезда Незера,Minecraft,Прочее,150,2400,Базовая цена (сырьё/добыча),Nether Star,minecraft:nether_star
 Зелёный краситель,Minecraft,Прочее,0.0023,0.04,Рецепт: create:milling,Green Dye,minecraft:green_dye
-Иглобрюх в ведре,Minecraft,Прочее,3.5,56.0,Правило: ведро + рыба,Bucket of Pufferfish,minecraft:pufferfish_bucket
+Иглобрюх в ведре,Minecraft,Прочее,3.5,56,Правило: ведро + рыба,Bucket of Pufferfish,minecraft:pufferfish_bucket
 Изумруд,Minecraft,Прочее,6,96,Базовая цена (сырьё/добыча),Emerald,minecraft:emerald
 Какао-бобы,Minecraft,Прочее,0.03,0.48,Базовая цена (сырьё/добыча),Cocoa Beans,minecraft:cocoa_beans
 Картина,Minecraft,Прочее,0.176,2.82,Рецепт: minecraft:crafting_shaped,Painting,minecraft:painting
@@ -1127,7 +1127,7 @@
 Коричневый краситель,Minecraft,Прочее,0.011,0.18,Рецепт: minecraft:crafting_shapeless,Brown Dye,minecraft:brown_dye
 Красный краситель,Minecraft,Прочее,0.0115,0.18,Рецепт: refurbished_furniture:cutting_board_slicing,Red Dye,minecraft:red_dye
 Кремень,Minecraft,Прочее,0.02,0.32,Базовая цена (сырьё/добыча),Flint,minecraft:flint
-Кроличья лапка,Minecraft,Прочее,0.5,8.0,Базовая цена (сырьё/добыча),Rabbit's Foot,minecraft:rabbit_foot
+Кроличья лапка,Minecraft,Прочее,0.5,8,Базовая цена (сырьё/добыча),Rabbit's Foot,minecraft:rabbit_foot
 Кроличья шкурка,Minecraft,Прочее,0.05,0.8,Базовая цена (сырьё/добыча),Rabbit Hide,minecraft:rabbit_hide
 Лазурит,Minecraft,Прочее,0.3,4.8,Базовая цена (сырьё/добыча),Lapis Lazuli,minecraft:lapis_lazuli
 Лаймовый краситель,Minecraft,Прочее,0.0172,0.28,Рецепт: create:milling,Lime Dye,minecraft:lime_dye
@@ -1138,7 +1138,7 @@
 Маринованный паучий глаз,Minecraft,Прочее,0.092,1.47,Рецепт: create:haunting,Fermented Spider Eye,minecraft:fermented_spider_eye
 Мембрана фантома,Minecraft,Прочее,0.8,12.8,Базовая цена (сырьё/добыча),Phantom Membrane,minecraft:phantom_membrane
 Миска,Minecraft,Прочее,0.0136,0.22,Рецепт: minecraft:crafting_shaped,Bowl,minecraft:bowl
-Незерский кварц,Minecraft,Прочее,0.25,4.0,Базовая цена (сырьё/добыча),Nether Quartz,minecraft:quartz
+Незерский кварц,Minecraft,Прочее,0.25,4,Базовая цена (сырьё/добыча),Nether Quartz,minecraft:quartz
 Незерский кирпич,Minecraft,Прочее,0.0158,0.25,Рецепт: minecraft:smelting,Nether Brick,minecraft:nether_brick
 Око Эндера,Minecraft,Прочее,0.92,14.72,Рецепт: dndesires:seething,Eye of Ender,minecraft:ender_eye
 Оранжевый краситель,Minecraft,Прочее,0.0115,0.18,Рецепт: refurbished_furniture:cutting_board_slicing,Orange Dye,minecraft:orange_dye
@@ -1167,7 +1167,7 @@
 Пластинка,Minecraft,Прочее,10,160,Базовая цена (сырьё/добыча),Music Disc,minecraft:music_disc_ward
 Поводок,Minecraft,Прочее,0.055,0.88,Рецепт: minecraft:crafting_shaped,Lead,minecraft:lead
 Прожаренный плод хоруса,Minecraft,Прочее,0.063,1.01,Рецепт: minecraft:smelting,Popped Chorus Fruit,minecraft:popped_chorus_fruit
-Пузырёк опыта,Minecraft,Прочее,0.5,8.0,Базовая цена (сырьё/добыча),Bottle o' Enchanting,minecraft:experience_bottle
+Пузырёк опыта,Minecraft,Прочее,0.5,8,Базовая цена (сырьё/добыча),Bottle o' Enchanting,minecraft:experience_bottle
 Пурпурный краситель,Minecraft,Прочее,0.0115,0.18,Рецепт: refurbished_furniture:cutting_board_slicing,Magenta Dye,minecraft:magenta_dye
 Пчелиные соты,Minecraft,Прочее,0.1,1.6,Базовая цена (сырьё/добыча),Honeycomb,minecraft:honeycomb
 Рамка,Minecraft,Прочее,0.253,4.05,Рецепт: minecraft:crafting_shaped,Item Frame,minecraft:item_frame
@@ -1192,7 +1192,7 @@
 Стрела,Minecraft,Прочее,0.0165,0.26,Рецепт: minecraft:crafting_shaped,Arrow,minecraft:arrow
 Стручок кувшинницы,Minecraft,Прочее,0.3,4.8,Базовая цена (сырьё/добыча),Pitcher Pod,minecraft:pitcher_pod
 Тотем бессмертия,Minecraft,Прочее,15,240,Базовая цена (сырьё/добыча),Totem of Undying,minecraft:totem_of_undying
-Тропическая рыба в ведре,Minecraft,Прочее,3.5,56.0,Правило: ведро + рыба,Bucket of Tropical Fish,minecraft:tropical_fish_bucket
+Тропическая рыба в ведре,Minecraft,Прочее,3.5,56,Правило: ведро + рыба,Bucket of Tropical Fish,minecraft:tropical_fish_bucket
 Уголь,Minecraft,Прочее,0.15,2.4,Базовая цена (сырьё/добыча),Coal,minecraft:coal
 Удочка с искажённым грибом,Minecraft,Прочее,0.1661,2.66,Рецепт: minecraft:crafting_shaped,Warped Fungus on a Stick,minecraft:warped_fungus_on_a_stick
 Узор флага,Minecraft,Прочее,5.52,88.32,Рецепт: minecraft:crafting_shapeless,Banner Pattern,minecraft:creeper_banner_pattern
@@ -1204,12 +1204,12 @@
 Узор флага,Minecraft,Прочее,,,Нет цены: нет рецепта или база не задана,Banner Pattern,minecraft:piglin_banner_pattern
 Узор флага,Minecraft,Прочее,27.52,440.32,Рецепт: minecraft:crafting_shapeless,Banner Pattern,minecraft:skull_banner_pattern
 Фиолетовый краситель,Minecraft,Прочее,0.0115,0.18,Рецепт: create:milling,Purple Dye,minecraft:purple_dye
-Черепаший щиток,Minecraft,Прочее,0.5,8.0,Базовая цена (сырьё/добыча),Turtle Scute,minecraft:turtle_scute
+Черепаший щиток,Minecraft,Прочее,0.5,8,Базовая цена (сырьё/добыча),Turtle Scute,minecraft:turtle_scute
 Чернильный мешок,Minecraft,Прочее,0.05,0.8,Базовая цена (сырьё/добыча),Ink Sac,minecraft:ink_sac
 Чистая карта,Minecraft,Прочее,5.17,82.72,Рецепт: minecraft:crafting_shaped,Empty Map,minecraft:map
 Чёрный краситель,Minecraft,Прочее,0.0115,0.18,Рецепт: refurbished_furniture:cutting_board_slicing,Black Dye,minecraft:black_dye
 Щит,Minecraft,Прочее,1.21,19.36,Рецепт: minecraft:crafting_shaped,Shield,minecraft:shield
-Щиток броненосца,Minecraft,Прочее,0.5,8.0,Базовая цена (сырьё/добыча),Armadillo Scute,minecraft:armadillo_scute
+Щиток броненосца,Minecraft,Прочее,0.5,8,Базовая цена (сырьё/добыча),Armadillo Scute,minecraft:armadillo_scute
 Элитры,Minecraft,Прочее,200,3200,Базовая цена (сырьё/добыча),Elytra,minecraft:elytra
 Яйцо,Minecraft,Прочее,0.02,0.32,Базовая цена (сырьё/добыча),Egg,minecraft:egg
 Автономный активатор,Create,Блоки,8.82,141.12,Рецепт: minecraft:crafting_shaped,Deployer,create:deployer
@@ -1366,12 +1366,12 @@
 Мангровое окно,Create,Блоки,0.0388,0.62,Рецепт: minecraft:crafting_shaped,Mangrove Window,create:mangrove_window
 Маховик,Create,Блоки,7.62,121.92,Рецепт: minecraft:crafting_shaped,Flywheel,create:flywheel
 Медная дверь,Create,Блоки,0.9065,14.5,Рецепт: minecraft:crafting_shapeless,Copper Door,create:copper_door
-Медная лестница,Create,Блоки,0.3125,5.0,Рецепт: minecraft:stonecutting,Copper Ladder,create:copper_ladder
-Медная плитка,Create,Блоки,0.3125,5.0,Рецепт: minecraft:stonecutting,Copper Tiles,create:copper_tiles
+Медная лестница,Create,Блоки,0.3125,5,Рецепт: minecraft:stonecutting,Copper Ladder,create:copper_ladder
+Медная плитка,Create,Блоки,0.3125,5,Рецепт: minecraft:stonecutting,Copper Tiles,create:copper_tiles
 Медная ручка вентиля,Create,Блоки,2.52,40.32,Рецепт: minecraft:crafting_shaped,Copper Valve Handle,create:copper_valve_handle
-Медная столешница,Create,Блоки,0.3125,5.0,Рецепт: minecraft:stonecutting,Copper Table Cover,create:copper_table_cloth
-Медная черепица,Create,Блоки,0.3125,5.0,Рецепт: minecraft:stonecutting,Copper Shingles,create:copper_shingles
-Медные подмостки,Create,Блоки,0.3125,5.0,Рецепт: minecraft:stonecutting,Copper Scaffolding,create:copper_scaffolding
+Медная столешница,Create,Блоки,0.3125,5,Рецепт: minecraft:stonecutting,Copper Table Cover,create:copper_table_cloth
+Медная черепица,Create,Блоки,0.3125,5,Рецепт: minecraft:stonecutting,Copper Shingles,create:copper_shingles
+Медные подмостки,Create,Блоки,0.3125,5,Рецепт: minecraft:stonecutting,Copper Scaffolding,create:copper_scaffolding
 Медные прутья,Create,Блоки,0.1562,2.5,Рецепт: minecraft:stonecutting,Copper Bars,create:copper_bars
 Медный баллон,Create,Блоки,9.19,147.04,Рецепт: minecraft:crafting_shaped,Copper Backtank,create:copper_backtank
 Мелкая плитка из розового кварца,Create,Блоки,0.9171,14.67,Рецепт: minecraft:stonecutting,Small Rose Quartz Tiles,create:small_rose_quartz_tiles
@@ -1390,7 +1390,7 @@
 Мелкие туфовые кирпичи,Create,Блоки,0.01,0.16,Рецепт: minecraft:stonecutting,Small Tuff Bricks,create:small_tuff_bricks
 Мелкие тёмнопепловые кирпичи,Create,Блоки,0.0181,0.29,Рецепт: minecraft:stonecutting,Small Scorchia Bricks,create:small_scorchia_bricks
 Металлическая балка,Create,Блоки,0.5299,8.48,Рецепт: minecraft:crafting_shaped,Metal Girder,create:metal_girder
-Металлическая скоба,Create,Блоки,0.6878,11.0,Рецепт: minecraft:crafting_shaped,Metal Bracket,create:metal_bracket
+Металлическая скоба,Create,Блоки,0.6878,11,Рецепт: minecraft:crafting_shaped,Metal Bracket,create:metal_bracket
 Механическая помпа,Create,Блоки,0.6751,10.8,Рецепт: minecraft:crafting_shapeless,Mechanical Pump,create:mechanical_pump
 Механическая рука,Create,Блоки,9.22,147.52,Рецепт: minecraft:crafting_shaped,Mechanical Arm,create:mechanical_arm
 Механический вращатель,Create,Блоки,0.2805,4.49,Рецепт: minecraft:crafting_shaped,Mechanical Bearing,create:mechanical_bearing
@@ -1452,12 +1452,12 @@
 Ограда из резного пеплового кирпича,Create,Блоки,0.015,0.24,Рецепт: minecraft:stonecutting,Cut Scoria Brick Wall,create:cut_scoria_brick_wall
 Ограда из резного туфового кирпича,Create,Блоки,0.01,0.16,Рецепт: minecraft:stonecutting,Cut Tuff Brick Wall,create:cut_tuff_brick_wall
 Ограда из резного тёмнопеплового кирпича,Create,Блоки,0.0181,0.29,Рецепт: minecraft:stonecutting,Cut Scorchia Brick Wall,create:cut_scorchia_brick_wall
-Окисленная медная плитка,Create,Блоки,0.3125,5.0,Правило: окисление (как исходный блок),Oxidized Copper Tiles,create:oxidized_copper_tiles
-Окисленная медная черепица,Create,Блоки,0.3125,5.0,Правило: окисление (как исходный блок),Oxidized Copper Shingles,create:oxidized_copper_shingles
+Окисленная медная плитка,Create,Блоки,0.3125,5,Правило: окисление (как исходный блок),Oxidized Copper Tiles,create:oxidized_copper_tiles
+Окисленная медная черепица,Create,Блоки,0.3125,5,Правило: окисление (как исходный блок),Oxidized Copper Shingles,create:oxidized_copper_shingles
 Окисленная плита из медной плитки,Create,Блоки,0.1562,2.5,Правило: окисление (как исходный блок),Oxidized Copper Tile Slab,create:oxidized_copper_tile_slab
 Окисленная плита из медной черепицы,Create,Блоки,0.1562,2.5,Правило: окисление (как исходный блок),Oxidized Copper Shingle Slab,create:oxidized_copper_shingle_slab
-Окисленные ступеньки из медной плитки,Create,Блоки,0.3125,5.0,Правило: окисление (как исходный блок),Oxidized Copper Tile Stairs,create:oxidized_copper_tile_stairs
-Окисленные ступеньки из медной черепицы,Create,Блоки,0.3125,5.0,Правило: окисление (как исходный блок),Oxidized Copper Shingle Stairs,create:oxidized_copper_shingle_stairs
+Окисленные ступеньки из медной плитки,Create,Блоки,0.3125,5,Правило: окисление (как исходный блок),Oxidized Copper Tile Stairs,create:oxidized_copper_tile_stairs
+Окисленные ступеньки из медной черепицы,Create,Блоки,0.3125,5,Правило: окисление (как исходный блок),Oxidized Copper Shingle Stairs,create:oxidized_copper_shingle_stairs
 Окно из тропического дерева,Create,Блоки,0.0388,0.62,Рецепт: minecraft:crafting_shaped,Jungle Window,create:jungle_window
 Окно из тёмного дуба,Create,Блоки,0.0388,0.62,Рецепт: minecraft:crafting_shaped,Dark Oak Window,create:dark_oak_window
 Оконная панель из тропического дерева,Create,Блоки,0.016,0.26,Рецепт: minecraft:crafting_shaped,Jungle Window Pane,create:jungle_window_pane
@@ -1543,12 +1543,12 @@
 Пороговый переключатель,Create,Блоки,5.72,91.52,Рецепт: minecraft:crafting_shaped,Threshold Switch,create:stockpile_switch
 Портативный жидкостный интерфейс,Create,Блоки,1.86,29.76,Рецепт: minecraft:crafting_shapeless,Portable Fluid Interface,create:portable_fluid_interface
 Портативный складской интерфейс,Create,Блоки,1.24,19.84,Рецепт: minecraft:crafting_shapeless,Portable Storage Interface,create:portable_storage_interface
-Потемневшая медная плитка,Create,Блоки,0.3125,5.0,Правило: окисление (как исходный блок),Exposed Copper Tiles,create:exposed_copper_tiles
-Потемневшая медная черепица,Create,Блоки,0.3125,5.0,Правило: окисление (как исходный блок),Exposed Copper Shingles,create:exposed_copper_shingles
+Потемневшая медная плитка,Create,Блоки,0.3125,5,Правило: окисление (как исходный блок),Exposed Copper Tiles,create:exposed_copper_tiles
+Потемневшая медная черепица,Create,Блоки,0.3125,5,Правило: окисление (как исходный блок),Exposed Copper Shingles,create:exposed_copper_shingles
 Потемневшая плита из медной плитки,Create,Блоки,0.1562,2.5,Правило: окисление (как исходный блок),Exposed Copper Tile Slab,create:exposed_copper_tile_slab
 Потемневшая плита из медной черепицы,Create,Блоки,0.1562,2.5,Правило: окисление (как исходный блок),Exposed Copper Shingle Slab,create:exposed_copper_shingle_slab
-Потемневшие ступеньки из медной плитки,Create,Блоки,0.3125,5.0,Правило: окисление (как исходный блок),Exposed Copper Tile Stairs,create:exposed_copper_tile_stairs
-Потемневшие ступеньки из медной черепицы,Create,Блоки,0.3125,5.0,Правило: окисление (как исходный блок),Exposed Copper Shingle Stairs,create:exposed_copper_shingle_stairs
+Потемневшие ступеньки из медной плитки,Create,Блоки,0.3125,5,Правило: окисление (как исходный блок),Exposed Copper Tile Stairs,create:exposed_copper_tile_stairs
+Потемневшие ступеньки из медной черепицы,Create,Блоки,0.3125,5,Правило: окисление (как исходный блок),Exposed Copper Shingle Stairs,create:exposed_copper_shingle_stairs
 Призрачный колокол,Create,Блоки,12.06,192.96,Рецепт: create:haunting,Haunted Bell,create:haunted_bell
 Пурпурная ручка вентиля,Create,Блоки,2.78,44.48,Рецепт: minecraft:crafting_shapeless,Magenta Valve Handle,create:magenta_valve_handle
 Пурпурная скатерть,Create,Блоки,0.118,1.89,Рецепт: minecraft:crafting_shapeless,Magenta Table Cloth,create:magenta_table_cloth
@@ -1670,17 +1670,17 @@
 Слоистый пепел,Create,Блоки,0.015,0.24,Рецепт: minecraft:stonecutting,Layered Scoria,create:layered_scoria
 Слоистый туф,Create,Блоки,0.01,0.16,Рецепт: minecraft:stonecutting,Layered Tuff,create:layered_tuff
 Слоистый тёмный пепел,Create,Блоки,0.0181,0.29,Рецепт: minecraft:stonecutting,Layered Scorchia,create:layered_scorchia
-Состаренная медная плитка,Create,Блоки,0.3125,5.0,Правило: окисление (как исходный блок),Weathered Copper Tiles,create:weathered_copper_tiles
-Состаренная медная черепица,Create,Блоки,0.3125,5.0,Правило: окисление (как исходный блок),Weathered Copper Shingles,create:weathered_copper_shingles
+Состаренная медная плитка,Create,Блоки,0.3125,5,Правило: окисление (как исходный блок),Weathered Copper Tiles,create:weathered_copper_tiles
+Состаренная медная черепица,Create,Блоки,0.3125,5,Правило: окисление (как исходный блок),Weathered Copper Shingles,create:weathered_copper_shingles
 Состаренная плита из медной плитки,Create,Блоки,0.1562,2.5,Правило: окисление (как исходный блок),Weathered Copper Tile Slab,create:weathered_copper_tile_slab
 Состаренная плита из медной черепицы,Create,Блоки,0.1562,2.5,Правило: окисление (как исходный блок),Weathered Copper Shingle Slab,create:weathered_copper_shingle_slab
-Состаренные ступеньки из медной плитки,Create,Блоки,0.3125,5.0,Правило: окисление (как исходный блок),Weathered Copper Tile Stairs,create:weathered_copper_tile_stairs
-Состаренные ступеньки из медной черепицы,Create,Блоки,0.3125,5.0,Правило: окисление (как исходный блок),Weathered Copper Shingle Stairs,create:weathered_copper_shingle_stairs
-Состаренный блок промышленного железа,Create,Блоки,0.5,8.0,Рецепт: minecraft:stonecutting,Block of Weathered Iron,create:weathered_iron_block
+Состаренные ступеньки из медной плитки,Create,Блоки,0.3125,5,Правило: окисление (как исходный блок),Weathered Copper Tile Stairs,create:weathered_copper_tile_stairs
+Состаренные ступеньки из медной черепицы,Create,Блоки,0.3125,5,Правило: окисление (как исходный блок),Weathered Copper Shingle Stairs,create:weathered_copper_shingle_stairs
+Состаренный блок промышленного железа,Create,Блоки,0.5,8,Рецепт: minecraft:stonecutting,Block of Weathered Iron,create:weathered_iron_block
 Спидометр,Create,Блоки,5.26,84.16,Рецепт: minecraft:crafting_shaped,Speedometer,create:speedometer
 Стрессометр,Create,Блоки,5.79,92.64,Рецепт: minecraft:crafting_shapeless,Stressometer,create:stressometer
-Ступеньки из медной плитки,Create,Блоки,0.3125,5.0,Рецепт: minecraft:stonecutting,Copper Tile Stairs,create:copper_tile_stairs
-Ступеньки из медной черепицы,Create,Блоки,0.3125,5.0,Рецепт: minecraft:stonecutting,Copper Shingle Stairs,create:copper_shingle_stairs
+Ступеньки из медной плитки,Create,Блоки,0.3125,5,Рецепт: minecraft:stonecutting,Copper Tile Stairs,create:copper_tile_stairs
+Ступеньки из медной черепицы,Create,Блоки,0.3125,5,Рецепт: minecraft:stonecutting,Copper Shingle Stairs,create:copper_shingle_stairs
 Ступеньки из мелкого азуринового кирпича,Create,Блоки,0.02,0.32,Рецепт: minecraft:stonecutting,Small Asurine Brick Stairs,create:small_asurine_brick_stairs
 Ступеньки из мелкого андезитового кирпича,Create,Блоки,0.01,0.16,Рецепт: minecraft:stonecutting,Small Andesite Brick Stairs,create:small_andesite_brick_stairs
 Ступеньки из мелкого веридиевого кирпича,Create,Блоки,0.02,0.32,Рецепт: minecraft:stonecutting,Small Veridium Brick Stairs,create:small_veridium_brick_stairs
@@ -1784,7 +1784,7 @@
 Жезл симметрии,Create,Инструменты,7.4,118.4,Рецепт: create:mechanical_crafting,Wand Of Symmetry,create:wand_of_symmetry
 Жёлтый ящик для инструментов,Create,Инструменты,6.74,107.84,Правило: как другой цвет + краситель,Yellow Toolbox,create:yellow_toolbox
 Зелёный ящик для инструментов,Create,Инструменты,6.76,108.16,Правило: как другой цвет + краситель,Green Toolbox,create:green_toolbox
-Инженерные очки,Create,Инструменты,3.25,52.0,Рецепт: minecraft:crafting_shaped,Engineer's Goggles,create:goggles
+Инженерные очки,Create,Инструменты,3.25,52,Рецепт: minecraft:crafting_shaped,Engineer's Goggles,create:goggles
 Коричневый ящик для инструментов,Create,Инструменты,6.7,107.2,Рецепт: minecraft:crafting_shaped,Brown Toolbox,create:brown_toolbox
 Красный ящик для инструментов,Create,Инструменты,6.78,108.48,Правило: как другой цвет + краситель,Red Toolbox,create:red_toolbox
 Лаймовый ящик для инструментов,Create,Инструменты,6.74,107.84,Правило: как другой цвет + краситель,Lime Toolbox,create:lime_toolbox
@@ -1804,7 +1804,7 @@
 Андезитовый корпус,Create,Материалы,0.2201,3.52,Рецепт: create:item_application,Andesite Casing,create:andesite_casing
 Андезитовый сплав,Create,Материалы,0.1345,2.15,Рецепт: create:mixing,Andesite Alloy,create:andesite_alloy
 Блок андезитового сплава,Create,Материалы,1.33,21.28,Рецепт: minecraft:crafting_shaped,Block of Andesite Alloy,create:andesite_alloy_block
-Блок промышленного железа,Create,Материалы,0.5,8.0,Рецепт: minecraft:stonecutting,Block of Industrial Iron,create:industrial_iron_block
+Блок промышленного железа,Create,Материалы,0.5,8,Рецепт: minecraft:stonecutting,Block of Industrial Iron,create:industrial_iron_block
 Блок рудного цинка,Create,Материалы,8.02,128.32,Рецепт: minecraft:crafting_shaped,Block of Raw Zinc,create:raw_zinc_block
 Вертикальная угловая передача,Create,Материалы,0.4468,7.15,Рецепт: minecraft:crafting_shaped,Vertical Gearbox,create:vertical_gearbox
 Горелка всполоха,Create,Материалы,,,Нет цены: нет рецепта или база не задана,Blaze Burner,create:blaze_burner
@@ -1841,7 +1841,7 @@
 Угловая передача,Create,Материалы,0.4468,7.15,Рецепт: minecraft:crafting_shaped,Gearbox,create:gearbox
 Украшенная промышленным железом оконная панель,Create,Материалы,0.3451,5.52,Рецепт: minecraft:crafting_shaped,Industrial Iron Window Pane,create:industrial_iron_window_pane
 Украшенное промышленным железом окно,Create,Материалы,0.8366,13.39,Рецепт: minecraft:crafting_shaped,Industrial Iron Window,create:industrial_iron_window
-Цинковый слиток,Create,Материалы,0.875,14.0,Базовая цена (сырьё/добыча),Zinc Ingot,create:zinc_ingot
+Цинковый слиток,Create,Материалы,0.875,14,Базовая цена (сырьё/добыча),Zinc Ingot,create:zinc_ingot
 Картонный меч,Create,Оружие и боеприпасы,0.0692,1.11,Рецепт: minecraft:crafting_shaped,Cardboard Sword,create:cardboard_sword
 Картофельная пушка,Create,Оружие и боеприпасы,8.39,134.24,Рецепт: create:mechanical_crafting,Potato Cannon,create:potato_cannon
 Строительная пушка,Create,Оружие и боеприпасы,22.4,358.4,Рецепт: minecraft:crafting_shaped,Schematicannon,create:schematicannon
@@ -1886,12 +1886,12 @@ Brimstone Bricks,Biomes O' Plenty,Блоки,0.02,0.32,Рецепт: minecraft:s
 Chiseled Brimstone Bricks,Biomes O' Plenty,Блоки,0.02,0.32,Рецепт: minecraft:stonecutting,Chiseled Brimstone Bricks,biomesoplenty:chiseled_brimstone_bricks
 Cypress Leaves,Biomes O' Plenty,Блоки,0.005,0.08,Базовая цена (сырьё/добыча),Cypress Leaves,biomesoplenty:cypress_leaves
 Cypress Sapling,Biomes O' Plenty,Блоки,0.02,0.32,Базовая цена (сырьё/добыча),Cypress Sapling,biomesoplenty:cypress_sapling
-Dead Hanging Sign,Biomes O' Plenty,Блоки,0.3752,6.0,Рецепт: minecraft:crafting_shaped,Dead Hanging Sign,biomesoplenty:dead_hanging_sign
+Dead Hanging Sign,Biomes O' Plenty,Блоки,0.3752,6,Рецепт: minecraft:crafting_shaped,Dead Hanging Sign,biomesoplenty:dead_hanging_sign
 Empyreal Button,Biomes O' Plenty,Блоки,0.0182,0.29,Рецепт: minecraft:crafting_shapeless,Empyreal Button,biomesoplenty:empyreal_button
 Empyreal Door,Biomes O' Plenty,Блоки,0.0363,0.58,Рецепт: minecraft:crafting_shaped,Empyreal Door,biomesoplenty:empyreal_door
 Empyreal Fence,Biomes O' Plenty,Блоки,0.0315,0.5,Рецепт: minecraft:crafting_shaped,Empyreal Fence,biomesoplenty:empyreal_fence
 Empyreal Fence Gate,Biomes O' Plenty,Блоки,0.0803,1.28,Рецепт: minecraft:crafting_shaped,Empyreal Fence Gate,biomesoplenty:empyreal_fence_gate
-Empyreal Hanging Sign,Biomes O' Plenty,Блоки,0.3752,6.0,Рецепт: minecraft:crafting_shaped,Empyreal Hanging Sign,biomesoplenty:empyreal_hanging_sign
+Empyreal Hanging Sign,Biomes O' Plenty,Блоки,0.3752,6,Рецепт: minecraft:crafting_shaped,Empyreal Hanging Sign,biomesoplenty:empyreal_hanging_sign
 Empyreal Leaves,Biomes O' Plenty,Блоки,0.005,0.08,Базовая цена (сырьё/добыча),Empyreal Leaves,biomesoplenty:empyreal_leaves
 Empyreal Log,Biomes O' Plenty,Блоки,0.06,0.96,Базовая цена (сырьё/добыча),Empyreal Log,biomesoplenty:empyreal_log
 Empyreal Planks,Biomes O' Plenty,Блоки,0.0165,0.26,Рецепт: minecraft:crafting_shapeless,Empyreal Planks,biomesoplenty:empyreal_planks
@@ -1904,22 +1904,22 @@ Empyreal Wood,Biomes O' Plenty,Блоки,0.06,0.96,Базовая цена (с�
 Endbloom,Biomes O' Plenty,Блоки,0.02,0.32,Базовая цена (сырьё/добыча),Endbloom,biomesoplenty:endbloom
 Enderphyte,Biomes O' Plenty,Блоки,,,Нет цены: нет рецепта или база не задана,Enderphyte,biomesoplenty:enderphyte
 Eyebulb,Biomes O' Plenty,Блоки,,,Нет цены: нет рецепта или база не задана,Eyebulb,biomesoplenty:eyebulb
-Fir Hanging Sign,Biomes O' Plenty,Блоки,0.3752,6.0,Рецепт: minecraft:crafting_shaped,Fir Hanging Sign,biomesoplenty:fir_hanging_sign
-Hellbark Hanging Sign,Biomes O' Plenty,Блоки,0.3752,6.0,Рецепт: minecraft:crafting_shaped,Hellbark Hanging Sign,biomesoplenty:hellbark_hanging_sign
+Fir Hanging Sign,Biomes O' Plenty,Блоки,0.3752,6,Рецепт: minecraft:crafting_shaped,Fir Hanging Sign,biomesoplenty:fir_hanging_sign
+Hellbark Hanging Sign,Biomes O' Plenty,Блоки,0.3752,6,Рецепт: minecraft:crafting_shaped,Hellbark Hanging Sign,biomesoplenty:hellbark_hanging_sign
 High Grass,Biomes O' Plenty,Блоки,,,Нет цены: нет рецепта или база не задана,High Grass,biomesoplenty:high_grass
 High Grass Plant,Biomes O' Plenty,Блоки,,,Нет цены: нет рецепта или база не задана,High Grass Plant,biomesoplenty:high_grass_plant
 Huge Lily Pad,Biomes O' Plenty,Блоки,,,Нет цены: нет рецепта или база не задана,Huge Lily Pad,biomesoplenty:huge_lily_pad
 Icy Iris,Biomes O' Plenty,Блоки,0.03,0.48,Базовая цена (сырьё/добыча),Icy Iris,biomesoplenty:icy_iris
-Jacaranda Hanging Sign,Biomes O' Plenty,Блоки,0.3752,6.0,Рецепт: minecraft:crafting_shaped,Jacaranda Hanging Sign,biomesoplenty:jacaranda_hanging_sign
+Jacaranda Hanging Sign,Biomes O' Plenty,Блоки,0.3752,6,Рецепт: minecraft:crafting_shaped,Jacaranda Hanging Sign,biomesoplenty:jacaranda_hanging_sign
 Lumaloop,Biomes O' Plenty,Блоки,,,Нет цены: нет рецепта или база не задана,Lumaloop,biomesoplenty:lumaloop
 Lumaloop Plant,Biomes O' Plenty,Блоки,,,Нет цены: нет рецепта или база не задана,Lumaloop Plant,biomesoplenty:lumaloop_plant
-Magic Hanging Sign,Biomes O' Plenty,Блоки,0.3752,6.0,Рецепт: minecraft:crafting_shaped,Magic Hanging Sign,biomesoplenty:magic_hanging_sign
-Mahogany Hanging Sign,Biomes O' Plenty,Блоки,0.3752,6.0,Рецепт: minecraft:crafting_shaped,Mahogany Hanging Sign,biomesoplenty:mahogany_hanging_sign
+Magic Hanging Sign,Biomes O' Plenty,Блоки,0.3752,6,Рецепт: minecraft:crafting_shaped,Magic Hanging Sign,biomesoplenty:magic_hanging_sign
+Mahogany Hanging Sign,Biomes O' Plenty,Блоки,0.3752,6,Рецепт: minecraft:crafting_shaped,Mahogany Hanging Sign,biomesoplenty:mahogany_hanging_sign
 Maple Button,Biomes O' Plenty,Блоки,0.0182,0.29,Рецепт: minecraft:crafting_shapeless,Maple Button,biomesoplenty:maple_button
 Maple Door,Biomes O' Plenty,Блоки,0.0363,0.58,Рецепт: minecraft:crafting_shaped,Maple Door,biomesoplenty:maple_door
 Maple Fence,Biomes O' Plenty,Блоки,0.0315,0.5,Рецепт: minecraft:crafting_shaped,Maple Fence,biomesoplenty:maple_fence
 Maple Fence Gate,Biomes O' Plenty,Блоки,0.0803,1.28,Рецепт: minecraft:crafting_shaped,Maple Fence Gate,biomesoplenty:maple_fence_gate
-Maple Hanging Sign,Biomes O' Plenty,Блоки,0.3752,6.0,Рецепт: minecraft:crafting_shaped,Maple Hanging Sign,biomesoplenty:maple_hanging_sign
+Maple Hanging Sign,Biomes O' Plenty,Блоки,0.3752,6,Рецепт: minecraft:crafting_shaped,Maple Hanging Sign,biomesoplenty:maple_hanging_sign
 Maple Log,Biomes O' Plenty,Блоки,0.06,0.96,Базовая цена (сырьё/добыча),Maple Log,biomesoplenty:maple_log
 Maple Planks,Biomes O' Plenty,Блоки,0.0165,0.26,Рецепт: minecraft:crafting_shapeless,Maple Planks,biomesoplenty:maple_planks
 Maple Sign,Biomes O' Plenty,Блоки,0.04,0.64,Рецепт: minecraft:crafting_shaped,Maple Sign,biomesoplenty:maple_sign
@@ -1931,12 +1931,12 @@ Mossy Black Sand,Biomes O' Plenty,Блоки,0.0352,0.56,Рецепт: minecraft
 Orange Maple Leaf Pile,Biomes O' Plenty,Блоки,0.0055,0.09,Рецепт: minecraft:crafting_shaped,Orange Maple Leaf Pile,biomesoplenty:orange_maple_leaf_pile
 Orange Maple Leaves,Biomes O' Plenty,Блоки,0.005,0.08,Базовая цена (сырьё/добыча),Orange Maple Leaves,biomesoplenty:orange_maple_leaves
 Orange Maple Sapling,Biomes O' Plenty,Блоки,0.02,0.32,Базовая цена (сырьё/добыча),Orange Maple Sapling,biomesoplenty:orange_maple_sapling
-Palm Hanging Sign,Biomes O' Plenty,Блоки,0.3752,6.0,Рецепт: minecraft:crafting_shaped,Palm Hanging Sign,biomesoplenty:palm_hanging_sign
+Palm Hanging Sign,Biomes O' Plenty,Блоки,0.3752,6,Рецепт: minecraft:crafting_shaped,Palm Hanging Sign,biomesoplenty:palm_hanging_sign
 Pine Button,Biomes O' Plenty,Блоки,0.0182,0.29,Рецепт: minecraft:crafting_shapeless,Pine Button,biomesoplenty:pine_button
 Pine Door,Biomes O' Plenty,Блоки,0.0363,0.58,Рецепт: minecraft:crafting_shaped,Pine Door,biomesoplenty:pine_door
 Pine Fence,Biomes O' Plenty,Блоки,0.0315,0.5,Рецепт: minecraft:crafting_shaped,Pine Fence,biomesoplenty:pine_fence
 Pine Fence Gate,Biomes O' Plenty,Блоки,0.0803,1.28,Рецепт: minecraft:crafting_shaped,Pine Fence Gate,biomesoplenty:pine_fence_gate
-Pine Hanging Sign,Biomes O' Plenty,Блоки,0.3752,6.0,Рецепт: minecraft:crafting_shaped,Pine Hanging Sign,biomesoplenty:pine_hanging_sign
+Pine Hanging Sign,Biomes O' Plenty,Блоки,0.3752,6,Рецепт: minecraft:crafting_shaped,Pine Hanging Sign,biomesoplenty:pine_hanging_sign
 Pine Leaves,Biomes O' Plenty,Блоки,0.005,0.08,Базовая цена (сырьё/добыча),Pine Leaves,biomesoplenty:pine_leaves
 Pine Log,Biomes O' Plenty,Блоки,0.06,0.96,Базовая цена (сырьё/добыча),Pine Log,biomesoplenty:pine_log
 Pine Planks,Biomes O' Plenty,Блоки,0.0165,0.26,Рецепт: minecraft:crafting_shapeless,Pine Planks,biomesoplenty:pine_planks
@@ -1949,7 +1949,7 @@ Pine Wood,Biomes O' Plenty,Блоки,0.06,0.96,Базовая цена (сыр�
 Red Maple Leaf Pile,Biomes O' Plenty,Блоки,0.0055,0.09,Рецепт: minecraft:crafting_shaped,Red Maple Leaf Pile,biomesoplenty:red_maple_leaf_pile
 Red Maple Leaves,Biomes O' Plenty,Блоки,0.005,0.08,Базовая цена (сырьё/добыча),Red Maple Leaves,biomesoplenty:red_maple_leaves
 Red Maple Sapling,Biomes O' Plenty,Блоки,0.02,0.32,Базовая цена (сырьё/добыча),Red Maple Sapling,biomesoplenty:red_maple_sapling
-Redwood Hanging Sign,Biomes O' Plenty,Блоки,0.3752,6.0,Рецепт: minecraft:crafting_shaped,Redwood Hanging Sign,biomesoplenty:redwood_hanging_sign
+Redwood Hanging Sign,Biomes O' Plenty,Блоки,0.3752,6,Рецепт: minecraft:crafting_shaped,Redwood Hanging Sign,biomesoplenty:redwood_hanging_sign
 Snowblossom Leaves,Biomes O' Plenty,Блоки,0.005,0.08,Базовая цена (сырьё/добыча),Snowblossom Leaves,biomesoplenty:snowblossom_leaves
 Snowblossom Sapling,Biomes O' Plenty,Блоки,0.02,0.32,Базовая цена (сырьё/добыча),Snowblossom Sapling,biomesoplenty:snowblossom_sapling
 Stripped Empyreal Log,Biomes O' Plenty,Блоки,0.06,0.96,Базовая цена (сырьё/добыча),Stripped Empyreal Log,biomesoplenty:stripped_empyreal_log
@@ -1964,11 +1964,11 @@ Thermal Calcite,Biomes O' Plenty,Блоки,,,Нет цены: нет рецеп
 Thermal Calcite Vent,Biomes O' Plenty,Блоки,,,Нет цены: нет рецепта или база не задана,Thermal Calcite Vent,biomesoplenty:thermal_calcite_vent
 Tiny Cactus,Biomes O' Plenty,Блоки,,,Нет цены: нет рецепта или база не задана,Tiny Cactus,biomesoplenty:tiny_cactus
 Tundra Shrub,Biomes O' Plenty,Блоки,,,Нет цены: нет рецепта или база не задана,Tundra Shrub,biomesoplenty:tundra_shrub
-Umbran Hanging Sign,Biomes O' Plenty,Блоки,0.3752,6.0,Рецепт: minecraft:crafting_shaped,Umbran Hanging Sign,biomesoplenty:umbran_hanging_sign
+Umbran Hanging Sign,Biomes O' Plenty,Блоки,0.3752,6,Рецепт: minecraft:crafting_shaped,Umbran Hanging Sign,biomesoplenty:umbran_hanging_sign
 Waterlily,Biomes O' Plenty,Блоки,,,Нет цены: нет рецепта или база не задана,Waterlily,biomesoplenty:waterlily
 White Lavender,Biomes O' Plenty,Блоки,0.02,0.32,Базовая цена (сырьё/добыча),White Lavender,biomesoplenty:white_lavender
 White Petals,Biomes O' Plenty,Блоки,,,Нет цены: нет рецепта или база не задана,White Petals,biomesoplenty:white_petals
-Willow Hanging Sign,Biomes O' Plenty,Блоки,0.3752,6.0,Рецепт: minecraft:crafting_shaped,Willow Hanging Sign,biomesoplenty:willow_hanging_sign
+Willow Hanging Sign,Biomes O' Plenty,Блоки,0.3752,6,Рецепт: minecraft:crafting_shaped,Willow Hanging Sign,biomesoplenty:willow_hanging_sign
 Wispjelly,Biomes O' Plenty,Блоки,,,Нет цены: нет рецепта или база не задана,Wispjelly,biomesoplenty:wispjelly
 Yellow Maple Leaf Pile,Biomes O' Plenty,Блоки,0.0055,0.09,Рецепт: minecraft:crafting_shaped,Yellow Maple Leaf Pile,biomesoplenty:yellow_maple_leaf_pile
 Yellow Maple Leaves,Biomes O' Plenty,Блоки,0.005,0.08,Базовая цена (сырьё/добыча),Yellow Maple Leaves,biomesoplenty:yellow_maple_leaves
@@ -2282,7 +2282,7 @@ Willow Boat with Chest,Biomes O' Plenty,Прочее,0.2595,4.15,Рецепт: m
 Поножи из чешуи хамелеона,Cold Sweat,Броня,3.85,61.6,Рецепт: minecraft:crafting_shaped,Chameleon Scale Leggings,cold_sweat:chameleon_leggings
 Пуховик из козьего меха,Cold Sweat,Броня,0.88,14.08,Рецепт: minecraft:crafting_shaped,Goat Fur Parka,cold_sweat:goat_fur_chestplate
 Шапка из козьего меха,Cold Sweat,Броня,0.55,8.8,Рецепт: minecraft:crafting_shaped,Goat Fur Cap,cold_sweat:goat_fur_helmet
-Шлем из чешуи хамелеона,Cold Sweat,Броня,2.75,44.0,Рецепт: minecraft:crafting_shaped,Chameleon Scale Helmet,cold_sweat:chameleon_helmet
+Шлем из чешуи хамелеона,Cold Sweat,Броня,2.75,44,Рецепт: minecraft:crafting_shaped,Chameleon Scale Helmet,cold_sweat:chameleon_helmet
 Штаны из козьего меха,Cold Sweat,Броня,0.77,12.32,Рецепт: minecraft:crafting_shaped,Goat Fur Pants,cold_sweat:goat_fur_leggings
 Штаны из шкуры хоглина,Cold Sweat,Броня,1.54,24.64,Рецепт: minecraft:crafting_shaped,Hoglin Trousers,cold_sweat:hoglin_leggings
 Росток душ,Cold Sweat,Еда,0.1,1.6,Базовая цена (сырьё/добыча),Soul Sprout,cold_sweat:soul_sprout
@@ -2291,7 +2291,7 @@ Willow Boat with Chest,Biomes O' Plenty,Прочее,0.2595,4.15,Рецепт: m
 Ведро слякоти,Cold Sweat,Прочее,,,Нет цены: нет рецепта или база не задана,Slush Bucket,cold_sweat:slush_bucket
 Градусник,Cold Sweat,Прочее,6,96,Рецепт: minecraft:crafting_shaped,Thermometer,cold_sweat:thermometer
 Козий мех,Cold Sweat,Прочее,0.1,1.6,Базовая цена (сырьё/добыча),Goat Fur,cold_sweat:goat_fur
-Линька хамелеона,Cold Sweat,Прочее,0.5,8.0,Базовая цена (сырьё/добыча),Chameleon Molt,cold_sweat:chameleon_molt
+Линька хамелеона,Cold Sweat,Прочее,0.5,8,Базовая цена (сырьё/добыча),Chameleon Molt,cold_sweat:chameleon_molt
 Теплоизоляция для вагонетки,Cold Sweat,Прочее,0.671,10.74,Рецепт: minecraft:crafting_shaped,Minecart Insulation,cold_sweat:minecart_insulation
 Фонарь душ,Cold Sweat,Прочее,36.17,578.72,Рецепт: minecraft:crafting_shaped,Soulspring Lamp,cold_sweat:soulspring_lamp
 Шкура хоглина,Cold Sweat,Прочее,0.2,3.2,Базовая цена (сырьё/добыча),Hoglin Hide,cold_sweat:hoglin_hide
@@ -2400,7 +2400,7 @@ Surveyor's Stake,Country Roads,Блоки,0.0201,0.32,Рецепт: minecraft:cr
 Торсионная пружина,Create Aeronautics (Simulated),Блоки,1.74,27.84,Рецепт: minecraft:crafting_shaped,Torsion Spring,simulated:torsion_spring
 Тяговый рычаг,Create Aeronautics (Simulated),Блоки,1.18,18.88,Рецепт: minecraft:crafting_shaped,Throttle Lever,simulated:throttle_lever
 Физический подшипник,Create Aeronautics (Simulated),Блоки,0.6111,9.78,Рецепт: minecraft:crafting_shaped,Swivel Bearing,simulated:swivel_bearing
-Физический сборщик,Create Aeronautics (Simulated),Блоки,0.5622,9.0,Рецепт: minecraft:crafting_shaped,Physics Assembler,simulated:physics_assembler
+Физический сборщик,Create Aeronautics (Simulated),Блоки,0.5622,9,Рецепт: minecraft:crafting_shaped,Physics Assembler,simulated:physics_assembler
 Фиолетовая скоба,Create Aeronautics (Simulated),Блоки,0.3233,5.17,Рецепт: minecraft:crafting_shapeless,Purple Handle,simulated:purple_handle
 Фиолетовый портативный двигатель,Create Aeronautics (Simulated),Блоки,10.65,170.4,Правило: как другой цвет + краситель,Purple Portable Engine,simulated:purple_portable_engine
 Частотная пишущая машинка,Create Aeronautics (Simulated),Блоки,16.99,271.84,Рецепт: create:mechanical_crafting,Linked Typewriter,simulated:linked_typewriter
@@ -2433,7 +2433,7 @@ Surveyor's Stake,Country Roads,Блоки,0.0201,0.32,Рецепт: minecraft:cr
 Схема штуковины,Create Aeronautics (Simulated),Прочее,0.6366,10.19,Рецепт: minecraft:crafting_shapeless,Contraption Diagram,simulated:contraption_diagram
 Узел двигателя,Create Aeronautics (Simulated),Прочее,2.88,46.08,Рецепт: create:sequenced_assembly,Engine Assembly,simulated:engine_assembly
 Андезитовый генератор переменного тока,Create Better Motors,Блоки,43.46,695.36,Рецепт: create:mechanical_crafting,Andesite Alternator,create_better_motors:andesite_alternator
-Базовый двигатель,Create Better Motors,Блоки,109.75,1756.0,Рецепт: create:mechanical_crafting,Basic Motor,create_better_motors:basic_motor
+Базовый двигатель,Create Better Motors,Блоки,109.75,1756,Рецепт: create:mechanical_crafting,Basic Motor,create_better_motors:basic_motor
 Латунный генератор переменного тока,Create Better Motors,Блоки,114.78,1836.48,Рецепт: create:mechanical_crafting,Brass Alternator,create_better_motors:brass_alternator
 Медный генератор переменного тока,Create Better Motors,Блоки,75.92,1214.72,Рецепт: create:mechanical_crafting,Copper Alternator,create_better_motors:copper_alternator
 Мультиметр,Create Better Motors,Блоки,6.08,97.28,Рецепт: minecraft:crafting_shapeless,Multimeter,create_better_motors:multimeter
@@ -2706,7 +2706,7 @@ Raw Reggarfonite Block,Create Better Motors,Материалы,,,Нет цены
 Соломенная шляпа,Create Clothes,Прочее,0.088,1.41,Рецепт: minecraft:crafting_shaped,Bucket Hat,createclothes:bucket_hat
 Треуголка,Create Clothes,Прочее,0.0163,0.26,Рецепт: create:cutting,Tricorn,createclothes:tricorn
 Упрочнённая камуфляжная ткань,Create Clothes,Прочее,1.46,23.36,Рецепт: create:sequenced_assembly,Sturdy Cloth,createclothes:sturdy_cloth
-Аккумулятор,Create Crafts & Additions,Блоки,8.25,132.0,Рецепт: minecraft:crafting_shaped,Accumulator,createaddition:modular_accumulator
+Аккумулятор,Create Crafts & Additions,Блоки,8.25,132,Рецепт: minecraft:crafting_shaped,Accumulator,createaddition:modular_accumulator
 Высоковольтный соединитель,Create Crafts & Additions,Блоки,1.02,16.32,Рецепт: minecraft:crafting_shapeless,Large Connector,createaddition:large_connector
 Генератор переменного тока,Create Crafts & Additions,Блоки,18.06,288.96,Рецепт: create:mechanical_crafting,Alternator,createaddition:alternator
 Низковольтный соединитель,Create Crafts & Additions,Блоки,0.2361,3.78,Рецепт: minecraft:crafting_shapeless,Small Connector,createaddition:connector
@@ -2766,17 +2766,17 @@ Andesite Girder Strut,Create Diesel Generators,Блоки,0.104,1.66,Прави�
 Механический привод насосной установки,Create Diesel Generators,Блоки,6.65,106.4,Рецепт: create:mechanical_crafting,Pumpjack Crank,createdieselgenerators:pumpjack_crank
 Модульный дизельный двигатель,Create Diesel Generators,Блоки,16.48,263.68,Рецепт: minecraft:crafting_shaped,Modular Diesel Engine,createdieselgenerators:large_diesel_engine
 Нефтяная бочка,Create Diesel Generators,Блоки,2.67,42.72,Рецепт: minecraft:crafting_shaped,Oil Barrel,createdieselgenerators:oil_barrel
-Объемный ферментер,Create Diesel Generators,Блоки,0.4376,7.0,Рецепт: minecraft:crafting_shaped,Bulk Fermenter,createdieselgenerators:bulk_fermenter
+Объемный ферментер,Create Diesel Generators,Блоки,0.4376,7,Рецепт: minecraft:crafting_shaped,Bulk Fermenter,createdieselgenerators:bulk_fermenter
 Огромный дизельный двигатель,Create Diesel Generators,Блоки,25.48,407.68,Рецепт: minecraft:crafting_shaped,Huge Diesel Engine,createdieselgenerators:huge_diesel_engine
 Отверстие насосной установки,Create Diesel Generators,Блоки,3.97,63.52,Рецепт: minecraft:crafting_shaped,Pumpjack Hole,createdieselgenerators:pumpjack_hole
 Плита из опилок,Create Diesel Generators,Блоки,0.0278,0.44,Рецепт: minecraft:crafting_shaped,Chip Wood Slab,createdieselgenerators:chip_wood_slab
-Подшипник насосной установки,Create Diesel Generators,Блоки,4.75,76.0,Рецепт: minecraft:crafting_shaped,Pumpjack Bearing,createdieselgenerators:pumpjack_bearing
+Подшипник насосной установки,Create Diesel Generators,Блоки,4.75,76,Рецепт: minecraft:crafting_shaped,Pumpjack Bearing,createdieselgenerators:pumpjack_bearing
 Ступеньки из опилок,Create Diesel Generators,Блоки,0.0835,1.34,Рецепт: minecraft:crafting_shaped,Chip Wood Stairs,createdieselgenerators:chip_wood_stairs
 Химическая турель,Create Diesel Generators,Блоки,22.37,357.92,Рецепт: minecraft:crafting_shaped,Chemical Turret,createdieselgenerators:chemical_turret
 Кусачки для проволоки,Create Diesel Generators,Инструменты,2.7,43.2,Рецепт: minecraft:crafting_shaped,Wire Cutters,createdieselgenerators:wire_cutters
 Молоток,Create Diesel Generators,Инструменты,4.87,77.92,Рецепт: minecraft:crafting_shaped,Hammer,createdieselgenerators:hammer
 Листовая металлическая панель,Create Diesel Generators,Материалы,0.3306,5.29,Рецепт: createdieselgenerators:compression_molding,Sheet Metal Panel,createdieselgenerators:sheet_metal_panel
-Турбонаддув двигателя,Create Diesel Generators,Оружие и боеприпасы,11.25,180.0,Рецепт: minecraft:crafting_shaped,Engine Turbocharger,createdieselgenerators:engine_turbocharger
+Турбонаддув двигателя,Create Diesel Generators,Оружие и боеприпасы,11.25,180,Рецепт: minecraft:crafting_shaped,Engine Turbocharger,createdieselgenerators:engine_turbocharger
 Ведро биодизеля,Create Diesel Generators,Прочее,,,Нет цены: нет рецепта или база не задана,Biodiesel Bucket,createdieselgenerators:biodiesel_bucket
 Ведро растительного масла,Create Diesel Generators,Прочее,3.36,53.76,Правило: ведро + 1000 мБ жидкости,Plant Oil Bucket,createdieselgenerators:plant_oil_bucket
 Ведро с белым бетоном,Create Diesel Generators,Прочее,3.31,52.96,Правило: ведро + 1000 мБ жидкости,White Cement Bucket,createdieselgenerators:white_cement_bucket
@@ -2845,7 +2845,7 @@ Hypertube Splitter,Create Hypertube,Блоки,13.01,208.16,Рецепт: create
 Вход в гипертрубу,Create Hypertube,Блоки,7.88,126.08,Рецепт: minecraft:crafting_shaped,Hypertube Entrance Block,create_hypertube:hypertube_entrance
 Гипертруба,Create Hypertube,Блоки,0.2751,4.4,Рецепт: minecraft:crafting_shaped,Hypertube Block,create_hypertube:hypertube
 Hypertube Funnel,Create Hypertube,Прочее,1.42,22.72,Рецепт: minecraft:crafting_shaped,Hypertube Funnel,create_hypertube:hypertube_funnel
-Трубный датчик редстоуна,Create Hypertube,Прочее,6.5,104.0,Рецепт: minecraft:crafting_shaped,Redstone Detector Tube Attachment,create_hypertube:redstone_detector_tube_attachment
+Трубный датчик редстоуна,Create Hypertube,Прочее,6.5,104,Рецепт: minecraft:crafting_shaped,Redstone Detector Tube Attachment,create_hypertube:redstone_detector_tube_attachment
 Трубный сканер,Create Hypertube,Прочее,14.71,235.36,Рецепт: create:sequenced_assembly,Tube Scanner Attachment,create_hypertube:tube_scanner_attachment
 Mechanical Wolf Processor,Create Mechanical Companion,Материалы,12.73,203.68,Рецепт: create:deploying,Mechanical Wolf Processor,createmechanicalcompanion:mechanical_wolf_processor
 Netherite Plates,Create Mechanical Companion,Материалы,225.77,3612.32,Рецепт: create:deploying,Netherite Plates,createmechanicalcompanion:netherite_plates
@@ -2896,7 +2896,7 @@ Thorium Ore,Create Nuclear,Блоки,3,48,Базовая цена (сырьё/�
 Каркас реактора,Create Nuclear,Блоки,85.46,1367.36,Рецепт: create:mechanical_crafting,Reactor Frame,createnuclear:reactor_frame
 Контроллер реактора,Create Nuclear,Блоки,1098.27,17572.32,Рецепт: create:mechanical_crafting,Reactor Controller,createnuclear:reactor_controller
 Мелкие автунитовые кирпичи,Create Nuclear,Блоки,0.05,0.8,Рецепт: minecraft:stonecutting,Small Autunite Bricks,createnuclear:small_autunite_bricks
-Обогащающий костер,Create Nuclear,Блоки,184.25,2948.0,Рецепт: minecraft:crafting_shaped,Enriching Campfire,createnuclear:enriching_campfire
+Обогащающий костер,Create Nuclear,Блоки,184.25,2948,Рецепт: minecraft:crafting_shaped,Enriching Campfire,createnuclear:enriching_campfire
 Обогащенная почва душ,Create Nuclear,Блоки,167.29,2676.64,Рецепт: minecraft:crafting_shaped,Enriched Soul Soil,createnuclear:enriched_soul_soil
 Ограда из мелкого автунитового кирпича,Create Nuclear,Блоки,0.05,0.8,Рецепт: minecraft:stonecutting,Small Autunite Brick Wall,createnuclear:small_autunite_brick_wall
 Ограда из полированного резного автунита,Create Nuclear,Блоки,0.05,0.8,Рецепт: minecraft:stonecutting,Polished Cut Autunite Wall,createnuclear:polished_cut_autunite_wall
@@ -2985,9 +2985,9 @@ Brass Exoskeleton,Create Stuff 'N Additions,Броня,269.04,4304.64,Рецеп
 Латунный реактивный ранец,Create Stuff 'N Additions,Броня,40.85,653.6,Рецепт: create:mechanical_crafting,Brass Jetpack,create_sa:brass_jetpack_chestplate
 Латунный шлем,Create Stuff 'N Additions,Броня,4.74,75.84,Рецепт: minecraft:crafting_shaped,Brass Helmet,create_sa:brass_helmet
 Латунный экзоскелет,Create Stuff 'N Additions,Броня,57.59,921.44,Рецепт: create:mechanical_crafting,Brass Exoskeleton,create_sa:brass_exoskeleton_chestplate
-Медные ботинки,Create Stuff 'N Additions,Броня,2.75,44.0,Рецепт: minecraft:crafting_shaped,Copper Boots,create_sa:copper_boots
+Медные ботинки,Create Stuff 'N Additions,Броня,2.75,44,Рецепт: minecraft:crafting_shaped,Copper Boots,create_sa:copper_boots
 Медные поножи,Create Stuff 'N Additions,Броня,4.81,76.96,Рецепт: minecraft:crafting_shaped,Copper Leggings,create_sa:copper_leggings
-Медный нагрудник,Create Stuff 'N Additions,Броня,5.5,88.0,Рецепт: minecraft:crafting_shaped,Copper Chestplate,create_sa:copper_chestplate
+Медный нагрудник,Create Stuff 'N Additions,Броня,5.5,88,Рецепт: minecraft:crafting_shaped,Copper Chestplate,create_sa:copper_chestplate
 Медный реактивный ранец,Create Stuff 'N Additions,Броня,7.56,120.96,Рецепт: minecraft:crafting_shaped,Copper Jetpack,create_sa:copper_jetpack_chestplate
 Медный шлем,Create Stuff 'N Additions,Броня,3.44,55.04,Рецепт: minecraft:crafting_shaped,Copper Helmet,create_sa:copper_helmet
 Медный экзоскелет,Create Stuff 'N Additions,Броня,19.8,316.8,Рецепт: minecraft:crafting_shaped,Copper Exoskeleton,create_sa:copper_exoskeleton_chestplate
@@ -3057,7 +3057,7 @@ Brass Exoskeleton,Create Stuff 'N Additions,Броня,269.04,4304.64,Рецеп
 Кусачки,Create Warnautics,Инструменты,2.84,45.44,Рецепт: minecraft:crafting_shaped,Wire Cutters,cbc_more_content:wire_cutters
 Моток растяжки,Create Warnautics,Материалы,1.05,16.8,Рецепт: minecraft:crafting_shaped,Tripwire Coil,cbc_more_content:tripwire_coil
 Большая бомба,Create Warnautics,Оружие и боеприпасы,43.37,693.92,Рецепт: create:mechanical_crafting,Large Bomb,cbc_more_content:large_bomb
-Заряд C4,Create Warnautics,Оружие и боеприпасы,16.25,260.0,Рецепт: create:mechanical_crafting,C4 Charge,cbc_more_content:c4
+Заряд C4,Create Warnautics,Оружие и боеприпасы,16.25,260,Рецепт: create:mechanical_crafting,C4 Charge,cbc_more_content:c4
 Крылатая ракета,Create Warnautics,Оружие и боеприпасы,49.61,793.76,Рецепт: create:mechanical_crafting,Cruise Missile,cbc_more_content:cruise_missile
 Малая бомба,Create Warnautics,Оружие и боеприпасы,11.57,185.12,Рецепт: minecraft:crafting_shaped,Small Bomb,cbc_more_content:small_bomb
 Малая бомба,Create Warnautics,Оружие и боеприпасы,11.62,185.92,Правило: вариант предмета cbc_more_content:small_bomb,Small Bomb,cbc_more_content:small_bomb_2
@@ -3071,7 +3071,7 @@ Brass Exoskeleton,Create Stuff 'N Additions,Броня,269.04,4304.64,Рецеп
 Гироскоп,Create: Aeroworks,Блоки,16.73,267.68,Рецепт: minecraft:crafting_shapeless,Gyroscope,aeroworks:gyroscope
 Джойстик,Create: Aeroworks,Блоки,12.02,192.32,Рецепт: create:mechanical_crafting,Joystick,aeroworks:joystick
 Заполняемый пост управления,Create: Aeroworks,Блоки,19.42,310.72,Рецепт: minecraft:crafting_shapeless,Copycat Control Stand,aeroworks:copycat_control_stand
-Заполняемый пульт управления,Create: Aeroworks,Блоки,19.75,316.0,Рецепт: minecraft:crafting_shapeless,Copycat Control Desk,aeroworks:copycat_control_desk
+Заполняемый пульт управления,Create: Aeroworks,Блоки,19.75,316,Рецепт: minecraft:crafting_shapeless,Copycat Control Desk,aeroworks:copycat_control_desk
 Механический сервопривод,Create: Aeroworks,Блоки,15.45,247.2,Рецепт: minecraft:crafting_shaped,Mechanical Servo,aeroworks:mechanical_servo
 Пост управления,Create: Aeroworks,Блоки,17.44,279.04,Рецепт: minecraft:crafting_shaped,Control Stand,aeroworks:control_stand
 Пульт управления,Create: Aeroworks,Блоки,17.74,283.84,Рецепт: minecraft:crafting_shaped,Control Desk,aeroworks:control_desk
@@ -3089,14 +3089,14 @@ Brass Exoskeleton,Create Stuff 'N Additions,Броня,269.04,4304.64,Рецеп
 Медная штурвальная колонка,Create: Aeroworks,Прочее,12.76,204.16,Рецепт: aeroworks:transform_module,Copper Yoke Module,aeroworks:copper_yoke_module
 Медный модуль джойстика,Create: Aeroworks,Прочее,8.78,140.48,Рецепт: aeroworks:transform_module,Copper Joystick Module,aeroworks:copper_joystick_module
 Медный модуль кнопки,Create: Aeroworks,Прочее,9.23,147.68,Рецепт: aeroworks:transform_module,Copper Button Module,aeroworks:copper_button_module
-Медный модуль кнопочной панели,Create: Aeroworks,Прочее,12.5,200.0,Рецепт: aeroworks:transform_module,Copper Button Panel Module,aeroworks:copper_button_panel_module
+Медный модуль кнопочной панели,Create: Aeroworks,Прочее,12.5,200,Рецепт: aeroworks:transform_module,Copper Button Panel Module,aeroworks:copper_button_panel_module
 Медный модуль педали,Create: Aeroworks,Прочее,8.14,130.24,Рецепт: aeroworks:transform_module,Copper Pedal Module,aeroworks:copper_pedal_module
 Медный модуль рычага,Create: Aeroworks,Прочее,8.46,135.36,Рецепт: aeroworks:transform_module,Copper Lever Module,aeroworks:copper_lever_module
 Медный модуль штурвала,Create: Aeroworks,Прочее,11.33,181.28,Рецепт: aeroworks:transform_module,Copper Wheel Module,aeroworks:copper_wheel_module
 Медный сектор газа,Create: Aeroworks,Прочее,34.78,556.48,Рецепт: aeroworks:transform_module,Copper Throttle Quadrant,aeroworks:copper_throttle_quadrant_module
 Модуль джойстика,Create: Aeroworks,Прочее,7.01,112.16,Рецепт: minecraft:crafting_shaped,Joystick Module,aeroworks:joystick_module
 Модуль кнопки,Create: Aeroworks,Прочее,7.4,118.4,Рецепт: minecraft:crafting_shaped,Button Module,aeroworks:button_module
-Модуль кнопочной панели,Create: Aeroworks,Прочее,10.25,164.0,Рецепт: minecraft:crafting_shaped,Button Panel Module,aeroworks:button_panel_module
+Модуль кнопочной панели,Create: Aeroworks,Прочее,10.25,164,Рецепт: minecraft:crafting_shaped,Button Panel Module,aeroworks:button_panel_module
 Модуль педали,Create: Aeroworks,Прочее,6.46,103.36,Рецепт: minecraft:crafting_shaped,Pedal Module,aeroworks:pedal_module
 Модуль рычага,Create: Aeroworks,Прочее,6.73,107.68,Рецепт: minecraft:crafting_shaped,Lever Module,aeroworks:lever_module
 Модуль штурвала,Create: Aeroworks,Прочее,9.22,147.52,Рецепт: minecraft:crafting_shaped,Wheel Module,aeroworks:wheel_module
@@ -3254,7 +3254,7 @@ Fan Chocolate Coating Catalyst,Create: Connected,Еда,,,Нет цены: не�
 Вертикальная шестисторонняя угловая передача,Create: Connected,Материалы,0.6479,10.37,Рецепт: minecraft:crafting_shapeless,Vertical 6-way Gearbox,create_connected:vertical_six_way_gearbox
 Инвертированная реверсивная передача,Create: Connected,Материалы,0.5041,8.07,Рецепт: minecraft:crafting_shapeless,Inverted Gearshift,create_connected:inverted_gearshift
 Латунная угловая передача,Create: Connected,Материалы,6.58,105.28,Рецепт: minecraft:crafting_shaped,Brass Gearbox,create_connected:brass_gearbox
-Параллельная угловая передача,Create: Connected,Материалы,0.5625,9.0,Рецепт: minecraft:crafting_shapeless,Parallel Gearbox,create_connected:parallel_gearbox
+Параллельная угловая передача,Create: Connected,Материалы,0.5625,9,Рецепт: minecraft:crafting_shapeless,Parallel Gearbox,create_connected:parallel_gearbox
 Шестисторонняя угловая передача,Create: Connected,Материалы,0.589,9.42,Рецепт: minecraft:crafting_shaped,6-way Gearbox,create_connected:six_way_gearbox
 Заряженный кинетический накопитель,Create: Connected,Оружие и боеприпасы,,,Нет цены: нет рецепта или база не задана,Charged Kinetic Battery,create_connected:charged_kinetic_battery
 Встроенный передатчик сигнала,Create: Connected,Прочее,3.04,48.64,Рецепт: minecraft:crafting_shapeless,Linked Transmitter,create_connected:linked_transmitter
@@ -3270,41 +3270,41 @@ Fan Chocolate Coating Catalyst,Create: Connected,Еда,,,Нет цены: не�
 Заполняемая вертикальная ступенька,Create: Copycats+,Блоки,0.2188,3.5,Рецепт: minecraft:stonecutting,Copycat Vertical Step,copycats:copycat_vertical_step
 Заполняемая горизонтальная половина слоя,Create: Copycats+,Блоки,0.0547,0.88,Рецепт: minecraft:stonecutting,Copycat Stacked Half Layer,copycats:copycat_stacked_half_layer
 Заполняемая грань кубика,Create: Copycats+,Блоки,0.0547,0.88,Рецепт: minecraft:stonecutting,Copycat Byte Panel,copycats:copycat_byte_panel
-Заполняемая дверь,Create: Copycats+,Блоки,0.875,14.0,Рецепт: minecraft:stonecutting,Copycat Door,copycats:copycat_door
+Заполняемая дверь,Create: Copycats+,Блоки,0.875,14,Рецепт: minecraft:stonecutting,Copycat Door,copycats:copycat_door
 Заполняемая деревянная кнопка,Create: Copycats+,Блоки,0.2188,3.5,Рецепт: minecraft:stonecutting,Copycat Wooden Button,copycats:copycat_wooden_button
 Заполняемая железная дверь,Create: Copycats+,Блоки,3.38,54.08,Рецепт: minecraft:crafting_shapeless,Copycat Iron Door,copycats:copycat_iron_door
 Заполняемая жидкостная труба,Create: Copycats+,Блоки,0.8645,13.83,Рецепт: minecraft:crafting_shapeless,Copycat Fluid Pipe,copycats:copycat_fluid_pipe
-Заполняемая калитка,Create: Copycats+,Блоки,0.875,14.0,Рецепт: minecraft:stonecutting,Copycat Fence Gate,copycats:copycat_fence_gate
+Заполняемая калитка,Create: Copycats+,Блоки,0.875,14,Рецепт: minecraft:stonecutting,Copycat Fence Gate,copycats:copycat_fence_gate
 Заполняемая каменная кнопка,Create: Copycats+,Блоки,0.2188,3.5,Рецепт: minecraft:stonecutting,Copycat Stone Button,copycats:copycat_stone_button
 Заполняемая лестница,Create: Copycats+,Блоки,0.1458,2.33,Рецепт: minecraft:stonecutting,Copycat Ladder,copycats:copycat_ladder
-Заполняемая ограда,Create: Copycats+,Блоки,0.875,14.0,Рецепт: minecraft:stonecutting,Copycat Wall,copycats:copycat_wall
+Заполняемая ограда,Create: Copycats+,Блоки,0.875,14,Рецепт: minecraft:stonecutting,Copycat Wall,copycats:copycat_wall
 Заполняемая пластина,Create: Copycats+,Блоки,0.1094,1.75,Рецепт: minecraft:stonecutting,Copycat Board,copycats:copycat_board
-Заполняемая плита,Create: Copycats+,Блоки,0.4375,7.0,Рецепт: minecraft:stonecutting,Copycat Slab,copycats:copycat_slab
+Заполняемая плита,Create: Copycats+,Блоки,0.4375,7,Рецепт: minecraft:stonecutting,Copycat Slab,copycats:copycat_slab
 Заполняемая половина панели,Create: Copycats+,Блоки,0.1094,1.75,Рецепт: minecraft:stonecutting,Copycat Half Panel,copycats:copycat_half_panel
 Заполняемая половина слоя,Create: Copycats+,Блоки,0.0547,0.88,Рецепт: minecraft:stonecutting,Copycat Half Layer,copycats:copycat_half_layer
-Заполняемая раздвижная дверь,Create: Copycats+,Блоки,0.875,14.0,Рецепт: minecraft:stonecutting,Copycat Sliding Door,copycats:copycat_sliding_door
+Заполняемая раздвижная дверь,Create: Copycats+,Блоки,0.875,14,Рецепт: minecraft:stonecutting,Copycat Sliding Door,copycats:copycat_sliding_door
 Заполняемая серединная панель,Create: Copycats+,Блоки,0.1094,1.75,Рецепт: minecraft:stonecutting,Copycat Flat Pane,copycats:copycat_flat_pane
-Заполняемая складная дверь,Create: Copycats+,Блоки,0.875,14.0,Рецепт: minecraft:stonecutting,Copycat Folding Door,copycats:copycat_folding_door
+Заполняемая складная дверь,Create: Copycats+,Блоки,0.875,14,Рецепт: minecraft:stonecutting,Copycat Folding Door,copycats:copycat_folding_door
 Заполняемая составная панель,Create: Copycats+,Блоки,0.1094,1.75,Рецепт: minecraft:stonecutting,Copycat Pane,copycats:copycat_pane
 Заполняемая шестерня,Create: Copycats+,Блоки,0.2918,4.67,Рецепт: minecraft:crafting_shapeless,Copycat Cogwheel,copycats:copycat_cogwheel
-Заполняемые вертикальные ступеньки,Create: Copycats+,Блоки,0.875,14.0,Рецепт: minecraft:stonecutting,Copycat Vertical Stairs,copycats:copycat_vertical_stairs
-Заполняемые ступеньки,Create: Copycats+,Блоки,0.875,14.0,Рецепт: minecraft:stonecutting,Copycat Stairs,copycats:copycat_stairs
-Заполняемый блок,Create: Copycats+,Блоки,0.875,14.0,Рецепт: minecraft:stonecutting,Copycat Block,copycats:copycat_block
+Заполняемые вертикальные ступеньки,Create: Copycats+,Блоки,0.875,14,Рецепт: minecraft:stonecutting,Copycat Vertical Stairs,copycats:copycat_vertical_stairs
+Заполняемые ступеньки,Create: Copycats+,Блоки,0.875,14,Рецепт: minecraft:stonecutting,Copycat Stairs,copycats:copycat_stairs
+Заполняемый блок,Create: Copycats+,Блоки,0.875,14,Рецепт: minecraft:stonecutting,Copycat Block,copycats:copycat_block
 Заполняемый вал,Create: Copycats+,Блоки,0.2188,3.5,Рецепт: minecraft:stonecutting,Copycat Shaft,copycats:copycat_shaft
-Заполняемый вертикальный склон,Create: Copycats+,Блоки,0.4375,7.0,Рецепт: minecraft:stonecutting,Copycat Vertical Slope,copycats:copycat_vertical_slope
+Заполняемый вертикальный склон,Create: Copycats+,Блоки,0.4375,7,Рецепт: minecraft:stonecutting,Copycat Vertical Slope,copycats:copycat_vertical_slope
 Заполняемый вертикальный срез,Create: Copycats+,Блоки,0.0547,0.88,Рецепт: minecraft:stonecutting,Copycat Vertical Slice,copycats:copycat_vertical_slice
-Заполняемый железный люк,Create: Copycats+,Блоки,0.4375,7.0,Рецепт: minecraft:stonecutting,Copycat Iron Trapdoor,copycats:copycat_iron_trapdoor
-Заполняемый забор,Create: Copycats+,Блоки,0.875,14.0,Рецепт: minecraft:stonecutting,Copycat Fence,copycats:copycat_fence
+Заполняемый железный люк,Create: Copycats+,Блоки,0.4375,7,Рецепт: minecraft:stonecutting,Copycat Iron Trapdoor,copycats:copycat_iron_trapdoor
+Заполняемый забор,Create: Copycats+,Блоки,0.875,14,Рецепт: minecraft:stonecutting,Copycat Fence,copycats:copycat_fence
 Заполняемый кубик,Create: Copycats+,Блоки,0.1094,1.75,Рецепт: minecraft:stonecutting,Copycat Byte,copycats:copycat_byte
 Заполняемый люк,Create: Copycats+,Блоки,0.2188,3.5,Рецепт: minecraft:stonecutting,Copycat Trapdoor,copycats:copycat_trapdoor
-Заполняемый неосязаемый блок,Create: Copycats+,Блоки,0.875,14.0,Рецепт: minecraft:stonecutting,Copycat Ghost Block,copycats:copycat_ghost_block
-Заполняемый склон,Create: Copycats+,Блоки,0.4375,7.0,Рецепт: minecraft:stonecutting,Copycat Slope,copycats:copycat_slope
+Заполняемый неосязаемый блок,Create: Copycats+,Блоки,0.875,14,Рецепт: minecraft:stonecutting,Copycat Ghost Block,copycats:copycat_ghost_block
+Заполняемый склон,Create: Copycats+,Блоки,0.4375,7,Рецепт: minecraft:stonecutting,Copycat Slope,copycats:copycat_slope
 Заполняемый склоновый слой,Create: Copycats+,Блоки,0.1094,1.75,Рецепт: minecraft:stonecutting,Copycat Slope Layer,copycats:copycat_slope_layer
 Заполняемый слой,Create: Copycats+,Блоки,0.1094,1.75,Рецепт: minecraft:stonecutting,Copycat Layer,copycats:copycat_layer
 Заполняемый срез,Create: Copycats+,Блоки,0.0547,0.88,Рецепт: minecraft:stonecutting,Copycat Slice,copycats:copycat_slice
 Заполняемый срез кубика,Create: Copycats+,Блоки,0.0547,0.88,Рецепт: minecraft:stonecutting,Copycat Corner Slice,copycats:copycat_corner_slice
-Заполняемая большегрузная весовая пластина,Create: Copycats+,Материалы,0.4375,7.0,Рецепт: minecraft:stonecutting,Copycat Heavy Weighted Pressure Plate,copycats:copycat_heavy_weighted_pressure_plate
-Заполняемая весовая пластина,Create: Copycats+,Материалы,0.4375,7.0,Рецепт: minecraft:stonecutting,Copycat Light Weighted Pressure Plate,copycats:copycat_light_weighted_pressure_plate
+Заполняемая большегрузная весовая пластина,Create: Copycats+,Материалы,0.4375,7,Рецепт: minecraft:stonecutting,Copycat Heavy Weighted Pressure Plate,copycats:copycat_heavy_weighted_pressure_plate
+Заполняемая весовая пластина,Create: Copycats+,Материалы,0.4375,7,Рецепт: minecraft:stonecutting,Copycat Light Weighted Pressure Plate,copycats:copycat_light_weighted_pressure_plate
 Заполняемая деревянная нажимная плита,Create: Copycats+,Материалы,0.2188,3.5,Рецепт: minecraft:stonecutting,Copycat Wooden Pressure Plate,copycats:copycat_wooden_pressure_plate
 Заполняемая каменная нажимная плита,Create: Copycats+,Материалы,0.2188,3.5,Рецепт: minecraft:stonecutting,Copycat Stone Pressure Plate,copycats:copycat_stone_pressure_plate
 Заполняемая коробка,Create: Copycats+,Прочее,0.7219,11.55,Рецепт: minecraft:crafting_shaped,Copycat Box,copycats:copycat_box
@@ -3487,7 +3487,7 @@ Street Light,Create: New Age,Блоки,1.67,26.72,Рецепт: minecraft:craft
 Укреплённый электромотор,Create: New Age,Блоки,55.54,888.64,Рецепт: create:mechanical_crafting,Reinforced Motor,create_new_age:reinforced_motor
 Усиленный электромотор,Create: New Age,Блоки,2.7,43.2,Рецепт: minecraft:crafting_shaped,Advanced Motor,create_new_age:advanced_motor
 Электрический коннектор,Create: New Age,Блоки,0.3479,5.57,Рецепт: minecraft:crafting_shaped,Electrical Connector,create_new_age:electrical_connector
-Углеродный накопитель,Create: New Age,Инструменты,1.25,20.0,Рецепт: minecraft:crafting_shaped,Carbon Brushes,create_new_age:carbon_brushes
+Углеродный накопитель,Create: New Age,Инструменты,1.25,20,Рецепт: minecraft:crafting_shaped,Carbon Brushes,create_new_age:carbon_brushes
 Blank Circuit,Create: New Age,Материалы,0.4054,6.49,Рецепт: create:compacting,Blank Circuit,create_new_age:blank_circuit
 Copper Circuit,Create: New Age,Материалы,0.7038,11.26,Рецепт: create:deploying,Copper Circuit,create_new_age:copper_circuit
 Copper Wire Block,Create: New Age,Материалы,0.9092,14.55,Рецепт: minecraft:crafting_shaped,Copper Wire Block,create_new_age:copper_wire_block
@@ -3518,7 +3518,7 @@ Overcharged Iron Wire Block,Create: New Age,Оружие и боеприпасы
 Точка розлива,Create: Numismatics,Блоки,18.64,298.24,Рецепт: minecraft:crafting_shaped,Salepoint,numismatics:salepoint
 Всполох-банкир,Create: Numismatics,Материалы,,,Нет цены: нет рецепта или база не задана,Blaze Banker,numismatics:blaze_banker
 Шестерёнка,Create: Numismatics,Материалы,1,16,Базовая цена (сырьё/добыча),Cog,numismatics:cog
-Звёздочка,Create: Numismatics,Оружие и боеприпасы,0.25,4.0,Базовая цена (сырьё/добыча),Sprocket,numismatics:sprocket
+Звёздочка,Create: Numismatics,Оружие и боеприпасы,0.25,4,Базовая цена (сырьё/добыча),Sprocket,numismatics:sprocket
 Белая авторизованная карта,Create: Numismatics,Прочее,7.81,124.96,Рецепт: minecraft:crafting_shaped,White Authorized Card,numismatics:white_authorized_card
 Белая банковская карта,Create: Numismatics,Прочее,5.91,94.56,Рецепт: minecraft:crafting_shaped,White Bank Card,numismatics:white_card
 Белая идентификационная карта,Create: Numismatics,Прочее,1.41,22.56,Рецепт: minecraft:crafting_shaped,White ID Card,numismatics:white_id_card
@@ -3564,7 +3564,7 @@ Overcharged Iron Wire Block,Create: New Age,Оружие и боеприпасы
 Синяя банковская карта,Create: Numismatics,Прочее,5.91,94.56,Рецепт: minecraft:crafting_shaped,Blue Bank Card,numismatics:blue_card
 Синяя идентификационная карта,Create: Numismatics,Прочее,1.41,22.56,Рецепт: minecraft:crafting_shaped,Blue ID Card,numismatics:blue_id_card
 Солнышко,Create: Numismatics,Прочее,64,1024,Базовая цена (сырьё/добыча),Sun,numismatics:sun
-Фаска,Create: Numismatics,Прочее,0.125,2.0,Базовая цена (сырьё/добыча),Bevel,numismatics:bevel
+Фаска,Create: Numismatics,Прочее,0.125,2,Базовая цена (сырьё/добыча),Bevel,numismatics:bevel
 Фиолетовая авторизованная карта,Create: Numismatics,Прочее,7.81,124.96,Рецепт: minecraft:crafting_shaped,Purple Authorized Card,numismatics:purple_authorized_card
 Фиолетовая банковская карта,Create: Numismatics,Прочее,5.91,94.56,Рецепт: minecraft:crafting_shaped,Purple Bank Card,numismatics:purple_card
 Фиолетовая идентификационная карта,Create: Numismatics,Прочее,1.41,22.56,Рецепт: minecraft:crafting_shaped,Purple ID Card,numismatics:purple_id_card
@@ -3747,11 +3747,11 @@ Wide Phantom Train Track,Create: Steam 'n' Rails 1.21.1,Блоки,0.1594,2.55,�
 Бирюзовый локомотивный люк,Create: Steam 'n' Rails 1.21.1,Блоки,1.63,26.08,Рецепт: minecraft:crafting_shapeless,Cyan Locometal Trapdoor,railways:cyan_locometal_trapdoor
 Бирюзовый локомотивный скоб-трап,Create: Steam 'n' Rails 1.21.1,Блоки,0.713,11.41,Рецепт: minecraft:stonecutting,Cyan Locometal Rung Ladder,railways:cyan_locometal_rung_ladder
 Блок локомотивного железа,Create: Steam 'n' Rails 1.21.1,Блоки,1.24,19.84,Рецепт: minecraft:stonecutting,Slashed Locometal,railways:slashed_locometal
-Блок локомотивного железа в железной окантовке,Create: Steam 'n' Rails 1.21.1,Блоки,1.5,24.0,Рецепт: minecraft:crafting_shaped,Iron Wrapped Locometal,railways:iron_wrapped_locometal
+Блок локомотивного железа в железной окантовке,Create: Steam 'n' Rails 1.21.1,Блоки,1.5,24,Рецепт: minecraft:crafting_shaped,Iron Wrapped Locometal,railways:iron_wrapped_locometal
 Блок локомотивного железа в латунной окантовке,Create: Steam 'n' Rails 1.21.1,Блоки,1.48,23.68,Рецепт: minecraft:crafting_shaped,Brass Wrapped Locometal,railways:brass_wrapped_locometal
 Блок локомотивного железа в медной окантовке,Create: Steam 'n' Rails 1.21.1,Блоки,1.45,23.2,Рецепт: minecraft:crafting_shaped,Copper Wrapped Locometal,railways:copper_wrapped_locometal
 Блок локомотивной вентиляции,Create: Steam 'n' Rails 1.21.1,Блоки,1.24,19.84,Рецепт: minecraft:stonecutting,Locometal Vent,railways:locometal_vent
-Блок тайного хода подмастерья,Create: Steam 'n' Rails 1.21.1,Блоки,0.25,4.0,Рецепт: minecraft:stonecutting,Vent Block,railways:conductor_vent
+Блок тайного хода подмастерья,Create: Steam 'n' Rails 1.21.1,Блоки,0.25,4,Рецепт: minecraft:stonecutting,Vent Block,railways:conductor_vent
 Большой буфер,Create: Steam 'n' Rails 1.21.1,Блоки,0.5805,9.29,Рецепт: minecraft:crafting_shaped,Big Buffer,railways:big_buffer
 Бордовая локомотивная дверь,Create: Steam 'n' Rails 1.21.1,Блоки,1.61,25.76,Рецепт: minecraft:crafting_shapeless,Maroon Hinged Locometal Door,railways:maroon_hinged_locometal_door
 Бордовая локомотивная дымовая камера,Create: Steam 'n' Rails 1.21.1,Блоки,1.43,22.88,Рецепт: create:mixing,Maroon Locometal Smokebox,railways:maroon_locometal_smokebox
@@ -4060,7 +4060,7 @@ Wide Phantom Train Track,Create: Steam 'n' Rails 1.21.1,Блоки,0.1594,2.55,�
 Известковый локомотивный люк,Create: Steam 'n' Rails 1.21.1,Блоки,1.63,26.08,Рецепт: minecraft:crafting_shapeless,Limestone Locometal Trapdoor,railways:limestone_locometal_trapdoor
 Известковый локомотивный скоб-трап,Create: Steam 'n' Rails 1.21.1,Блоки,0.713,11.41,Рецепт: minecraft:stonecutting,Limestone Locometal Rung Ladder,railways:limestone_locometal_rung_ladder
 Катаный блок локомотивного железа,Create: Steam 'n' Rails 1.21.1,Блоки,1.24,19.84,Рецепт: minecraft:stonecutting,Riveted Locometal,railways:riveted_locometal
-Конусообразный локомотивный дымоход,Create: Steam 'n' Rails 1.21.1,Блоки,4.5,72.0,Рецепт: minecraft:crafting_shaped,Woodburner Smokestack,railways:smokestack_woodburner
+Конусообразный локомотивный дымоход,Create: Steam 'n' Rails 1.21.1,Блоки,4.5,72,Рецепт: minecraft:crafting_shaped,Woodburner Smokestack,railways:smokestack_woodburner
 Коричневая локомотивная дверь,Create: Steam 'n' Rails 1.21.1,Блоки,1.61,25.76,Рецепт: minecraft:crafting_shapeless,Brown Hinged Locometal Door,railways:brown_hinged_locometal_door
 Коричневая локомотивная дымовая камера,Create: Steam 'n' Rails 1.21.1,Блоки,1.43,22.88,Рецепт: create:mixing,Brown Locometal Smokebox,railways:brown_locometal_smokebox
 Коричневая локомотивная дымовая камера в железной окантовке,Create: Steam 'n' Rails 1.21.1,Блоки,1.71,27.36,Рецепт: minecraft:stonecutting,Brown Iron Wrapped Locometal Smokebox,railways:brown_iron_wrapped_locometal_smokebox
@@ -4145,14 +4145,14 @@ Wide Phantom Train Track,Create: Steam 'n' Rails 1.21.1,Блоки,0.1594,2.55,�
 Латунный стрелочный перевод,Create: Steam 'n' Rails 1.21.1,Блоки,5.82,93.12,Рецепт: minecraft:crafting_shaped,Brass Track Switch,railways:track_switch_brass
 Локомотивная дверь,Create: Steam 'n' Rails 1.21.1,Блоки,1.4,22.4,Рецепт: minecraft:crafting_shapeless,Hinged Locometal Door,railways:hinged_locometal_door
 Локомотивная дымовая камера,Create: Steam 'n' Rails 1.21.1,Блоки,1.24,19.84,Рецепт: minecraft:stonecutting,Locometal Smokebox,railways:locometal_smokebox
-Локомотивная дымовая камера в железной окантовке,Create: Steam 'n' Rails 1.21.1,Блоки,1.5,24.0,Рецепт: minecraft:stonecutting,Iron Wrapped Locometal Smokebox,railways:iron_wrapped_locometal_smokebox
+Локомотивная дымовая камера в железной окантовке,Create: Steam 'n' Rails 1.21.1,Блоки,1.5,24,Рецепт: minecraft:stonecutting,Iron Wrapped Locometal Smokebox,railways:iron_wrapped_locometal_smokebox
 Локомотивная дымовая камера в латунной окантовке,Create: Steam 'n' Rails 1.21.1,Блоки,1.48,23.68,Рецепт: minecraft:stonecutting,Brass Wrapped Locometal Smokebox,railways:wrapped_locometal_smokebox
 Локомотивная дымовая камера в медной окантовке,Create: Steam 'n' Rails 1.21.1,Блоки,1.45,23.2,Рецепт: minecraft:stonecutting,Copper Wrapped Locometal Smokebox,railways:copper_wrapped_locometal_smokebox
 Локомотивная лестница,Create: Steam 'n' Rails 1.21.1,Блоки,0.6188,9.9,Рецепт: minecraft:stonecutting,Locometal End Ladder,railways:locometal_end_ladder
 Локомотивное окно,Create: Steam 'n' Rails 1.21.1,Блоки,1.38,22.08,Рецепт: minecraft:crafting_shapeless,Single Pane Locometal Window,railways:single_pane_locometal_window
 Локомотивный котёл,Create: Steam 'n' Rails 1.21.1,Блоки,4.94,79.04,Рецепт: create:mechanical_crafting,Locometal Boiler,railways:locometal_boiler
 Локомотивный котёл в железной окантовке,Create: Steam 'n' Rails 1.21.1,Блоки,5.55,88.8,Рецепт: create:mechanical_crafting,Iron Wrapped Locometal Boiler,railways:iron_wrapped_locometal_boiler
-Локомотивный котёл в латунной окантовке,Create: Steam 'n' Rails 1.21.1,Блоки,5.5,88.0,Рецепт: create:mechanical_crafting,Brass Wrapped Locometal Boiler,railways:brass_wrapped_locometal_boiler
+Локомотивный котёл в латунной окантовке,Create: Steam 'n' Rails 1.21.1,Блоки,5.5,88,Рецепт: create:mechanical_crafting,Brass Wrapped Locometal Boiler,railways:brass_wrapped_locometal_boiler
 Локомотивный котёл в медной окантовке,Create: Steam 'n' Rails 1.21.1,Блоки,5.43,86.88,Рецепт: create:mechanical_crafting,Copper Wrapped Locometal Boiler,railways:copper_wrapped_locometal_boiler
 Локомотивный люк,Create: Steam 'n' Rails 1.21.1,Блоки,1.42,22.72,Рецепт: minecraft:crafting_shapeless,Locometal Trapdoor,railways:locometal_trapdoor
 Локомотивный скоб-трап,Create: Steam 'n' Rails 1.21.1,Блоки,0.6188,9.9,Рецепт: minecraft:stonecutting,Locometal Rung Ladder,railways:locometal_rung_ladder
@@ -5004,7 +5004,7 @@ Wide Phantom Train Track,Create: Steam 'n' Rails 1.21.1,Блоки,0.1594,2.55,�
 Широкий железнодорожный путь на эбеновых шпалах,Create: Steam 'n' Rails 1.21.1,Блоки,,,Нет цены: нет рецепта или база не задана,Wide Ebony Train Track,railways:track_byg_ebony_wide
 Широкий железнодорожный путь на эндерняковых шпалах,Create: Steam 'n' Rails 1.21.1,Блоки,0.3764,6.02,Рецепт: create:sequenced_assembly,Wide Ender Train Track,railways:track_ender_wide
 Широкий железнодорожный путь на эфирных шпалах,Create: Steam 'n' Rails 1.21.1,Блоки,,,Нет цены: нет рецепта или база не задана,Wide Ether Train Track,railways:track_byg_ether_wide
-Широкий локомотивный дымоход,Create: Steam 'n' Rails 1.21.1,Блоки,5.5,88.0,Рецепт: minecraft:crafting_shaped,Oilburner Smokestack,railways:smokestack_oilburner
+Широкий локомотивный дымоход,Create: Steam 'n' Rails 1.21.1,Блоки,5.5,88,Рецепт: minecraft:crafting_shaped,Oilburner Smokestack,railways:smokestack_oilburner
 Малярная кисть,Create: Steam 'n' Rails 1.21.1,Инструменты,1.14,18.24,Рецепт: minecraft:crafting_shaped,Paint Brush,railways:paint_brush
 Багряный укреплённый блок локомотивного железа,Create: Steam 'n' Rails 1.21.1,Материалы,1.43,22.88,Рецепт: create:mixing,Plated Vermilion Locometal,railways:vermilion_plated_locometal
 Белый укреплённый блок локомотивного железа,Create: Steam 'n' Rails 1.21.1,Материалы,1.43,22.88,Рецепт: create:mixing,Plated White Locometal,railways:white_plated_locometal
@@ -5154,7 +5154,7 @@ Wide Phantom Train Track,Create: Steam 'n' Rails 1.21.1,Блоки,0.1594,2.55,�
 Широкий локомотивный дымоход в медной окантовке,Create: Steam 'n' Rails 1.21.1,Прочее,5.55,88.8,Правило: вариант предмета railways:smokestack_oilburner,Copper Capped Steel Oilburner Smokestack,railways:smokestack_oilburner_copper_cap_steel
 Flamethrower Turret,CreateKaos - Base Defense,Блоки,216.76,3468.16,Рецепт: minecraft:crafting_shaped,Flamethrower Turret,ckbd:flamethrower_turret
 Blaze Canister,CreateKaos - Base Defense,Материалы,3.49,55.84,Рецепт: create:mixing,Blaze Canister,ckbd:blaze_canister
-Tesla Coil,CreateKaos - Base Defense,Материалы,225.25,3604.0,Рецепт: minecraft:crafting_shaped,Tesla Coil,ckbd:tesla_coil
+Tesla Coil,CreateKaos - Base Defense,Материалы,225.25,3604,Рецепт: minecraft:crafting_shaped,Tesla Coil,ckbd:tesla_coil
 Tesla Coil Base,CreateKaos - Base Defense,Материалы,8.59,137.44,Рецепт: minecraft:crafting_shaped,Tesla Coil Base,ckbd:tesla_base
 Tesla Coil Post,CreateKaos - Base Defense,Материалы,7.71,123.36,Рецепт: minecraft:crafting_shaped,Tesla Coil Post,ckbd:tesla_pole
 Cluster Missile,CreateKaos - Base Defense,Оружие и боеприпасы,5.78,92.48,Рецепт: create:mixing,Cluster Missile,ckbd:cluster_missile
@@ -5483,7 +5483,7 @@ Sailor Flag,Dusty Decorations,Материалы,0.1062,1.7,Рецепт: minecr
 Sailor Pennon,Dusty Decorations,Материалы,0.0941,1.51,Рецепт: minecraft:crafting_shaped,Sailor Pennon,dustydecorations:sailor_pennon
 Sailor Wallpaper,Dusty Decorations,Материалы,0.0171,0.27,Рецепт: minecraft:crafting_shaped,Sailor Wallpaper,dustydecorations:sailor_wallpaper
 Sakura Paper Lantern,Dusty Decorations,Материалы,0.235,3.76,Рецепт: minecraft:crafting_shapeless,Sakura Paper Lantern,dustydecorations:sakura_paper_lantern
-Sandstone Quoin,Dusty Decorations,Материалы,0.0624,1.0,Рецепт: minecraft:crafting_shaped,Sandstone Quoin,dustydecorations:sandstone_quoin
+Sandstone Quoin,Dusty Decorations,Материалы,0.0624,1,Рецепт: minecraft:crafting_shaped,Sandstone Quoin,dustydecorations:sandstone_quoin
 Scarlet Sea Window,Dusty Decorations,Материалы,,,Нет цены: нет рецепта или база не задана,Scarlet Sea Window,dustydecorations:scarlet_sea_window
 Scarlet Sea Window Pane,Dusty Decorations,Материалы,,,Нет цены: нет рецепта или база не задана,Scarlet Sea Window Pane,dustydecorations:scarlet_sea_window_pane
 Scarlet Seaglass,Dusty Decorations,Материалы,,,Нет цены: нет рецепта или база не задана,Scarlet Seaglass,dustydecorations:scarlet_seaglass
@@ -5583,7 +5583,7 @@ Waxed Rusted Corrugated Metal Stairs,Dusty Decorations,Материалы,,,Не
 Waxed Rusted Corrugated Metal Trapdoor,Dusty Decorations,Материалы,,,Нет цены: нет рецепта или база не задана,Waxed Rusted Corrugated Metal Trapdoor,dustydecorations:waxed_rusted_corrugated_metal_trapdoor
 Waxed Shoddy Copper Light,Dusty Decorations,Материалы,,,Нет цены: нет рецепта или база не задана,Waxed Shoddy Copper Light,dustydecorations:waxed_shoddy_copper_light
 Wedged Cleaver,Dusty Decorations,Материалы,2.48,39.68,Рецепт: minecraft:crafting_shaped,Wedged Cleaver,dustydecorations:wedged_cleaver
-Wedged Knife,Dusty Decorations,Материалы,1.25,20.0,Рецепт: minecraft:crafting_shaped,Wedged Knife,dustydecorations:wedged_knife
+Wedged Knife,Dusty Decorations,Материалы,1.25,20,Рецепт: minecraft:crafting_shaped,Wedged Knife,dustydecorations:wedged_knife
 White Cushion,Dusty Decorations,Материалы,0.3195,5.11,Рецепт: minecraft:crafting_shapeless,White Cushion,dustydecorations:white_cushion
 White Cushion Slab,Dusty Decorations,Материалы,0.1757,2.81,Рецепт: minecraft:crafting_shaped,White Cushion Slab,dustydecorations:white_cushion_slab
 White Cushion Stairs,Dusty Decorations,Материалы,0.5272,8.44,Рецепт: minecraft:crafting_shaped,White Cushion Stairs,dustydecorations:white_cushion_stairs
@@ -5928,7 +5928,7 @@ Tagilla Helmet,Fracture Point,Броня,7.04,112.64,Рецепт: fracturepoint
 Tagilla Leggings,Fracture Point,Броня,7.08,113.28,Рецепт: fracturepoint:ballistics_bench,Tagilla Leggings,fracturepoint:tagilla_leggings
 Black Hot Thermal Goggles,Fracture Point,Инструменты,255.89,4094.24,Рецепт: fracturepoint:ballistics_bench,Black Hot Thermal Goggles,fracturepoint:thermal_black_goggles
 Digital Goggles,Fracture Point,Инструменты,24.76,396.16,Рецепт: fracturepoint:ballistics_bench,Digital Goggles,fracturepoint:digital_goggles
-NVG Goggles,Fracture Point,Инструменты,6.25,100.0,Рецепт: fracturepoint:ballistics_bench,NVG Goggles,fracturepoint:nvg_goggles
+NVG Goggles,Fracture Point,Инструменты,6.25,100,Рецепт: fracturepoint:ballistics_bench,NVG Goggles,fracturepoint:nvg_goggles
 Simple NVG Goggles,Fracture Point,Инструменты,4.96,79.36,Рецепт: fracturepoint:ballistics_bench,Simple NVG Goggles,fracturepoint:simple_nvg_goggles
 Tagilla Hammer,Fracture Point,Инструменты,41.4,662.4,Рецепт: fracturepoint:ballistics_bench,Tagilla Hammer,fracturepoint:tagilla_molot
 Thermal Goggles,Fracture Point,Инструменты,259.34,4149.44,Рецепт: fracturepoint:ballistics_bench,Thermal Goggles,fracturepoint:thermal_goggles
@@ -6006,9 +6006,9 @@ Ratnik Uniform (Variant),Fracture Point,Прочее,6.06,96.96,Рецепт: fr
 Resin,Fracture Point,Прочее,0.345,5.52,Рецепт: fracturepoint:industrial_press,Resin,fracturepoint:resin
 RU Shoulderpads,Fracture Point,Прочее,4.19,67.04,Рецепт: fracturepoint:ballistics_bench,RU Shoulderpads,fracturepoint:ru_shoulderpads
 Shturmovik RU Backpack,Fracture Point,Прочее,5.47,87.52,Рецепт: fracturepoint:ballistics_bench,Shturmovik RU Backpack,fracturepoint:shturmovik_ru_backpack
-Soviet Soldier Backpack,Fracture Point,Прочее,5.5,88.0,Рецепт: fracturepoint:ballistics_bench,Soviet Soldier Backpack,fracturepoint:soviet_soldier_backpack
+Soviet Soldier Backpack,Fracture Point,Прочее,5.5,88,Рецепт: fracturepoint:ballistics_bench,Soviet Soldier Backpack,fracturepoint:soviet_soldier_backpack
 Soviet Uniform,Fracture Point,Прочее,6.07,97.12,Рецепт: fracturepoint:ballistics_bench,Soviet Uniform,fracturepoint:soviet_uniform
-Squad Leader RU Backpack,Fracture Point,Прочее,5.5,88.0,Рецепт: fracturepoint:ballistics_bench,Squad Leader RU Backpack,fracturepoint:squad_lider_ru_backpack
+Squad Leader RU Backpack,Fracture Point,Прочее,5.5,88,Рецепт: fracturepoint:ballistics_bench,Squad Leader RU Backpack,fracturepoint:squad_lider_ru_backpack
 SSO Shoulderpads,Fracture Point,Прочее,4.2,67.2,Рецепт: fracturepoint:ballistics_bench,SSO Shoulderpads,fracturepoint:sso_shoulderpads
 SSO Soldier Backpack,Fracture Point,Прочее,5.49,87.84,Рецепт: fracturepoint:ballistics_bench,SSO Soldier Backpack,fracturepoint:sso_soldier_backpack
 SSO Uniform,Fracture Point,Прочее,6.08,97.28,Рецепт: fracturepoint:ballistics_bench,SSO Uniform,fracturepoint:sso_uniform
@@ -6037,7 +6037,7 @@ Field Jerry Can,Frontline Furnishings,Блоки,5.9,94.4,Рецепт: minecraf
 Field Radio,Frontline Furnishings,Блоки,1.36,21.76,Рецепт: minecraft:crafting_shaped,Field Radio,frontline:field_radio
 Field Rucksack with Bedroll,Frontline Furnishings,Блоки,1.13,18.08,Рецепт: minecraft:crafting_shaped,Field Rucksack with Bedroll,frontline:field_rucksack
 Field Stove,Frontline Furnishings,Блоки,2.37,37.92,Рецепт: minecraft:crafting_shaped,Field Stove,frontline:field_stove
-Field Stretcher,Frontline Furnishings,Блоки,4.5,72.0,Рецепт: minecraft:crafting_shaped,Field Stretcher,frontline:field_stretcher
+Field Stretcher,Frontline Furnishings,Блоки,4.5,72,Рецепт: minecraft:crafting_shaped,Field Stretcher,frontline:field_stretcher
 Field Telephone,Frontline Furnishings,Блоки,1.88,30.08,Рецепт: minecraft:crafting_shaped,Field Telephone,frontline:field_phone
 Field Ventilation Unit,Frontline Furnishings,Блоки,7.11,113.76,Рецепт: minecraft:crafting_shaped,Field Ventilation Unit,frontline:ventilation_unit
 Field Wash Station,Frontline Furnishings,Блоки,12.91,206.56,Рецепт: minecraft:crafting_shaped,Field Wash Station,frontline:wash_station
@@ -6212,7 +6212,7 @@ Komorebi — VCR Player,Komorebi Living,Блоки,3.48,55.68,Рецепт: mine
 Komorebi — Vintage Home Telephone,Komorebi Living,Блоки,3.85,61.6,Рецепт: minecraft:crafting_shaped,Komorebi — Vintage Home Telephone,komorebi_living:telefone_antigo
 Komorebi — Wall Air Conditioner,Komorebi Living,Блоки,6.07,97.12,Рецепт: minecraft:crafting_shaped,Komorebi — Wall Air Conditioner,komorebi_living:ar_condicionado
 Komorebi — Wall Telephone,Komorebi Living,Блоки,1.1,17.6,Рецепт: minecraft:crafting_shaped,Komorebi — Wall Telephone,komorebi_living:telefone_parede
-Komorebi — Wooden Coat Rack,Komorebi Living,Блоки,0.0622,1.0,Рецепт: minecraft:crafting_shaped,Komorebi — Wooden Coat Rack,komorebi_living:cabideiro
+Komorebi — Wooden Coat Rack,Komorebi Living,Блоки,0.0622,1,Рецепт: minecraft:crafting_shaped,Komorebi — Wooden Coat Rack,komorebi_living:cabideiro
 Komorebi — Yakisoba Bowl,Komorebi Living,Блоки,0.1261,2.02,Рецепт: minecraft:crafting_shaped,Komorebi — Yakisoba Bowl,komorebi_living:yakisoba
 Komorebi — Zaisu Floor Chair,Komorebi Living,Блоки,0.1645,2.63,Рецепт: minecraft:crafting_shaped,Komorebi — Zaisu Floor Chair,komorebi_living:zaisu
 Komorebi — Cookie Tin,Komorebi Living,Еда,2.23,35.68,Рецепт: minecraft:crafting_shaped,Komorebi — Cookie Tin,komorebi_living:caixa_biscoitos
@@ -6299,7 +6299,7 @@ Acacia Mailbox,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.1518,2.43,Р
 Acacia Storage Cabinet,MrCrayfish's Furniture Mod: Refurbished,Блоки,1.3,20.8,Рецепт: refurbished_furniture:workbench_constructing,Acacia Storage Cabinet,refurbished_furniture:acacia_storage_cabinet
 Acacia Storage Jar,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.0621,0.99,Рецепт: refurbished_furniture:workbench_constructing,Acacia Storage Jar,refurbished_furniture:acacia_storage_jar
 Acacia Table,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.1138,1.82,Рецепт: refurbished_furniture:workbench_constructing,Acacia Table,refurbished_furniture:acacia_table
-Acacia Toilet,MrCrayfish's Furniture Mod: Refurbished,Блоки,8.25,132.0,Рецепт: refurbished_furniture:workbench_constructing,Acacia Toilet,refurbished_furniture:acacia_toilet
+Acacia Toilet,MrCrayfish's Furniture Mod: Refurbished,Блоки,8.25,132,Рецепт: refurbished_furniture:workbench_constructing,Acacia Toilet,refurbished_furniture:acacia_toilet
 Andesite Stepping Stones,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.0115,0.18,Рецепт: refurbished_furniture:workbench_constructing,Andesite Stepping Stones,refurbished_furniture:andesite_stepping_stones
 Azalea Hedge,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.0345,0.55,Рецепт: refurbished_furniture:workbench_constructing,Azalea Hedge,refurbished_furniture:azalea_hedge
 Birch Basin,MrCrayfish's Furniture Mod: Refurbished,Блоки,8.14,130.24,Рецепт: refurbished_furniture:workbench_constructing,Birch Basin,refurbished_furniture:birch_basin
@@ -6322,7 +6322,7 @@ Birch Mailbox,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.1518,2.43,Р�
 Birch Storage Cabinet,MrCrayfish's Furniture Mod: Refurbished,Блоки,1.3,20.8,Рецепт: refurbished_furniture:workbench_constructing,Birch Storage Cabinet,refurbished_furniture:birch_storage_cabinet
 Birch Storage Jar,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.0621,0.99,Рецепт: refurbished_furniture:workbench_constructing,Birch Storage Jar,refurbished_furniture:birch_storage_jar
 Birch Table,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.1138,1.82,Рецепт: refurbished_furniture:workbench_constructing,Birch Table,refurbished_furniture:birch_table
-Birch Toilet,MrCrayfish's Furniture Mod: Refurbished,Блоки,8.25,132.0,Рецепт: refurbished_furniture:workbench_constructing,Birch Toilet,refurbished_furniture:birch_toilet
+Birch Toilet,MrCrayfish's Furniture Mod: Refurbished,Блоки,8.25,132,Рецепт: refurbished_furniture:workbench_constructing,Birch Toilet,refurbished_furniture:birch_toilet
 Black Basin,MrCrayfish's Furniture Mod: Refurbished,Блоки,9.37,149.92,Рецепт: refurbished_furniture:workbench_constructing,Black Basin,refurbished_furniture:black_basin
 Black Bath,MrCrayfish's Furniture Mod: Refurbished,Блоки,15.23,243.68,Рецепт: refurbished_furniture:workbench_constructing,Black Bath,refurbished_furniture:black_bath
 Black Cooler,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.1023,1.64,Рецепт: refurbished_furniture:workbench_constructing,Black Cooler,refurbished_furniture:black_cooler
@@ -6331,7 +6331,7 @@ Black Kitchen Cabinetry,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.203
 Black Kitchen Drawer,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.2903,4.64,Рецепт: refurbished_furniture:workbench_constructing,Black Kitchen Drawer,refurbished_furniture:black_kitchen_drawer
 Black Kitchen Sink,MrCrayfish's Furniture Mod: Refurbished,Блоки,2.53,40.48,Рецепт: refurbished_furniture:workbench_constructing,Black Kitchen Sink,refurbished_furniture:black_kitchen_sink
 Black Kitchen Storage Cabinet,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.2903,4.64,Рецепт: refurbished_furniture:workbench_constructing,Black Kitchen Storage Cabinet,refurbished_furniture:black_kitchen_storage_cabinet
-Black Lamp,MrCrayfish's Furniture Mod: Refurbished,Блоки,1.75,28.0,Рецепт: refurbished_furniture:workbench_constructing,Black Lamp,refurbished_furniture:black_lamp
+Black Lamp,MrCrayfish's Furniture Mod: Refurbished,Блоки,1.75,28,Рецепт: refurbished_furniture:workbench_constructing,Black Lamp,refurbished_furniture:black_lamp
 Black Sofa,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.6791,10.87,Рецепт: refurbished_furniture:workbench_constructing,Black Sofa,refurbished_furniture:black_sofa
 Black Toilet,MrCrayfish's Furniture Mod: Refurbished,Блоки,9.09,145.44,Рецепт: minecraft:crafting_shapeless,Black Toilet,refurbished_furniture:black_toilet
 Black Trampoline,MrCrayfish's Furniture Mod: Refurbished,Блоки,5.15,82.4,Рецепт: refurbished_furniture:workbench_constructing,Black Trampoline,refurbished_furniture:black_trampoline
@@ -6343,7 +6343,7 @@ Blue Kitchen Cabinetry,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.203,
 Blue Kitchen Drawer,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.2903,4.64,Рецепт: refurbished_furniture:workbench_constructing,Blue Kitchen Drawer,refurbished_furniture:blue_kitchen_drawer
 Blue Kitchen Sink,MrCrayfish's Furniture Mod: Refurbished,Блоки,2.53,40.48,Рецепт: refurbished_furniture:workbench_constructing,Blue Kitchen Sink,refurbished_furniture:blue_kitchen_sink
 Blue Kitchen Storage Cabinet,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.2903,4.64,Рецепт: refurbished_furniture:workbench_constructing,Blue Kitchen Storage Cabinet,refurbished_furniture:blue_kitchen_storage_cabinet
-Blue Lamp,MrCrayfish's Furniture Mod: Refurbished,Блоки,1.75,28.0,Рецепт: refurbished_furniture:workbench_constructing,Blue Lamp,refurbished_furniture:blue_lamp
+Blue Lamp,MrCrayfish's Furniture Mod: Refurbished,Блоки,1.75,28,Рецепт: refurbished_furniture:workbench_constructing,Blue Lamp,refurbished_furniture:blue_lamp
 Blue Sofa,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.6791,10.87,Рецепт: refurbished_furniture:workbench_constructing,Blue Sofa,refurbished_furniture:blue_sofa
 Blue Toilet,MrCrayfish's Furniture Mod: Refurbished,Блоки,9.09,145.44,Рецепт: minecraft:crafting_shapeless,Blue Toilet,refurbished_furniture:blue_toilet
 Blue Trampoline,MrCrayfish's Furniture Mod: Refurbished,Блоки,5.15,82.4,Рецепт: refurbished_furniture:workbench_constructing,Blue Trampoline,refurbished_furniture:blue_trampoline
@@ -6355,7 +6355,7 @@ Brown Kitchen Cabinetry,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.202
 Brown Kitchen Drawer,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.2897,4.64,Рецепт: refurbished_furniture:workbench_constructing,Brown Kitchen Drawer,refurbished_furniture:brown_kitchen_drawer
 Brown Kitchen Sink,MrCrayfish's Furniture Mod: Refurbished,Блоки,2.53,40.48,Рецепт: refurbished_furniture:workbench_constructing,Brown Kitchen Sink,refurbished_furniture:brown_kitchen_sink
 Brown Kitchen Storage Cabinet,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.2897,4.64,Рецепт: refurbished_furniture:workbench_constructing,Brown Kitchen Storage Cabinet,refurbished_furniture:brown_kitchen_storage_cabinet
-Brown Lamp,MrCrayfish's Furniture Mod: Refurbished,Блоки,1.75,28.0,Рецепт: refurbished_furniture:workbench_constructing,Brown Lamp,refurbished_furniture:brown_lamp
+Brown Lamp,MrCrayfish's Furniture Mod: Refurbished,Блоки,1.75,28,Рецепт: refurbished_furniture:workbench_constructing,Brown Lamp,refurbished_furniture:brown_lamp
 Brown Sofa,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.6785,10.86,Рецепт: refurbished_furniture:workbench_constructing,Brown Sofa,refurbished_furniture:brown_sofa
 Brown Toilet,MrCrayfish's Furniture Mod: Refurbished,Блоки,9.09,145.44,Рецепт: minecraft:crafting_shapeless,Brown Toilet,refurbished_furniture:brown_toilet
 Brown Trampoline,MrCrayfish's Furniture Mod: Refurbished,Блоки,5.15,82.4,Рецепт: refurbished_furniture:workbench_constructing,Brown Trampoline,refurbished_furniture:brown_trampoline
@@ -6379,7 +6379,7 @@ Cherry Mailbox,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.1518,2.43,Р
 Cherry Storage Cabinet,MrCrayfish's Furniture Mod: Refurbished,Блоки,1.3,20.8,Рецепт: refurbished_furniture:workbench_constructing,Cherry Storage Cabinet,refurbished_furniture:cherry_storage_cabinet
 Cherry Storage Jar,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.0621,0.99,Рецепт: refurbished_furniture:workbench_constructing,Cherry Storage Jar,refurbished_furniture:cherry_storage_jar
 Cherry Table,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.1138,1.82,Рецепт: refurbished_furniture:workbench_constructing,Cherry Table,refurbished_furniture:cherry_table
-Cherry Toilet,MrCrayfish's Furniture Mod: Refurbished,Блоки,8.25,132.0,Рецепт: refurbished_furniture:workbench_constructing,Cherry Toilet,refurbished_furniture:cherry_toilet
+Cherry Toilet,MrCrayfish's Furniture Mod: Refurbished,Блоки,8.25,132,Рецепт: refurbished_furniture:workbench_constructing,Cherry Toilet,refurbished_furniture:cherry_toilet
 Computer,MrCrayfish's Furniture Mod: Refurbished,Блоки,20.81,332.96,Рецепт: refurbished_furniture:workbench_constructing,Computer,refurbished_furniture:computer
 Crimson Basin,MrCrayfish's Furniture Mod: Refurbished,Блоки,8.14,130.24,Рецепт: refurbished_furniture:workbench_constructing,Crimson Basin,refurbished_furniture:crimson_basin
 Crimson Bath,MrCrayfish's Furniture Mod: Refurbished,Блоки,13.23,211.68,Рецепт: refurbished_furniture:workbench_constructing,Crimson Bath,refurbished_furniture:crimson_bath
@@ -6400,7 +6400,7 @@ Crimson Mailbox,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.1518,2.43,�
 Crimson Storage Cabinet,MrCrayfish's Furniture Mod: Refurbished,Блоки,1.3,20.8,Рецепт: refurbished_furniture:workbench_constructing,Crimson Storage Cabinet,refurbished_furniture:crimson_storage_cabinet
 Crimson Storage Jar,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.0621,0.99,Рецепт: refurbished_furniture:workbench_constructing,Crimson Storage Jar,refurbished_furniture:crimson_storage_jar
 Crimson Table,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.1138,1.82,Рецепт: refurbished_furniture:workbench_constructing,Crimson Table,refurbished_furniture:crimson_table
-Crimson Toilet,MrCrayfish's Furniture Mod: Refurbished,Блоки,8.25,132.0,Рецепт: refurbished_furniture:workbench_constructing,Crimson Toilet,refurbished_furniture:crimson_toilet
+Crimson Toilet,MrCrayfish's Furniture Mod: Refurbished,Блоки,8.25,132,Рецепт: refurbished_furniture:workbench_constructing,Crimson Toilet,refurbished_furniture:crimson_toilet
 Cyan Basin,MrCrayfish's Furniture Mod: Refurbished,Блоки,9.38,150.08,Рецепт: refurbished_furniture:workbench_constructing,Cyan Basin,refurbished_furniture:cyan_basin
 Cyan Bath,MrCrayfish's Furniture Mod: Refurbished,Блоки,15.24,243.84,Рецепт: refurbished_furniture:workbench_constructing,Cyan Bath,refurbished_furniture:cyan_bath
 Cyan Cooler,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.1144,1.83,Рецепт: refurbished_furniture:workbench_constructing,Cyan Cooler,refurbished_furniture:cyan_cooler
@@ -6438,7 +6438,7 @@ Dark Oak Mailbox,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.1518,2.43,
 Dark Oak Storage Cabinet,MrCrayfish's Furniture Mod: Refurbished,Блоки,1.3,20.8,Рецепт: refurbished_furniture:workbench_constructing,Dark Oak Storage Cabinet,refurbished_furniture:dark_oak_storage_cabinet
 Dark Oak Storage Jar,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.0621,0.99,Рецепт: refurbished_furniture:workbench_constructing,Dark Oak Storage Jar,refurbished_furniture:dark_oak_storage_jar
 Dark Oak Table,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.1138,1.82,Рецепт: refurbished_furniture:workbench_constructing,Dark Oak Table,refurbished_furniture:dark_oak_table
-Dark Oak Toilet,MrCrayfish's Furniture Mod: Refurbished,Блоки,8.25,132.0,Рецепт: refurbished_furniture:workbench_constructing,Dark Oak Toilet,refurbished_furniture:dark_oak_toilet
+Dark Oak Toilet,MrCrayfish's Furniture Mod: Refurbished,Блоки,8.25,132,Рецепт: refurbished_furniture:workbench_constructing,Dark Oak Toilet,refurbished_furniture:dark_oak_toilet
 Dark Range Hood,MrCrayfish's Furniture Mod: Refurbished,Блоки,2.92,46.72,Рецепт: minecraft:crafting_shapeless,Dark Range Hood,refurbished_furniture:dark_range_hood
 Dark Stove,MrCrayfish's Furniture Mod: Refurbished,Блоки,16.36,261.76,Рецепт: minecraft:crafting_shapeless,Dark Stove,refurbished_furniture:dark_stove
 Deepslate Stepping Stones,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.0266,0.43,Рецепт: refurbished_furniture:workbench_constructing,Deepslate Stepping Stones,refurbished_furniture:deepslate_stepping_stones
@@ -6491,7 +6491,7 @@ Jungle Mailbox,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.1518,2.43,Р
 Jungle Storage Cabinet,MrCrayfish's Furniture Mod: Refurbished,Блоки,1.3,20.8,Рецепт: refurbished_furniture:workbench_constructing,Jungle Storage Cabinet,refurbished_furniture:jungle_storage_cabinet
 Jungle Storage Jar,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.0621,0.99,Рецепт: refurbished_furniture:workbench_constructing,Jungle Storage Jar,refurbished_furniture:jungle_storage_jar
 Jungle Table,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.1138,1.82,Рецепт: refurbished_furniture:workbench_constructing,Jungle Table,refurbished_furniture:jungle_table
-Jungle Toilet,MrCrayfish's Furniture Mod: Refurbished,Блоки,8.25,132.0,Рецепт: refurbished_furniture:workbench_constructing,Jungle Toilet,refurbished_furniture:jungle_toilet
+Jungle Toilet,MrCrayfish's Furniture Mod: Refurbished,Блоки,8.25,132,Рецепт: refurbished_furniture:workbench_constructing,Jungle Toilet,refurbished_furniture:jungle_toilet
 Light Blue Basin,MrCrayfish's Furniture Mod: Refurbished,Блоки,9.37,149.92,Рецепт: refurbished_furniture:workbench_constructing,Light Blue Basin,refurbished_furniture:light_blue_basin
 Light Blue Bath,MrCrayfish's Furniture Mod: Refurbished,Блоки,15.23,243.68,Рецепт: refurbished_furniture:workbench_constructing,Light Blue Bath,refurbished_furniture:light_blue_bath
 Light Blue Cooler,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.1023,1.64,Рецепт: refurbished_furniture:workbench_constructing,Light Blue Cooler,refurbished_furniture:light_blue_cooler
@@ -6500,7 +6500,7 @@ Light Blue Kitchen Cabinetry,MrCrayfish's Furniture Mod: Refurbished,Блоки,
 Light Blue Kitchen Drawer,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.2903,4.64,Рецепт: refurbished_furniture:workbench_constructing,Light Blue Kitchen Drawer,refurbished_furniture:light_blue_kitchen_drawer
 Light Blue Kitchen Sink,MrCrayfish's Furniture Mod: Refurbished,Блоки,2.53,40.48,Рецепт: refurbished_furniture:workbench_constructing,Light Blue Kitchen Sink,refurbished_furniture:light_blue_kitchen_sink
 Light Blue Kitchen Storage Cabinet,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.2903,4.64,Рецепт: refurbished_furniture:workbench_constructing,Light Blue Kitchen Storage Cabinet,refurbished_furniture:light_blue_kitchen_storage_cabinet
-Light Blue Lamp,MrCrayfish's Furniture Mod: Refurbished,Блоки,1.75,28.0,Рецепт: refurbished_furniture:workbench_constructing,Light Blue Lamp,refurbished_furniture:light_blue_lamp
+Light Blue Lamp,MrCrayfish's Furniture Mod: Refurbished,Блоки,1.75,28,Рецепт: refurbished_furniture:workbench_constructing,Light Blue Lamp,refurbished_furniture:light_blue_lamp
 Light Blue Sofa,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.6791,10.87,Рецепт: refurbished_furniture:workbench_constructing,Light Blue Sofa,refurbished_furniture:light_blue_sofa
 Light Blue Toilet,MrCrayfish's Furniture Mod: Refurbished,Блоки,9.09,145.44,Рецепт: minecraft:crafting_shapeless,Light Blue Toilet,refurbished_furniture:light_blue_toilet
 Light Blue Trampoline,MrCrayfish's Furniture Mod: Refurbished,Блоки,5.15,82.4,Рецепт: refurbished_furniture:workbench_constructing,Light Blue Trampoline,refurbished_furniture:light_blue_trampoline
@@ -6515,7 +6515,7 @@ Light Gray Kitchen Cabinetry,MrCrayfish's Furniture Mod: Refurbished,Блоки,
 Light Gray Kitchen Drawer,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.2903,4.64,Рецепт: refurbished_furniture:workbench_constructing,Light Gray Kitchen Drawer,refurbished_furniture:light_gray_kitchen_drawer
 Light Gray Kitchen Sink,MrCrayfish's Furniture Mod: Refurbished,Блоки,2.53,40.48,Рецепт: refurbished_furniture:workbench_constructing,Light Gray Kitchen Sink,refurbished_furniture:light_gray_kitchen_sink
 Light Gray Kitchen Storage Cabinet,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.2903,4.64,Рецепт: refurbished_furniture:workbench_constructing,Light Gray Kitchen Storage Cabinet,refurbished_furniture:light_gray_kitchen_storage_cabinet
-Light Gray Lamp,MrCrayfish's Furniture Mod: Refurbished,Блоки,1.75,28.0,Рецепт: refurbished_furniture:workbench_constructing,Light Gray Lamp,refurbished_furniture:light_gray_lamp
+Light Gray Lamp,MrCrayfish's Furniture Mod: Refurbished,Блоки,1.75,28,Рецепт: refurbished_furniture:workbench_constructing,Light Gray Lamp,refurbished_furniture:light_gray_lamp
 Light Gray Sofa,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.6791,10.87,Рецепт: refurbished_furniture:workbench_constructing,Light Gray Sofa,refurbished_furniture:light_gray_sofa
 Light Gray Toilet,MrCrayfish's Furniture Mod: Refurbished,Блоки,9.09,145.44,Рецепт: minecraft:crafting_shapeless,Light Gray Toilet,refurbished_furniture:light_gray_toilet
 Light Gray Trampoline,MrCrayfish's Furniture Mod: Refurbished,Блоки,5.15,82.4,Рецепт: refurbished_furniture:workbench_constructing,Light Gray Trampoline,refurbished_furniture:light_gray_trampoline
@@ -6543,7 +6543,7 @@ Magenta Kitchen Cabinetry,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.2
 Magenta Kitchen Drawer,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.2903,4.64,Рецепт: refurbished_furniture:workbench_constructing,Magenta Kitchen Drawer,refurbished_furniture:magenta_kitchen_drawer
 Magenta Kitchen Sink,MrCrayfish's Furniture Mod: Refurbished,Блоки,2.53,40.48,Рецепт: refurbished_furniture:workbench_constructing,Magenta Kitchen Sink,refurbished_furniture:magenta_kitchen_sink
 Magenta Kitchen Storage Cabinet,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.2903,4.64,Рецепт: refurbished_furniture:workbench_constructing,Magenta Kitchen Storage Cabinet,refurbished_furniture:magenta_kitchen_storage_cabinet
-Magenta Lamp,MrCrayfish's Furniture Mod: Refurbished,Блоки,1.75,28.0,Рецепт: refurbished_furniture:workbench_constructing,Magenta Lamp,refurbished_furniture:magenta_lamp
+Magenta Lamp,MrCrayfish's Furniture Mod: Refurbished,Блоки,1.75,28,Рецепт: refurbished_furniture:workbench_constructing,Magenta Lamp,refurbished_furniture:magenta_lamp
 Magenta Sofa,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.6791,10.87,Рецепт: refurbished_furniture:workbench_constructing,Magenta Sofa,refurbished_furniture:magenta_sofa
 Magenta Toilet,MrCrayfish's Furniture Mod: Refurbished,Блоки,9.09,145.44,Рецепт: minecraft:crafting_shapeless,Magenta Toilet,refurbished_furniture:magenta_toilet
 Magenta Trampoline,MrCrayfish's Furniture Mod: Refurbished,Блоки,5.15,82.4,Рецепт: refurbished_furniture:workbench_constructing,Magenta Trampoline,refurbished_furniture:magenta_trampoline
@@ -6567,7 +6567,7 @@ Mangrove Mailbox,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.1518,2.43,
 Mangrove Storage Cabinet,MrCrayfish's Furniture Mod: Refurbished,Блоки,1.3,20.8,Рецепт: refurbished_furniture:workbench_constructing,Mangrove Storage Cabinet,refurbished_furniture:mangrove_storage_cabinet
 Mangrove Storage Jar,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.0621,0.99,Рецепт: refurbished_furniture:workbench_constructing,Mangrove Storage Jar,refurbished_furniture:mangrove_storage_jar
 Mangrove Table,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.1138,1.82,Рецепт: refurbished_furniture:workbench_constructing,Mangrove Table,refurbished_furniture:mangrove_table
-Mangrove Toilet,MrCrayfish's Furniture Mod: Refurbished,Блоки,8.25,132.0,Рецепт: refurbished_furniture:workbench_constructing,Mangrove Toilet,refurbished_furniture:mangrove_toilet
+Mangrove Toilet,MrCrayfish's Furniture Mod: Refurbished,Блоки,8.25,132,Рецепт: refurbished_furniture:workbench_constructing,Mangrove Toilet,refurbished_furniture:mangrove_toilet
 Oak Basin,MrCrayfish's Furniture Mod: Refurbished,Блоки,8.14,130.24,Рецепт: refurbished_furniture:workbench_constructing,Oak Basin,refurbished_furniture:oak_basin
 Oak Bath,MrCrayfish's Furniture Mod: Refurbished,Блоки,13.23,211.68,Рецепт: refurbished_furniture:workbench_constructing,Oak Bath,refurbished_furniture:oak_bath
 Oak Chair,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.0759,1.21,Рецепт: refurbished_furniture:workbench_constructing,Oak Chair,refurbished_furniture:oak_chair
@@ -6588,7 +6588,7 @@ Oak Mailbox,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.1518,2.43,Ре�
 Oak Storage Cabinet,MrCrayfish's Furniture Mod: Refurbished,Блоки,1.3,20.8,Рецепт: refurbished_furniture:workbench_constructing,Oak Storage Cabinet,refurbished_furniture:oak_storage_cabinet
 Oak Storage Jar,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.0621,0.99,Рецепт: refurbished_furniture:workbench_constructing,Oak Storage Jar,refurbished_furniture:oak_storage_jar
 Oak Table,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.1138,1.82,Рецепт: refurbished_furniture:workbench_constructing,Oak Table,refurbished_furniture:oak_table
-Oak Toilet,MrCrayfish's Furniture Mod: Refurbished,Блоки,8.25,132.0,Рецепт: refurbished_furniture:workbench_constructing,Oak Toilet,refurbished_furniture:oak_toilet
+Oak Toilet,MrCrayfish's Furniture Mod: Refurbished,Блоки,8.25,132,Рецепт: refurbished_furniture:workbench_constructing,Oak Toilet,refurbished_furniture:oak_toilet
 Orange Basin,MrCrayfish's Furniture Mod: Refurbished,Блоки,9.37,149.92,Рецепт: refurbished_furniture:workbench_constructing,Orange Basin,refurbished_furniture:orange_basin
 Orange Bath,MrCrayfish's Furniture Mod: Refurbished,Блоки,15.23,243.68,Рецепт: refurbished_furniture:workbench_constructing,Orange Bath,refurbished_furniture:orange_bath
 Orange Cooler,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.1023,1.64,Рецепт: refurbished_furniture:workbench_constructing,Orange Cooler,refurbished_furniture:orange_cooler
@@ -6597,7 +6597,7 @@ Orange Kitchen Cabinetry,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.20
 Orange Kitchen Drawer,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.2903,4.64,Рецепт: refurbished_furniture:workbench_constructing,Orange Kitchen Drawer,refurbished_furniture:orange_kitchen_drawer
 Orange Kitchen Sink,MrCrayfish's Furniture Mod: Refurbished,Блоки,2.53,40.48,Рецепт: refurbished_furniture:workbench_constructing,Orange Kitchen Sink,refurbished_furniture:orange_kitchen_sink
 Orange Kitchen Storage Cabinet,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.2903,4.64,Рецепт: refurbished_furniture:workbench_constructing,Orange Kitchen Storage Cabinet,refurbished_furniture:orange_kitchen_storage_cabinet
-Orange Lamp,MrCrayfish's Furniture Mod: Refurbished,Блоки,1.75,28.0,Рецепт: refurbished_furniture:workbench_constructing,Orange Lamp,refurbished_furniture:orange_lamp
+Orange Lamp,MrCrayfish's Furniture Mod: Refurbished,Блоки,1.75,28,Рецепт: refurbished_furniture:workbench_constructing,Orange Lamp,refurbished_furniture:orange_lamp
 Orange Sofa,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.6791,10.87,Рецепт: refurbished_furniture:workbench_constructing,Orange Sofa,refurbished_furniture:orange_sofa
 Orange Toilet,MrCrayfish's Furniture Mod: Refurbished,Блоки,9.09,145.44,Рецепт: minecraft:crafting_shapeless,Orange Toilet,refurbished_furniture:orange_toilet
 Orange Trampoline,MrCrayfish's Furniture Mod: Refurbished,Блоки,5.15,82.4,Рецепт: refurbished_furniture:workbench_constructing,Orange Trampoline,refurbished_furniture:orange_trampoline
@@ -6609,7 +6609,7 @@ Pink Kitchen Cabinetry,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.203,
 Pink Kitchen Drawer,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.2903,4.64,Рецепт: refurbished_furniture:workbench_constructing,Pink Kitchen Drawer,refurbished_furniture:pink_kitchen_drawer
 Pink Kitchen Sink,MrCrayfish's Furniture Mod: Refurbished,Блоки,2.53,40.48,Рецепт: refurbished_furniture:workbench_constructing,Pink Kitchen Sink,refurbished_furniture:pink_kitchen_sink
 Pink Kitchen Storage Cabinet,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.2903,4.64,Рецепт: refurbished_furniture:workbench_constructing,Pink Kitchen Storage Cabinet,refurbished_furniture:pink_kitchen_storage_cabinet
-Pink Lamp,MrCrayfish's Furniture Mod: Refurbished,Блоки,1.75,28.0,Рецепт: refurbished_furniture:workbench_constructing,Pink Lamp,refurbished_furniture:pink_lamp
+Pink Lamp,MrCrayfish's Furniture Mod: Refurbished,Блоки,1.75,28,Рецепт: refurbished_furniture:workbench_constructing,Pink Lamp,refurbished_furniture:pink_lamp
 Pink Sofa,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.6791,10.87,Рецепт: refurbished_furniture:workbench_constructing,Pink Sofa,refurbished_furniture:pink_sofa
 Pink Toilet,MrCrayfish's Furniture Mod: Refurbished,Блоки,9.09,145.44,Рецепт: minecraft:crafting_shapeless,Pink Toilet,refurbished_furniture:pink_toilet
 Pink Trampoline,MrCrayfish's Furniture Mod: Refurbished,Блоки,5.15,82.4,Рецепт: refurbished_furniture:workbench_constructing,Pink Trampoline,refurbished_furniture:pink_trampoline
@@ -6622,7 +6622,7 @@ Purple Kitchen Cabinetry,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.20
 Purple Kitchen Drawer,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.2903,4.64,Рецепт: refurbished_furniture:workbench_constructing,Purple Kitchen Drawer,refurbished_furniture:purple_kitchen_drawer
 Purple Kitchen Sink,MrCrayfish's Furniture Mod: Refurbished,Блоки,2.53,40.48,Рецепт: refurbished_furniture:workbench_constructing,Purple Kitchen Sink,refurbished_furniture:purple_kitchen_sink
 Purple Kitchen Storage Cabinet,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.2903,4.64,Рецепт: refurbished_furniture:workbench_constructing,Purple Kitchen Storage Cabinet,refurbished_furniture:purple_kitchen_storage_cabinet
-Purple Lamp,MrCrayfish's Furniture Mod: Refurbished,Блоки,1.75,28.0,Рецепт: refurbished_furniture:workbench_constructing,Purple Lamp,refurbished_furniture:purple_lamp
+Purple Lamp,MrCrayfish's Furniture Mod: Refurbished,Блоки,1.75,28,Рецепт: refurbished_furniture:workbench_constructing,Purple Lamp,refurbished_furniture:purple_lamp
 Purple Sofa,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.6791,10.87,Рецепт: refurbished_furniture:workbench_constructing,Purple Sofa,refurbished_furniture:purple_sofa
 Purple Toilet,MrCrayfish's Furniture Mod: Refurbished,Блоки,9.09,145.44,Рецепт: minecraft:crafting_shapeless,Purple Toilet,refurbished_furniture:purple_toilet
 Purple Trampoline,MrCrayfish's Furniture Mod: Refurbished,Блоки,5.15,82.4,Рецепт: refurbished_furniture:workbench_constructing,Purple Trampoline,refurbished_furniture:purple_trampoline
@@ -6635,7 +6635,7 @@ Red Kitchen Cabinetry,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.203,3
 Red Kitchen Drawer,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.2903,4.64,Рецепт: refurbished_furniture:workbench_constructing,Red Kitchen Drawer,refurbished_furniture:red_kitchen_drawer
 Red Kitchen Sink,MrCrayfish's Furniture Mod: Refurbished,Блоки,2.53,40.48,Рецепт: refurbished_furniture:workbench_constructing,Red Kitchen Sink,refurbished_furniture:red_kitchen_sink
 Red Kitchen Storage Cabinet,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.2903,4.64,Рецепт: refurbished_furniture:workbench_constructing,Red Kitchen Storage Cabinet,refurbished_furniture:red_kitchen_storage_cabinet
-Red Lamp,MrCrayfish's Furniture Mod: Refurbished,Блоки,1.75,28.0,Рецепт: refurbished_furniture:workbench_constructing,Red Lamp,refurbished_furniture:red_lamp
+Red Lamp,MrCrayfish's Furniture Mod: Refurbished,Блоки,1.75,28,Рецепт: refurbished_furniture:workbench_constructing,Red Lamp,refurbished_furniture:red_lamp
 Red Sofa,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.6791,10.87,Рецепт: refurbished_furniture:workbench_constructing,Red Sofa,refurbished_furniture:red_sofa
 Red Toilet,MrCrayfish's Furniture Mod: Refurbished,Блоки,9.09,145.44,Рецепт: minecraft:crafting_shapeless,Red Toilet,refurbished_furniture:red_toilet
 Red Trampoline,MrCrayfish's Furniture Mod: Refurbished,Блоки,5.15,82.4,Рецепт: refurbished_furniture:workbench_constructing,Red Trampoline,refurbished_furniture:red_trampoline
@@ -6659,7 +6659,7 @@ Spruce Mailbox,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.1518,2.43,Р
 Spruce Storage Cabinet,MrCrayfish's Furniture Mod: Refurbished,Блоки,1.3,20.8,Рецепт: refurbished_furniture:workbench_constructing,Spruce Storage Cabinet,refurbished_furniture:spruce_storage_cabinet
 Spruce Storage Jar,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.0621,0.99,Рецепт: refurbished_furniture:workbench_constructing,Spruce Storage Jar,refurbished_furniture:spruce_storage_jar
 Spruce Table,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.1138,1.82,Рецепт: refurbished_furniture:workbench_constructing,Spruce Table,refurbished_furniture:spruce_table
-Spruce Toilet,MrCrayfish's Furniture Mod: Refurbished,Блоки,8.25,132.0,Рецепт: refurbished_furniture:workbench_constructing,Spruce Toilet,refurbished_furniture:spruce_toilet
+Spruce Toilet,MrCrayfish's Furniture Mod: Refurbished,Блоки,8.25,132,Рецепт: refurbished_furniture:workbench_constructing,Spruce Toilet,refurbished_furniture:spruce_toilet
 Stone Stepping Stones,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.0013,0.02,Рецепт: refurbished_furniture:workbench_constructing,Stone Stepping Stones,refurbished_furniture:stone_stepping_stones
 Television,MrCrayfish's Furniture Mod: Refurbished,Блоки,14.11,225.76,Рецепт: refurbished_furniture:workbench_constructing,Television,refurbished_furniture:television
 Warped Basin,MrCrayfish's Furniture Mod: Refurbished,Блоки,8.14,130.24,Рецепт: refurbished_furniture:workbench_constructing,Warped Basin,refurbished_furniture:warped_basin
@@ -6681,7 +6681,7 @@ Warped Mailbox,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.1518,2.43,Р
 Warped Storage Cabinet,MrCrayfish's Furniture Mod: Refurbished,Блоки,1.3,20.8,Рецепт: refurbished_furniture:workbench_constructing,Warped Storage Cabinet,refurbished_furniture:warped_storage_cabinet
 Warped Storage Jar,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.0621,0.99,Рецепт: refurbished_furniture:workbench_constructing,Warped Storage Jar,refurbished_furniture:warped_storage_jar
 Warped Table,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.1138,1.82,Рецепт: refurbished_furniture:workbench_constructing,Warped Table,refurbished_furniture:warped_table
-Warped Toilet,MrCrayfish's Furniture Mod: Refurbished,Блоки,8.25,132.0,Рецепт: refurbished_furniture:workbench_constructing,Warped Toilet,refurbished_furniture:warped_toilet
+Warped Toilet,MrCrayfish's Furniture Mod: Refurbished,Блоки,8.25,132,Рецепт: refurbished_furniture:workbench_constructing,Warped Toilet,refurbished_furniture:warped_toilet
 White Basin,MrCrayfish's Furniture Mod: Refurbished,Блоки,9.37,149.92,Рецепт: refurbished_furniture:workbench_constructing,White Basin,refurbished_furniture:white_basin
 White Bath,MrCrayfish's Furniture Mod: Refurbished,Блоки,15.23,243.68,Рецепт: refurbished_furniture:workbench_constructing,White Bath,refurbished_furniture:white_bath
 White Cooler,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.1023,1.64,Рецепт: refurbished_furniture:workbench_constructing,White Cooler,refurbished_furniture:white_cooler
@@ -6690,7 +6690,7 @@ White Kitchen Cabinetry,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.203
 White Kitchen Drawer,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.2903,4.64,Рецепт: refurbished_furniture:workbench_constructing,White Kitchen Drawer,refurbished_furniture:white_kitchen_drawer
 White Kitchen Sink,MrCrayfish's Furniture Mod: Refurbished,Блоки,2.53,40.48,Рецепт: refurbished_furniture:workbench_constructing,White Kitchen Sink,refurbished_furniture:white_kitchen_sink
 White Kitchen Storage Cabinet,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.2903,4.64,Рецепт: refurbished_furniture:workbench_constructing,White Kitchen Storage Cabinet,refurbished_furniture:white_kitchen_storage_cabinet
-White Lamp,MrCrayfish's Furniture Mod: Refurbished,Блоки,1.75,28.0,Рецепт: refurbished_furniture:workbench_constructing,White Lamp,refurbished_furniture:white_lamp
+White Lamp,MrCrayfish's Furniture Mod: Refurbished,Блоки,1.75,28,Рецепт: refurbished_furniture:workbench_constructing,White Lamp,refurbished_furniture:white_lamp
 White Sofa,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.6791,10.87,Рецепт: refurbished_furniture:workbench_constructing,White Sofa,refurbished_furniture:white_sofa
 White Toilet,MrCrayfish's Furniture Mod: Refurbished,Блоки,9.09,145.44,Рецепт: minecraft:crafting_shapeless,White Toilet,refurbished_furniture:white_toilet
 White Trampoline,MrCrayfish's Furniture Mod: Refurbished,Блоки,5.15,82.4,Рецепт: refurbished_furniture:workbench_constructing,White Trampoline,refurbished_furniture:white_trampoline
@@ -6703,7 +6703,7 @@ Yellow Kitchen Cabinetry,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.20
 Yellow Kitchen Drawer,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.2903,4.64,Рецепт: refurbished_furniture:workbench_constructing,Yellow Kitchen Drawer,refurbished_furniture:yellow_kitchen_drawer
 Yellow Kitchen Sink,MrCrayfish's Furniture Mod: Refurbished,Блоки,2.53,40.48,Рецепт: refurbished_furniture:workbench_constructing,Yellow Kitchen Sink,refurbished_furniture:yellow_kitchen_sink
 Yellow Kitchen Storage Cabinet,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.2903,4.64,Рецепт: refurbished_furniture:workbench_constructing,Yellow Kitchen Storage Cabinet,refurbished_furniture:yellow_kitchen_storage_cabinet
-Yellow Lamp,MrCrayfish's Furniture Mod: Refurbished,Блоки,1.75,28.0,Рецепт: refurbished_furniture:workbench_constructing,Yellow Lamp,refurbished_furniture:yellow_lamp
+Yellow Lamp,MrCrayfish's Furniture Mod: Refurbished,Блоки,1.75,28,Рецепт: refurbished_furniture:workbench_constructing,Yellow Lamp,refurbished_furniture:yellow_lamp
 Yellow Sofa,MrCrayfish's Furniture Mod: Refurbished,Блоки,0.6791,10.87,Рецепт: refurbished_furniture:workbench_constructing,Yellow Sofa,refurbished_furniture:yellow_sofa
 Yellow Toilet,MrCrayfish's Furniture Mod: Refurbished,Блоки,9.09,145.44,Рецепт: minecraft:crafting_shapeless,Yellow Toilet,refurbished_furniture:yellow_toilet
 Yellow Trampoline,MrCrayfish's Furniture Mod: Refurbished,Блоки,5.15,82.4,Рецепт: refurbished_furniture:workbench_constructing,Yellow Trampoline,refurbished_furniture:yellow_trampoline
@@ -6773,8 +6773,8 @@ ULG-99 Underbarrel Laser Rifle,Point Blank,Оружие и боеприпасы,
 (Skin) L96A1_HYPERBEAST,Point Blank,Прочее,202.43,3238.88,Правило: вариант предмета pointblank:l96a1,(Skin) L96A1_HYPERBEAST,pointblank:l96a1_hyperbeast
 (Skin) M4 SOPMOD II Bartender,Point Blank,Прочее,169.39,2710.24,Правило: вариант предмета pointblank:m4sopmodii,(Skin) M4 SOPMOD II Bartender,pointblank:m4sopmodii_bartender
 (Skin) M4A1 ASIIMOV,Point Blank,Прочее,159.7,2555.2,Правило: вариант предмета pointblank:m4a1,(Skin) M4A1 ASIIMOV,pointblank:m4a1_asiimov
-.338 Lapua,Point Blank,Прочее,0.2501,4.0,Рецепт: pointblank:default,.338 Lapua,pointblank:ammo338lapua
-.357,Point Blank,Прочее,0.0469,0.75,Рецепт: pointblank:default,.357,pointblank:ammo357
+.338 Lapua,Point Blank,Прочее,0.2501,4,Рецепт: pointblank:default,.338 Lapua,pointblank:ammo338lapua
+0.357,Point Blank,Прочее,0.0469,0.75,Рецепт: pointblank:default,0.357,pointblank:ammo357
 .45 ACP,Point Blank,Прочее,0.0469,0.75,Рецепт: pointblank:default,.45 ACP,pointblank:ammo45acp
 .50 AE,Point Blank,Прочее,0.0469,0.75,Рецепт: pointblank:default,.50 AE,pointblank:ammo50ae
 .50 BMG,Point Blank,Прочее,0.4241,6.79,Рецепт: pointblank:default,.50 BMG,pointblank:ammo50bmg
@@ -6815,7 +6815,7 @@ Eagle Scope,Point Blank,Прочее,11.49,183.84,Рецепт: pointblank:defau
 FGM-148 Javelin,Point Blank,Прочее,467.83,7485.28,Рецепт: pointblank:default,FGM-148 Javelin,pointblank:javelin
 Foregrip,Point Blank,Прочее,4.34,69.44,Рецепт: pointblank:default,Foregrip,pointblank:foregrip
 Foregrip (Tan),Point Blank,Прочее,4.34,69.44,Рецепт: pointblank:default,Foregrip (Tan),pointblank:foregrip_tan
-G3,Point Blank,Прочее,211.5,3384.0,Рецепт: pointblank:default,G3,pointblank:g3
+G3,Point Blank,Прочее,211.5,3384,Рецепт: pointblank:default,G3,pointblank:g3
 G36C,Point Blank,Прочее,159.65,2554.4,Рецепт: pointblank:default,G36C,pointblank:g36c
 G36K,Point Blank,Прочее,169.34,2709.44,Рецепт: pointblank:default,G36K,pointblank:g36k
 G41,Point Blank,Прочее,159.65,2554.4,Рецепт: pointblank:default,G41,pointblank:g41
@@ -6998,7 +6998,7 @@ Composite,Redecorate The Future,Прочее,0.0787,1.26,Рецепт: minecraft
 Корпус механизма,Refined Storage,Материалы,7.87,125.92,Рецепт: minecraft:crafting_shaped,Machine Casing,refinedstorage:machine_casing
 Необработанный Базовый Процессор,Refined Storage,Материалы,1.6,25.6,Рецепт: minecraft:crafting_shapeless,Raw Basic Processor,refinedstorage:raw_basic_processor
 Необработанный Продвинутый Процессор,Refined Storage,Материалы,13.7,219.2,Рецепт: minecraft:crafting_shapeless,Raw Advanced Processor,refinedstorage:raw_advanced_processor
-Необработанный Улучшенный Процессор,Refined Storage,Материалы,3.25,52.0,Рецепт: minecraft:crafting_shapeless,Raw Improved Processor,refinedstorage:raw_improved_processor
+Необработанный Улучшенный Процессор,Refined Storage,Материалы,3.25,52,Рецепт: minecraft:crafting_shapeless,Raw Improved Processor,refinedstorage:raw_improved_processor
 Продвинутый процессор,Refined Storage,Материалы,14.4,230.4,Рецепт: minecraft:smelting,Advanced Processor,refinedstorage:advanced_processor
 Связующий процессорный компонент,Refined Storage,Материалы,0.0316,0.51,Рецепт: minecraft:crafting_shaped,Processor Binding,refinedstorage:processor_binding
 Улучшенный процессор,Refined Storage,Материалы,3.42,54.72,Рецепт: minecraft:smelting,Improved Processor,refinedstorage:improved_processor
@@ -7044,7 +7044,7 @@ Composite,Redecorate The Future,Прочее,0.0787,1.26,Рецепт: minecraft
 Гравийная мина,SecurityCraft,Блоки,1.28,20.48,Рецепт: minecraft:crafting_shapeless,Gravel Mine,securitycraft:gravel_mine
 Датчик движения для света,SecurityCraft,Блоки,10.57,169.12,Рецепт: minecraft:crafting_shaped,Motion-Activated Light,securitycraft:motion_activated_light
 Детектор изменений блока,SecurityCraft,Блоки,18.12,289.92,Рецепт: minecraft:crafting_shaped,Block Change Detector,securitycraft:block_change_detector
-Железная мина,SecurityCraft,Блоки,2.5,40.0,Рецепт: minecraft:crafting_shapeless,Iron Ore Mine,securitycraft:iron_mine
+Железная мина,SecurityCraft,Блоки,2.5,40,Рецепт: minecraft:crafting_shapeless,Iron Ore Mine,securitycraft:iron_mine
 Замок с ключ-картой,SecurityCraft,Блоки,0.3493,5.59,Рецепт: minecraft:crafting_shaped,Keycard Lock,securitycraft:keycard_lock
 Защищённая торговая станция,SecurityCraft,Блоки,19.35,309.6,Рецепт: minecraft:crafting_shaped,Secure Trading Station,securitycraft:secure_trading_station
 Звуковая система безопасности,SecurityCraft,Блоки,19.78,316.48,Рецепт: minecraft:crafting_shaped,Sonic Security System,securitycraft:sonic_security_system
@@ -7069,7 +7069,7 @@ Composite,Redecorate The Future,Прочее,0.0787,1.26,Рецепт: minecraft
 Мина алмазоносного глубинного сланца,SecurityCraft,Блоки,17.11,273.76,Рецепт: minecraft:crafting_shapeless,Deepslate Diamond Ore Mine,securitycraft:deepslate_diamond_mine
 Мина глубинного сланца,SecurityCraft,Блоки,1.3,20.8,Рецепт: minecraft:crafting_shapeless,Deepslate Mine,securitycraft:deepslate_mine
 Мина древних обломков,SecurityCraft,Блоки,43.07,689.12,Рецепт: minecraft:crafting_shapeless,Ancient Debris Mine,securitycraft:ancient_debris_mine
-Мина железоносного глубинного сланца,SecurityCraft,Блоки,2.5,40.0,Рецепт: minecraft:crafting_shapeless,Deepslate Iron Ore Mine,securitycraft:deepslate_iron_mine
+Мина железоносного глубинного сланца,SecurityCraft,Блоки,2.5,40,Рецепт: minecraft:crafting_shapeless,Deepslate Iron Ore Mine,securitycraft:deepslate_iron_mine
 Мина золотоносного глубинного сланца,SecurityCraft,Блоки,4.34,69.44,Рецепт: minecraft:crafting_shapeless,Deepslate Gold Ore Mine,securitycraft:deepslate_gold_mine
 Мина изумрудоносного глубинного сланца,SecurityCraft,Блоки,9.19,147.04,Рецепт: minecraft:crafting_shapeless,Deepslate Emerald Ore Mine,securitycraft:deepslate_emerald_mine
 Мина колотого глубинного сланца,SecurityCraft,Блоки,1.28,20.48,Рецепт: minecraft:crafting_shapeless,Cobbled Deepslate Mine,securitycraft:cobbled_deepslate_mine
@@ -7145,7 +7145,7 @@ Composite,Redecorate The Future,Прочее,0.0787,1.26,Рецепт: minecraft
 Укреплённая вишнёвая кнопка,SecurityCraft,Блоки,0.0472,0.76,"Правило: обычный блок × 1,5 (усиление)",Reinforced Cherry Button,securitycraft:reinforced_cherry_button
 Укреплённая вишнёвая плита,SecurityCraft,Блоки,0.0336,0.54,"Правило: обычный блок × 1,5 (усиление)",Reinforced Cherry Slab,securitycraft:reinforced_cherry_slab
 Укреплённая воронка,SecurityCraft,Блоки,8.51,136.16,"Правило: обычный блок × 1,5 (усиление)",Reinforced Hopper,securitycraft:reinforced_hopper
-Укреплённая гладкая песчаниковая плита,SecurityCraft,Блоки,0.0625,1.0,"Правило: обычный блок × 1,5 (усиление)",Reinforced Smooth Sandstone Slab,securitycraft:reinforced_smooth_sandstone_slab
+Укреплённая гладкая песчаниковая плита,SecurityCraft,Блоки,0.0625,1,"Правило: обычный блок × 1,5 (усиление)",Reinforced Smooth Sandstone Slab,securitycraft:reinforced_smooth_sandstone_slab
 Укреплённая глина,SecurityCraft,Блоки,0.152,2.43,"Правило: обычный блок × 1,5 (усиление)",Reinforced Clay,securitycraft:reinforced_clay
 Укреплённая голубая глазурованная керамика,SecurityCraft,Блоки,0.2165,3.46,"Правило: обычный блок × 1,5 (усиление)",Reinforced Light Blue Glazed Terracotta,securitycraft:reinforced_light_blue_glazed_terracotta
 Укреплённая голубая керамика,SecurityCraft,Блоки,0.1922,3.08,"Правило: обычный блок × 1,5 (усиление)",Reinforced Light Blue Terracotta,securitycraft:reinforced_light_blue_terracotta
@@ -7323,20 +7323,20 @@ Composite,Redecorate The Future,Прочее,0.0787,1.26,Рецепт: minecraft
 Укреплённая чёрная стеклянная панель,SecurityCraft,Блоки,0.6168,9.87,Рецепт: minecraft:crafting_shaped,Reinforced Black Stained Glass Pane,securitycraft:reinforced_black_stained_glass_pane
 Укреплённая чёрная шерсть,SecurityCraft,Блоки,0.14,2.24,"Правило: обычный блок × 1,5 (усиление)",Reinforced Black Wool,securitycraft:reinforced_black_wool
 Укреплённая электрифицированная железная калитка,SecurityCraft,Блоки,4.55,72.8,Рецепт: minecraft:crafting_shaped,Electrified Iron Fence Gate,securitycraft:reinforced_fence_gate
-Укреплённое белое стекло,SecurityCraft,Блоки,1.5,24.0,Рецепт: minecraft:crafting_shaped,Reinforced White Stained Glass,securitycraft:reinforced_white_stained_glass
+Укреплённое белое стекло,SecurityCraft,Блоки,1.5,24,Рецепт: minecraft:crafting_shaped,Reinforced White Stained Glass,securitycraft:reinforced_white_stained_glass
 Укреплённое берёзовое бревно,SecurityCraft,Блоки,0.11,1.76,"Правило: обычный блок × 1,5 (усиление)",Reinforced Birch Log,securitycraft:reinforced_birch_log
-Укреплённое бирюзовое стекло,SecurityCraft,Блоки,1.5,24.0,Рецепт: minecraft:crafting_shaped,Reinforced Cyan Stained Glass,securitycraft:reinforced_cyan_stained_glass
+Укреплённое бирюзовое стекло,SecurityCraft,Блоки,1.5,24,Рецепт: minecraft:crafting_shaped,Reinforced Cyan Stained Glass,securitycraft:reinforced_cyan_stained_glass
 Укреплённое бревно из тёмного дуба,SecurityCraft,Блоки,0.11,1.76,"Правило: обычный блок × 1,5 (усиление)",Reinforced Dark Oak Log,securitycraft:reinforced_dark_oak_log
 Укреплённое бревно тропического дерева,SecurityCraft,Блоки,0.11,1.76,"Правило: обычный блок × 1,5 (усиление)",Reinforced Jungle Log,securitycraft:reinforced_jungle_log
 Укреплённое вишнёвое бревно,SecurityCraft,Блоки,0.11,1.76,"Правило: обычный блок × 1,5 (усиление)",Reinforced Cherry Log,securitycraft:reinforced_cherry_log
-Укреплённое голубое стекло,SecurityCraft,Блоки,1.5,24.0,Рецепт: minecraft:crafting_shaped,Reinforced Light Blue Stained Glass,securitycraft:reinforced_light_blue_stained_glass
+Укреплённое голубое стекло,SecurityCraft,Блоки,1.5,24,Рецепт: minecraft:crafting_shaped,Reinforced Light Blue Stained Glass,securitycraft:reinforced_light_blue_stained_glass
 Укреплённое дубовое бревно,SecurityCraft,Блоки,0.11,1.76,"Правило: обычный блок × 1,5 (усиление)",Reinforced Oak Log,securitycraft:reinforced_oak_log
 Укреплённое еловое бревно,SecurityCraft,Блоки,0.11,1.76,"Правило: обычный блок × 1,5 (усиление)",Reinforced Spruce Log,securitycraft:reinforced_spruce_log
-Укреплённое жёлтое стекло,SecurityCraft,Блоки,1.5,24.0,Рецепт: minecraft:crafting_shaped,Reinforced Yellow Stained Glass,securitycraft:reinforced_yellow_stained_glass
+Укреплённое жёлтое стекло,SecurityCraft,Блоки,1.5,24,Рецепт: minecraft:crafting_shaped,Reinforced Yellow Stained Glass,securitycraft:reinforced_yellow_stained_glass
 Укреплённое зелёное стекло,SecurityCraft,Блоки,1.49,23.84,Рецепт: minecraft:crafting_shaped,Reinforced Green Stained Glass,securitycraft:reinforced_green_stained_glass
-Укреплённое коричневое стекло,SecurityCraft,Блоки,1.5,24.0,Рецепт: minecraft:crafting_shaped,Reinforced Brown Stained Glass,securitycraft:reinforced_brown_stained_glass
-Укреплённое красное стекло,SecurityCraft,Блоки,1.5,24.0,Рецепт: minecraft:crafting_shaped,Reinforced Red Stained Glass,securitycraft:reinforced_red_stained_glass
-Укреплённое лаймовое стекло,SecurityCraft,Блоки,1.5,24.0,Рецепт: minecraft:crafting_shaped,Reinforced Lime Stained Glass,securitycraft:reinforced_lime_stained_glass
+Укреплённое коричневое стекло,SecurityCraft,Блоки,1.5,24,Рецепт: minecraft:crafting_shaped,Reinforced Brown Stained Glass,securitycraft:reinforced_brown_stained_glass
+Укреплённое красное стекло,SecurityCraft,Блоки,1.5,24,Рецепт: minecraft:crafting_shaped,Reinforced Red Stained Glass,securitycraft:reinforced_red_stained_glass
+Укреплённое лаймовое стекло,SecurityCraft,Блоки,1.5,24,Рецепт: minecraft:crafting_shaped,Reinforced Lime Stained Glass,securitycraft:reinforced_lime_stained_glass
 Укреплённое мангровое бревно,SecurityCraft,Блоки,0.11,1.76,"Правило: обычный блок × 1,5 (усиление)",Reinforced Mangrove Log,securitycraft:reinforced_mangrove_log
 Укреплённое мангровое дерево,SecurityCraft,Блоки,0.11,1.76,"Правило: обычный блок × 1,5 (усиление)",Reinforced Mangrove Wood,securitycraft:reinforced_mangrove_wood
 Укреплённое обтёсанное акациевое бревно,SecurityCraft,Блоки,0.11,1.76,"Правило: обычный блок × 1,5 (усиление)",Reinforced Stripped Acacia Log,securitycraft:reinforced_stripped_acacia_log
@@ -7347,17 +7347,17 @@ Composite,Redecorate The Future,Прочее,0.0787,1.26,Рецепт: minecraft
 Укреплённое обтёсанное еловое бревно,SecurityCraft,Блоки,0.11,1.76,"Правило: обычный блок × 1,5 (усиление)",Reinforced Stripped Spruce Log,securitycraft:reinforced_stripped_spruce_log
 Укреплённое обтёсанное мангровое бревно,SecurityCraft,Блоки,0.11,1.76,"Правило: обычный блок × 1,5 (усиление)",Reinforced Stripped Mangrove Log,securitycraft:reinforced_stripped_mangrove_log
 Укреплённое обтёсанное тропического дерева,SecurityCraft,Блоки,0.11,1.76,"Правило: обычный блок × 1,5 (усиление)",Reinforced Stripped Jungle Log,securitycraft:reinforced_stripped_jungle_log
-Укреплённое оранжевое стекло,SecurityCraft,Блоки,1.5,24.0,Рецепт: minecraft:crafting_shaped,Reinforced Orange Stained Glass,securitycraft:reinforced_orange_stained_glass
-Укреплённое пурпурное стекло,SecurityCraft,Блоки,1.5,24.0,Рецепт: minecraft:crafting_shaped,Reinforced Magenta Stained Glass,securitycraft:reinforced_magenta_stained_glass
-Укреплённое розовое стекло,SecurityCraft,Блоки,1.5,24.0,Рецепт: minecraft:crafting_shaped,Reinforced Pink Stained Glass,securitycraft:reinforced_pink_stained_glass
-Укреплённое светло-серое стекло,SecurityCraft,Блоки,1.5,24.0,Рецепт: minecraft:crafting_shaped,Reinforced Light Gray Stained Glass,securitycraft:reinforced_light_gray_stained_glass
-Укреплённое серое стекло,SecurityCraft,Блоки,1.5,24.0,Рецепт: minecraft:crafting_shaped,Reinforced Gray Stained Glass,securitycraft:reinforced_gray_stained_glass
-Укреплённое синее стекло,SecurityCraft,Блоки,1.5,24.0,Рецепт: minecraft:crafting_shaped,Reinforced Blue Stained Glass,securitycraft:reinforced_blue_stained_glass
+Укреплённое оранжевое стекло,SecurityCraft,Блоки,1.5,24,Рецепт: minecraft:crafting_shaped,Reinforced Orange Stained Glass,securitycraft:reinforced_orange_stained_glass
+Укреплённое пурпурное стекло,SecurityCraft,Блоки,1.5,24,Рецепт: minecraft:crafting_shaped,Reinforced Magenta Stained Glass,securitycraft:reinforced_magenta_stained_glass
+Укреплённое розовое стекло,SecurityCraft,Блоки,1.5,24,Рецепт: minecraft:crafting_shaped,Reinforced Pink Stained Glass,securitycraft:reinforced_pink_stained_glass
+Укреплённое светло-серое стекло,SecurityCraft,Блоки,1.5,24,Рецепт: minecraft:crafting_shaped,Reinforced Light Gray Stained Glass,securitycraft:reinforced_light_gray_stained_glass
+Укреплённое серое стекло,SecurityCraft,Блоки,1.5,24,Рецепт: minecraft:crafting_shaped,Reinforced Gray Stained Glass,securitycraft:reinforced_gray_stained_glass
+Укреплённое синее стекло,SecurityCraft,Блоки,1.5,24,Рецепт: minecraft:crafting_shaped,Reinforced Blue Stained Glass,securitycraft:reinforced_blue_stained_glass
 Укреплённое стекло,SecurityCraft,Блоки,1.36,21.76,Рецепт: minecraft:smelting,Reinforced Glass,securitycraft:reinforced_glass
 Укреплённое тонированное стекло,SecurityCraft,Блоки,1.41,22.56,Рецепт: minecraft:crafting_shaped,Reinforced Tinted Glass,securitycraft:reinforced_tinted_glass
 Укреплённое тропическое дерево,SecurityCraft,Блоки,0.11,1.76,"Правило: обычный блок × 1,5 (усиление)",Reinforced Jungle Wood,securitycraft:reinforced_jungle_wood
-Укреплённое фиолетовое стекло,SecurityCraft,Блоки,1.5,24.0,Рецепт: minecraft:crafting_shaped,Reinforced Purple Stained Glass,securitycraft:reinforced_purple_stained_glass
-Укреплённое чёрное стекло,SecurityCraft,Блоки,1.5,24.0,Рецепт: minecraft:crafting_shaped,Reinforced Black Stained Glass,securitycraft:reinforced_black_stained_glass
+Укреплённое фиолетовое стекло,SecurityCraft,Блоки,1.5,24,Рецепт: minecraft:crafting_shaped,Reinforced Purple Stained Glass,securitycraft:reinforced_purple_stained_glass
+Укреплённое чёрное стекло,SecurityCraft,Блоки,1.5,24,Рецепт: minecraft:crafting_shaped,Reinforced Black Stained Glass,securitycraft:reinforced_black_stained_glass
 Укреплённые акациевые доски,SecurityCraft,Блоки,0.0447,0.72,"Правило: обычный блок × 1,5 (усиление)",Reinforced Acacia Planks,securitycraft:reinforced_acacia_planks
 Укреплённые акациевые ступеньки,SecurityCraft,Блоки,0.0608,0.97,"Правило: обычный блок × 1,5 (усиление)",Reinforced Acacia Stairs,securitycraft:reinforced_acacia_stairs
 Укреплённые андезитовые ступеньки,SecurityCraft,Блоки,0.035,0.56,"Правило: обычный блок × 1,5 (усиление)",Reinforced Andesite Stairs,securitycraft:reinforced_andesite_stairs
@@ -7468,7 +7468,7 @@ Composite,Redecorate The Future,Прочее,0.0787,1.26,Рецепт: minecraft
 Укреплённый блок незерского нароста,SecurityCraft,Блоки,0.065,1.04,"Правило: обычный блок × 1,5 (усиление)",Reinforced Nether Wart Block,securitycraft:reinforced_nether_wart_block
 Укреплённый блок обтёсанного бамбука,SecurityCraft,Блоки,0.1054,1.69,"Правило: обычный блок × 1,5 (усиление)",Reinforced Stripped Block of Bamboo,securitycraft:reinforced_stripped_bamboo_block
 Укреплённый блок снега,SecurityCraft,Блоки,0.05,0.8,"Правило: обычный блок × 1,5 (усиление)",Reinforced Snow Block,securitycraft:reinforced_snow_block
-Укреплённый блок угля,SecurityCraft,Блоки,2.25,36.0,"Правило: обычный блок × 1,5 (усиление)",Reinforced Block of Coal,securitycraft:reinforced_coal_block
+Укреплённый блок угля,SecurityCraft,Блоки,2.25,36,"Правило: обычный блок × 1,5 (усиление)",Reinforced Block of Coal,securitycraft:reinforced_coal_block
 Укреплённый булыжник,SecurityCraft,Блоки,0.035,0.56,"Правило: обычный блок × 1,5 (усиление)",Reinforced Cobblestone,securitycraft:reinforced_cobblestone
 Укреплённый вишнёвый забор,SecurityCraft,Блоки,0.0673,1.08,"Правило: обычный блок × 1,5 (усиление)",Reinforced Cherry Fence,securitycraft:reinforced_cherry_fence
 Укреплённый выбрасыватель,SecurityCraft,Блоки,0.383,6.13,"Правило: обычный блок × 1,5 (усиление)",Reinforced Dropper,securitycraft:reinforced_dropper
@@ -7563,7 +7563,7 @@ Composite,Redecorate The Future,Прочее,0.0787,1.26,Рецепт: minecraft
 Укреплённый пурпурный ковёр,SecurityCraft,Блоки,0.108,1.73,"Правило: обычный блок × 1,5 (усиление)",Reinforced Magenta Carpet,securitycraft:reinforced_magenta_carpet
 Укреплённый пурпуровый пилон,SecurityCraft,Блоки,0.124,1.98,"Правило: обычный блок × 1,5 (усиление)",Reinforced Purpur Pillar,securitycraft:reinforced_purpur_pillar
 Укреплённый раздатчик,SecurityCraft,Блоки,0.6553,10.48,"Правило: обычный блок × 1,5 (усиление)",Reinforced Dispenser,securitycraft:reinforced_dispenser
-Укреплённый редстоуновый блок,SecurityCraft,Блоки,2.25,36.0,"Правило: обычный блок × 1,5 (усиление)",Reinforced Block of Redstone,securitycraft:reinforced_redstone_block
+Укреплённый редстоуновый блок,SecurityCraft,Блоки,2.25,36,"Правило: обычный блок × 1,5 (усиление)",Reinforced Block of Redstone,securitycraft:reinforced_redstone_block
 Укреплённый редстоуновый фонарь,SecurityCraft,Блоки,2.33,37.28,"Правило: обычный блок × 1,5 (усиление)",Reinforced Redstone Lamp,securitycraft:reinforced_redstone_lamp
 Укреплённый резной глубинный сланец,SecurityCraft,Блоки,0.038,0.61,"Правило: обычный блок × 1,5 (усиление)",Reinforced Chiseled Deepslate,securitycraft:reinforced_chiseled_deepslate
 Укреплённый резной кварцевый блок,SecurityCraft,Блоки,1.67,26.72,"Правило: обычный блок × 1,5 (усиление)",Reinforced Chiseled Quartz Block,securitycraft:reinforced_chiseled_quartz_block
@@ -7749,7 +7749,7 @@ Shipping Bin,Shipping Bin,Блоки,0.2016,3.23,Рецепт: minecraft:craftin
 Улучшение «Магнит»,Sophisticated Backpacks,Прочее,14.58,233.28,Рецепт: sophisticatedcore:upgrade_next_tier,Magnet Upgrade,sophisticatedbackpacks:magnet_upgrade
 Улучшение «Наковальня»,Sophisticated Backpacks,Прочее,102.33,1637.28,Рецепт: minecraft:crafting_shaped,Anvil Upgrade,sophisticatedbackpacks:anvil_upgrade
 Улучшение «Переполнение 0»,Sophisticated Backpacks,Прочее,59.67,954.72,Рецепт: minecraft:crafting_shaped,Stack Upgrade Starter Tier,sophisticatedbackpacks:stack_upgrade_starter_tier
-Улучшение «Переполнение III»,Sophisticated Backpacks,Прочее,1396.75,22348.0,Рецепт: minecraft:crafting_shaped,Stack Upgrade Tier 3,sophisticatedbackpacks:stack_upgrade_tier_3
+Улучшение «Переполнение III»,Sophisticated Backpacks,Прочее,1396.75,22348,Рецепт: minecraft:crafting_shaped,Stack Upgrade Tier 3,sophisticatedbackpacks:stack_upgrade_tier_3
 Улучшение «Переполнение II»,Sophisticated Backpacks,Прочее,319.37,5109.92,Рецепт: minecraft:crafting_shaped,Stack Upgrade Tier 2,sophisticatedbackpacks:stack_upgrade_tier_2
 Улучшение «Переполнение IV»,Sophisticated Backpacks,Прочее,17827.86,285245.76,Рецепт: minecraft:crafting_shaped,Stack Upgrade Tier 4,sophisticatedbackpacks:stack_upgrade_tier_4
 Улучшение «Переполнение I»,Sophisticated Backpacks,Прочее,92.34,1477.44,Рецепт: minecraft:crafting_shaped,Stack Upgrade Tier 1,sophisticatedbackpacks:stack_upgrade_tier_1
@@ -7772,7 +7772,7 @@ Shipping Bin,Shipping Bin,Блоки,0.2016,3.23,Рецепт: minecraft:craftin
 Улучшение: «Верстак»,Sophisticated Backpacks,Прочее,7.65,122.4,Рецепт: minecraft:crafting_shaped,Crafting Upgrade,sophisticatedbackpacks:crafting_upgrade
 Ender Linker,Sophisticated Core,Прочее,6.71,107.36,Рецепт: minecraft:crafting_shaped,Ender Linker,sophisticatedcore:ender_linker
 Ведро опыта,Sophisticated Core,Прочее,,,Нет цены: нет рецепта или база не задана,Bucket of Experience,sophisticatedcore:xp_bucket
-Алмазная бочка%s,Sophisticated Storage,Блоки,149.25,2388.0,Рецепт: sophisticatedstorage:storage_tier_upgrade,%s%sDiamond Barrel,sophisticatedstorage:diamond_barrel
+Алмазная бочка%s,Sophisticated Storage,Блоки,149.25,2388,Рецепт: sophisticatedstorage:storage_tier_upgrade,%s%sDiamond Barrel,sophisticatedstorage:diamond_barrel
 Алмазный сундук%s,Sophisticated Storage,Блоки,149.27,2388.32,Рецепт: sophisticatedstorage:storage_tier_upgrade,%s%sDiamond Chest,sophisticatedstorage:diamond_chest
 Алмазный шалкеровый ящик,Sophisticated Storage,Блоки,175.47,2807.52,Рецепт: sophisticatedstorage:storage_tier_upgrade,Diamond Shulker Box,sophisticatedstorage:diamond_shulker_box
 Бочка%s,Sophisticated Storage,Блоки,0.1531,2.45,Рецепт: minecraft:crafting_shaped,%s%sBarrel,sophisticatedstorage:barrel
@@ -7789,7 +7789,7 @@ Ender Linker,Sophisticated Core,Прочее,6.71,107.36,Рецепт: minecraft
 Незеритовый сундук%s,Sophisticated Storage,Блоки,386.72,6187.52,Рецепт: sophisticatedstorage:storage_tier_upgrade_shapeless,%s%sNetherite Chest,sophisticatedstorage:netherite_chest
 Незеритовый шалкеровый ящик,Sophisticated Storage,Блоки,416.84,6669.44,Рецепт: sophisticatedstorage:storage_tier_upgrade_shapeless,Netherite Shulker Box,sophisticatedstorage:netherite_shulker_box
 Ограниченная алмазная бочка%s I,Sophisticated Storage,Блоки,149.26,2388.16,Рецепт: sophisticatedstorage:storage_tier_upgrade,Limited %s%sDiamond Barrel I,sophisticatedstorage:limited_diamond_barrel_1
-Ограниченная алмазная бочка%s II,Sophisticated Storage,Блоки,149.25,2388.0,Рецепт: sophisticatedstorage:storage_tier_upgrade,Limited %s%sDiamond Barrel II,sophisticatedstorage:limited_diamond_barrel_2
+Ограниченная алмазная бочка%s II,Sophisticated Storage,Блоки,149.25,2388,Рецепт: sophisticatedstorage:storage_tier_upgrade,Limited %s%sDiamond Barrel II,sophisticatedstorage:limited_diamond_barrel_2
 Ограниченная алмазная бочка%s III,Sophisticated Storage,Блоки,149.24,2387.84,Рецепт: sophisticatedstorage:storage_tier_upgrade,Limited %s%sDiamond Barrel III,sophisticatedstorage:limited_diamond_barrel_3
 Ограниченная алмазная бочка%s IV,Sophisticated Storage,Блоки,149.22,2387.52,Рецепт: sophisticatedstorage:storage_tier_upgrade,Limited %s%sDiamond Barrel IV,sophisticatedstorage:limited_diamond_barrel_4
 Ограниченная бочка%s I,Sophisticated Storage,Блоки,0.1612,2.58,Рецепт: minecraft:crafting_shaped,Limited %s%sBarrel I,sophisticatedstorage:limited_barrel_1
@@ -7870,7 +7870,7 @@ Stack Upgrade Conversion: Tier 4 to Tier 5,Sophisticated Storage,Прочее,53
 Улучшение «Автокоптильня»,Sophisticated Storage,Прочее,63.74,1019.84,Рецепт: sophisticatedcore:upgrade_next_tier,Auto-smoking Upgrade,sophisticatedstorage:auto_smoking_upgrade
 Улучшение «Автопечь»,Sophisticated Storage,Прочее,63.39,1014.24,Рецепт: sophisticatedcore:upgrade_next_tier,Auto-smelting Upgrade,sophisticatedstorage:auto_smelting_upgrade
 Улучшение «Автоплавильня»,Sophisticated Storage,Прочее,70.41,1126.56,Рецепт: sophisticatedcore:upgrade_next_tier,Auto-blasting Upgrade,sophisticatedstorage:auto_blasting_upgrade
-Улучшение «Алхимия»,Sophisticated Storage,Прочее,13.75,220.0,Рецепт: minecraft:crafting_shaped,Alchemy Upgrade,sophisticatedstorage:alchemy_upgrade
+Улучшение «Алхимия»,Sophisticated Storage,Прочее,13.75,220,Рецепт: minecraft:crafting_shaped,Alchemy Upgrade,sophisticatedstorage:alchemy_upgrade
 Улучшение «Бесконечность»,Sophisticated Storage,Прочее,,,Нет цены: нет рецепта или база не задана,Survival Infinity Upgrade,sophisticatedstorage:survival_infinity_upgrade
 Улучшение «Воронка»,Sophisticated Storage,Прочее,13.86,221.76,Рецепт: minecraft:crafting_shaped,Hopper Upgrade,sophisticatedstorage:hopper_upgrade
 Улучшение «Коптильня»,Sophisticated Storage,Прочее,9.3,148.8,Рецепт: minecraft:crafting_shaped,Smoking Upgrade,sophisticatedstorage:smoking_upgrade
@@ -7939,14 +7939,14 @@ Snow Camouflage,Sophisticated Tactical Backpack,Прочее,0.3608,5.77,Рец�
 Российский шлем 6Б47,Superb Warfare,Броня,32.69,523.04,Рецепт: minecraft:crafting_shaped,Russian 6b47 Helmet,superbwarfare:ru_helmet_6b47
 Среднекалиберный бронебойный снаряд,Superb Warfare,Броня,5.03,80.48,Рецепт: minecraft:crafting_shaped,Medium Caliber Armor Piercing Rocket,superbwarfare:medium_rocket_ap
 Алмазный молот,Superb Warfare,Инструменты,157.1,2513.6,Рецепт: minecraft:crafting_shaped,Diamond Hammer,superbwarfare:diamond_hammer
-Золотой молот,Superb Warfare,Инструменты,32.75,524.0,Рецепт: minecraft:crafting_shaped,Golden Hammer,superbwarfare:golden_hammer
+Золотой молот,Superb Warfare,Инструменты,32.75,524,Рецепт: minecraft:crafting_shaped,Golden Hammer,superbwarfare:golden_hammer
 Кувалда,Superb Warfare,Инструменты,13.11,209.76,Рецепт: minecraft:crafting_shaped,Hammer,superbwarfare:hammer
 Незеритовый молот,Superb Warfare,Инструменты,2122.04,33952.64,Рецепт: minecraft:smithing_transform,Netherite Hammer,superbwarfare:netherite_hammer
 Пехотная лопата,Superb Warfare,Инструменты,11.98,191.68,Рецепт: minecraft:crafting_shaped,Military Shovel,superbwarfare:military_shovel
 Ремонтный инструмент,Superb Warfare,Инструменты,18.36,293.76,Рецепт: minecraft:crafting_shaped,Repair Tool,superbwarfare:repair_tool
 Стальной молот,Superb Warfare,Инструменты,16.2,259.2,Рецепт: minecraft:crafting_shaped,Steel Hammer,superbwarfare:steel_hammer
 Твердосплавный молот,Superb Warfare,Инструменты,77.83,1245.28,Рецепт: minecraft:crafting_shaped,Cemented Carbide Hammer,superbwarfare:cemented_carbide_hammer
-Тепловизионные очки,Superb Warfare,Инструменты,16.25,260.0,Рецепт: minecraft:crafting_shaped,Thermal Imaging Goggles,superbwarfare:thermal_imaging_goggles
+Тепловизионные очки,Superb Warfare,Инструменты,16.25,260,Рецепт: minecraft:crafting_shaped,Thermal Imaging Goggles,superbwarfare:thermal_imaging_goggles
 Блок рудного галенита,Superb Warfare,Материалы,,,Нет цены: нет рецепта или база не задана,Raw Galena Block,superbwarfare:raw_galena_block
 Блок рудного серебра,Superb Warfare,Материалы,,,Нет цены: нет рецепта или база не задана,Raw Silver Block,superbwarfare:raw_silver_block
 Блок рудного шеелита,Superb Warfare,Материалы,,,Нет цены: нет рецепта или база не задана,Raw Scheelite Block,superbwarfare:raw_scheelite_block
@@ -7968,10 +7968,10 @@ Snow Camouflage,Sophisticated Tactical Backpack,Прочее,0.3608,5.77,Рец�
 Рудное серебро,Superb Warfare,Материалы,,,Нет цены: нет рецепта или база не задана,Raw Silver,superbwarfare:raw_silver
 Свинцовый слиток,Superb Warfare,Материалы,1.17,18.72,Рецепт: minecraft:smelting,Lead Ingot,superbwarfare:lead_ingot
 Серебряный слиток,Superb Warfare,Материалы,2.35,37.6,Рецепт: minecraft:smelting,Silver Ingot,superbwarfare:silver_ingot
-Стальной слиток,Superb Warfare,Материалы,1.5,24.0,Рецепт: minecraft:crafting_shapeless,Steel Ingot,superbwarfare:steel_ingot
+Стальной слиток,Superb Warfare,Материалы,1.5,24,Рецепт: minecraft:crafting_shapeless,Steel Ingot,superbwarfare:steel_ingot
 Твердосплавный порошок,Superb Warfare,Материалы,5.65,90.4,Рецепт: minecraft:crafting_shapeless,Raw Cemented Carbide Powder,superbwarfare:raw_cemented_carbide_powder
 Твердосплавный слиток,Superb Warfare,Материалы,5.94,95.04,Рецепт: minecraft:blasting,Cemented Carbide Ingot,superbwarfare:cemented_carbide_ingot
-Угольный порошок,Superb Warfare,Материалы,14.5,232.0,Рецепт: minecraft:crafting_shapeless,Coal Powder,superbwarfare:coal_powder
+Угольный порошок,Superb Warfare,Материалы,14.5,232,Рецепт: minecraft:crafting_shapeless,Coal Powder,superbwarfare:coal_powder
 C4,Superb Warfare,Оружие и боеприпасы,1.02,16.32,Рецепт: minecraft:crafting_shaped,C4,superbwarfare:c4_bomb
 Боеголовка с белым фосфором,Superb Warfare,Оружие и боеприпасы,2.71,43.36,Рецепт: minecraft:crafting_shaped,White Phosphorus Warhead,superbwarfare:wp_head
 Большая ракета против наземных целей,Superb Warfare,Оружие и боеприпасы,6.58,105.28,Рецепт: minecraft:crafting_shaped,Large Anti Ground Missile,superbwarfare:large_anti_ground_missile
@@ -8006,7 +8006,7 @@ C4,Superb Warfare,Оружие и боеприпасы,1.02,16.32,Рецепт: 
 Патроны для дробовика,Superb Warfare,Оружие и боеприпасы,0.1309,2.09,Рецепт: minecraft:crafting_shaped,Shotgun Ammo,superbwarfare:shotgun_ammo
 Патроны-лезвия,Superb Warfare,Оружие и боеприпасы,40.07,641.12,Рецепт: minecraft:crafting_shaped,Blade Bullet,superbwarfare:blade_bullet
 Пистолетные патроны,Superb Warfare,Оружие и боеприпасы,0.0415,0.66,Рецепт: minecraft:crafting_shaped,Handgun Ammo,superbwarfare:handgun_ammo
-Противотанковый ракетный комплекс TOW ,Superb Warfare,Оружие и боеприпасы,34.22,547.52,Рецепт: minecraft:crafting_shaped,TOW Anti-tank Missile Launcher,superbwarfare:tow_deployer
+Противотанковый ракетный комплекс TOW,Superb Warfare,Оружие и боеприпасы,34.22,547.52,Рецепт: minecraft:crafting_shaped,TOW Anti-tank Missile Launcher,superbwarfare:tow_deployer
 Разрывные патроны,Superb Warfare,Оружие и боеприпасы,10.68,170.88,Рецепт: minecraft:crafting_shaped,Explosive Bullet,superbwarfare:he_bullet
 Ракета Javelin,Superb Warfare,Оружие и боеприпасы,9.85,157.6,Рецепт: minecraft:crafting_shaped,Javelin Missile,superbwarfare:javelin_missile
 "Ракета РПГ ""Yasin 105 TBG""",Superb Warfare,Оружие и боеприпасы,1.46,23.36,Рецепт: minecraft:crafting_shaped,RPG Rocket Yasin 105 TBG,superbwarfare:rpg_rocket_tbg
@@ -8023,7 +8023,7 @@ C4,Superb Warfare,Оружие и боеприпасы,1.02,16.32,Рецепт: 
 Средняя ракета против наземных целей,Superb Warfare,Оружие и боеприпасы,10.83,173.28,Рецепт: minecraft:crafting_shapeless,Medium Anti Ground Missile,superbwarfare:medium_anti_ground_missile
 Стол для перековки оружия,Superb Warfare,Оружие и боеприпасы,265.11,4241.76,Рецепт: minecraft:crafting_shaped,Gun Reforge Table,superbwarfare:reforging_table
 Транспортный пистолет,Superb Warfare,Оружие и боеприпасы,,,Нет цены: нет рецепта или база не задана,Vehicle Gun,superbwarfare:vehicle_gun
-Турбозаряд,Superb Warfare,Оружие и боеприпасы,17.75,284.0,Рецепт: minecraft:crafting_shaped,Turbocharger,superbwarfare:turbo_charger
+Турбозаряд,Superb Warfare,Оружие и боеприпасы,17.75,284,Рецепт: minecraft:crafting_shaped,Turbocharger,superbwarfare:turbo_charger
 Фазовые патроны,Superb Warfare,Оружие и боеприпасы,844.62,13513.92,Рецепт: minecraft:crafting_shaped,Phase Penetrating Bullet,superbwarfare:phase_penetrating_bullet
 Фосфорные патроны,Superb Warfare,Оружие и боеприпасы,,,Нет цены: нет рецепта или база не задана,Phosphorus Flame Bullet,superbwarfare:phosphorus_flame_bullet
 Фугасная боеголовка,Superb Warfare,Оружие и боеприпасы,2.64,42.24,Рецепт: minecraft:crafting_shaped,High Explosive Warhead,superbwarfare:he_head
@@ -8040,7 +8040,7 @@ AWM,Superb Warfare,Прочее,97.56,1560.96,Рецепт: minecraft:smithing_t
 BLU-43B Драконий Зуб,Superb Warfare,Прочее,0.0195,0.31,Рецепт: minecraft:crafting_shaped,BLU-43B Dragontooth,superbwarfare:blu_43_mine
 FGM-148 Javelin,Superb Warfare,Прочее,1349.78,21596.48,Рецепт: minecraft:smithing_transform,FGM-148 Javelin,superbwarfare:javelin
 Glock 17,Superb Warfare,Прочее,17.82,285.12,Рецепт: minecraft:smithing_transform,GLOCK-17,superbwarfare:glock_17
-Glock 18,Superb Warfare,Прочее,23.25,372.0,Рецепт: minecraft:smithing_transform,GLOCK-18,superbwarfare:glock_18
+Glock 18,Superb Warfare,Прочее,23.25,372,Рецепт: minecraft:smithing_transform,GLOCK-18,superbwarfare:glock_18
 HK-416,Superb Warfare,Прочее,21.86,349.76,Рецепт: minecraft:smithing_transform,HK-416,superbwarfare:hk_416
 Kar-98k,Superb Warfare,Прочее,20.56,328.96,Рецепт: minecraft:smithing_transform,KAR-98K,superbwarfare:k_98
 M18A1 «Клеймор»,Superb Warfare,Прочее,1.49,23.84,Рецепт: minecraft:crafting_shaped,Claymore,superbwarfare:claymore_mine
@@ -8064,7 +8064,7 @@ Vector,Superb Warfare,Прочее,102.22,1635.52,Рецепт: minecraft:smithi
 Аптечка,Superb Warfare,Прочее,6.17,98.72,Рецепт: minecraft:crafting_shaped,Medical Kit,superbwarfare:medical_kit
 Артиллерийский бинокль,Superb Warfare,Прочее,11.84,189.44,Рецепт: minecraft:crafting_shaped,Artillery Indicator,superbwarfare:artillery_indicator
 Батарейка,Superb Warfare,Прочее,0.3399,5.44,Рецепт: minecraft:crafting_shaped,Cell,superbwarfare:cell
-Батарея,Superb Warfare,Прочее,1.5,24.0,Рецепт: minecraft:crafting_shaped,Battery,superbwarfare:battery
+Батарея,Superb Warfare,Прочее,1.5,24,Рецепт: minecraft:crafting_shaped,Battery,superbwarfare:battery
 Битва умов,Superb Warfare,Прочее,,,Нет цены: нет рецепта или база не задана,Battle of Wits,superbwarfare:battle_of_wits
 Большой аккумулятор,Superb Warfare,Прочее,312.33,4997.28,Рецепт: superbwarfare:vehicle_assembling,Large Battery Pack,superbwarfare:large_battery_pack
 Большой мотор,Superb Warfare,Прочее,24.51,392.16,Рецепт: minecraft:crafting_shaped,Large Motor,superbwarfare:large_motor
@@ -8072,7 +8072,7 @@ Vector,Superb Warfare,Прочее,102.22,1635.52,Рецепт: minecraft:smithi
 Великолепный вой,Superb Warfare,Прочее,,,Нет цены: нет рецепта или база не задана,Magnificent Howl,superbwarfare:magnificent_howl
 Взрыватель,Superb Warfare,Прочее,0.0752,1.2,Рецепт: minecraft:crafting_shaped,Fuse,superbwarfare:fusee
 Винтовка Мосина,Superb Warfare,Прочее,20.56,328.96,Рецепт: minecraft:smithing_transform,Mosin Nagant,superbwarfare:mosin_nagant
-Виртуальный набор деталей,Superb Warfare,Прочее,214.75,3436.0,Рецепт: minecraft:crafting_shapeless,Virtual Material Pack,superbwarfare:virtual_material_pack
+Виртуальный набор деталей,Superb Warfare,Прочее,214.75,3436,Рецепт: minecraft:crafting_shapeless,Virtual Material Pack,superbwarfare:virtual_material_pack
 Восполнение заряда,Superb Warfare,Прочее,18.36,293.76,Рецепт: minecraft:crafting_shaped,Regeneration,superbwarfare:regeneration
 Второй Апокалипсис,Superb Warfare,Прочее,237.73,3803.68,Рецепт: minecraft:smithing_transform,Secondary Cataclysm,superbwarfare:secondary_cataclysm
 Гильза,Superb Warfare,Прочее,0.4645,7.43,Рецепт: minecraft:crafting_shaped,Grain,superbwarfare:grain
@@ -8113,11 +8113,11 @@ Vector,Superb Warfare,Прочее,102.22,1635.52,Рецепт: minecraft:smithi
 Мозговой штурм,Superb Warfare,Прочее,,,Нет цены: нет рецепта или база не задана,Brain Storm,superbwarfare:brain_storm
 Монитор,Superb Warfare,Прочее,6.36,101.76,Рецепт: minecraft:crafting_shaped,Monitor,superbwarfare:monitor
 Монтировка,Superb Warfare,Прочее,3.56,56.96,Рецепт: minecraft:crafting_shaped,Crowbar,superbwarfare:crowbar
-Мотор,Superb Warfare,Прочее,1.25,20.0,Рецепт: minecraft:crafting_shaped,Motor,superbwarfare:motor
+Мотор,Superb Warfare,Прочее,1.25,20,Рецепт: minecraft:crafting_shaped,Motor,superbwarfare:motor
 Мощная взрывчатка,Superb Warfare,Прочее,0.1232,1.97,Рецепт: create:mixing,High Energy Explosives,superbwarfare:high_energy_explosives
 Мощное притяжение,Superb Warfare,Прочее,10.99,175.84,Рецепт: minecraft:crafting_shaped,Powerful Attraction,superbwarfare:powerful_attraction
 Мощный кулер,Superb Warfare,Прочее,66.11,1057.76,Рецепт: minecraft:crafting_shaped,Powerful Cooler,superbwarfare:powerful_cooler
-Набор для сброса транспорта,Superb Warfare,Прочее,1.5,24.0,Рецепт: superbwarfare:vehicle_assembling,Vehicle Reset Kit,superbwarfare:vehicle_reset_kit
+Набор для сброса транспорта,Superb Warfare,Прочее,1.5,24,Рецепт: superbwarfare:vehicle_assembling,Vehicle Reset Kit,superbwarfare:vehicle_reset_kit
 Набор умений,Superb Warfare,Прочее,260.68,4170.88,Рецепт: minecraft:crafting_shapeless,Shortcut Pack,superbwarfare:shortcut_pack
 Наводка на голову,Superb Warfare,Прочее,,,Нет цены: нет рецепта или база не задана,Head Seeker,superbwarfare:head_seeker
 Настенная мина,Superb Warfare,Прочее,6.23,99.68,Рецепт: minecraft:crafting_shaped,Entry Denial Device,superbwarfare:edd
@@ -8145,7 +8145,7 @@ Vector,Superb Warfare,Прочее,102.22,1635.52,Рецепт: minecraft:smithi
 Роевой дрон,Superb Warfare,Прочее,1.18,18.88,Рецепт: minecraft:crafting_shaped,Swarm Drone,superbwarfare:swarm_drone
 Российский бронежилет 6Б43,Superb Warfare,Прочее,52.31,836.96,Рецепт: minecraft:crafting_shaped,Russian 6b43 Chest,superbwarfare:ru_chest_6b43
 РПГ-7,Superb Warfare,Прочее,20.96,335.36,Рецепт: minecraft:smithing_transform,RPG-7,superbwarfare:rpg
-РПК,Superb Warfare,Прочее,95.75,1532.0,Рецепт: minecraft:smithing_transform,RPK,superbwarfare:rpk
+РПК,Superb Warfare,Прочее,95.75,1532,Рецепт: minecraft:smithing_transform,RPK,superbwarfare:rpk
 Рудный галенит,Superb Warfare,Прочее,,,Нет цены: нет рецепта или база не задана,Raw Galena,superbwarfare:galena
 Рюкзак с присоединённым магазином,Superb Warfare,Прочее,,,Нет цены: нет рецепта или база не задана,Backpack Linked Magazine,superbwarfare:backpack_linked_magazine
 С четвёртого раза получится,Superb Warfare,Прочее,,,Нет цены: нет рецепта или база не задана,Fourth Time's The Charm,superbwarfare:fourth_times_charm
@@ -8168,7 +8168,7 @@ Vector,Superb Warfare,Прочее,102.22,1635.52,Рецепт: minecraft:smithi
 Страж,Superb Warfare,Прочее,96.06,1536.96,Рецепт: minecraft:smithing_transform,Sentinel,superbwarfare:sentinel
 Стрела Купидона,Superb Warfare,Прочее,,,Нет цены: нет рецепта или база не задана,Cupid's Arrow,superbwarfare:cupid_arrow
 Стрижающее оружие,Superb Warfare,Прочее,,,Нет цены: нет рецепта или база не задана,Vorpal Weapon,superbwarfare:vorpal_weapon
-Супер-набор деталей,Superb Warfare,Прочее,1398.75,22380.0,Рецепт: minecraft:crafting_shaped,Superb Material Pack,superbwarfare:superb_material_pack
+Супер-набор деталей,Superb Warfare,Прочее,1398.75,22380,Рецепт: minecraft:crafting_shaped,Superb Material Pack,superbwarfare:superb_material_pack
 Суперзвёздострел,Superb Warfare,Прочее,1751.43,28022.88,Рецепт: minecraft:smithing_transform,Super Star Shooter,superbwarfare:super_star_shooter
 Тазер,Superb Warfare,Прочее,16.74,267.84,Рецепт: minecraft:smithing_transform,Taser,superbwarfare:taser
 Твердосплавная пружина,Superb Warfare,Прочее,19.61,313.76,Рецепт: minecraft:crafting_shaped,Cemented Carbide Spring,superbwarfare:cemented_carbide_spring
@@ -8236,7 +8236,7 @@ Vector,Superb Warfare,Прочее,102.22,1635.52,Рецепт: minecraft:smithi
 Шеелитовая руда,Superb Warfare,Прочее,,,Нет цены: нет рецепта или база не задана,Raw Scheelite,superbwarfare:scheelite
 Электрическая дубинка,Superb Warfare,Прочее,5.27,84.32,Рецепт: minecraft:crafting_shaped,Electric Baton,superbwarfare:electric_baton
 Эпический набор деталей,Superb Warfare,Прочее,86.99,1391.84,Рецепт: minecraft:crafting_shapeless,Epic Material Pack,superbwarfare:epic_material_pack
-Ящик с патронами,Superb Warfare,Прочее,5.5,88.0,Рецепт: minecraft:crafting_shaped,Ammo Box,superbwarfare:ammo_box
+Ящик с патронами,Superb Warfare,Прочее,5.5,88,Рецепт: minecraft:crafting_shaped,Ammo Box,superbwarfare:ammo_box
 Copper Sconce,Supplementaries,Блоки,,,Нет цены: нет рецепта или база не задана,Copper Sconce,supplementaries:copper_sconce
 Exposed Copper Sconce,Supplementaries,Блоки,,,Нет цены: нет рецепта или база не задана,Exposed Copper Sconce,supplementaries:exposed_copper_sconce
 Oxidized Copper Sconce,Supplementaries,Блоки,,,Нет цены: нет рецепта или база не задана,Oxidized Copper Sconce,supplementaries:oxidized_copper_sconce
@@ -8283,7 +8283,7 @@ Weathered Copper Sconce,Supplementaries,Блоки,,,Нет цены: нет р�
 Деревянный каркас с крестовой опорой,Supplementaries,Блоки,0.044,0.7,Рецепт: minecraft:crafting_shaped,Timber Cross Brace,supplementaries:timber_cross_brace
 Деревянный каркас с опорой,Supplementaries,Блоки,0.044,0.7,Рецепт: minecraft:crafting_shaped,Timber Brace,supplementaries:timber_brace
 Дикий лён,Supplementaries,Блоки,,,Нет цены: нет рецепта или база не задана,Wild Flax,supplementaries:wild_flax
-Динамик,Supplementaries,Блоки,6.75,108.0,Рецепт: minecraft:crafting_shaped,Speaker Block,supplementaries:speaker_block
+Динамик,Supplementaries,Блоки,6.75,108,Рецепт: minecraft:crafting_shaped,Speaker Block,supplementaries:speaker_block
 Доска,Supplementaries,Блоки,0.0378,0.6,Рецепт: minecraft:crafting_shaped,Blackboard,supplementaries:blackboard
 Дубовая полка,Supplementaries,Блоки,0.015,0.24,Рецепт: minecraft:crafting_shaped,Item Shelf,supplementaries:item_shelf
 Железная калитка,Supplementaries,Блоки,1.37,21.92,Рецепт: minecraft:crafting_shaped,Iron Gate,supplementaries:iron_gate
@@ -8302,7 +8302,7 @@ Weathered Copper Sconce,Supplementaries,Блоки,,,Нет цены: нет р�
 Зелёный подарок-ловушка,Supplementaries,Блоки,0.8962,14.34,Правило: как другой цвет + краситель,Trapped Green Present,supplementaries:trapped_present_green
 Зелёный подсвечник,Supplementaries,Блоки,1.29,20.64,Рецепт: minecraft:crafting_shaped,Green Candle Holder,supplementaries:candle_holder_green
 Зелёный флажок,Supplementaries,Блоки,0.0807,1.29,Рецепт: minecraft:crafting_shaped,Green Bunting,supplementaries:bunting_green
-Золотая дверь,Supplementaries,Блоки,5.5,88.0,Рецепт: minecraft:crafting_shaped,Gold Door,supplementaries:gold_door
+Золотая дверь,Supplementaries,Блоки,5.5,88,Рецепт: minecraft:crafting_shaped,Gold Door,supplementaries:gold_door
 Золотая калитка,Supplementaries,Блоки,2.83,45.28,Рецепт: minecraft:crafting_shaped,Gold Gate,supplementaries:gold_gate
 Золотой люк,Supplementaries,Блоки,11,176,Рецепт: minecraft:crafting_shaped,Gold Trapdoor,supplementaries:gold_trapdoor
 Золотые прутья,Supplementaries,Блоки,1.03,16.48,Рецепт: minecraft:crafting_shaped,Gold Bars,supplementaries:gold_bars
@@ -8359,7 +8359,7 @@ Weathered Copper Sconce,Supplementaries,Блоки,,,Нет цены: нет р�
 Оранжевый флажок,Supplementaries,Блоки,0.0807,1.29,Рецепт: minecraft:crafting_shaped,Orange Bunting,supplementaries:bunting_orange
 Пепел,Supplementaries,Блоки,0.005,0.08,Базовая цена (сырьё/добыча),Ash,supplementaries:ash
 Пепельные кирпичи,Supplementaries,Блоки,0.0693,1.11,Рецепт: minecraft:crafting_shaped,Ash Bricks,supplementaries:ash_bricks
-Передатчик,Supplementaries,Блоки,1.5,24.0,Рецепт: minecraft:crafting_shaped,Relayer,supplementaries:relayer
+Передатчик,Supplementaries,Блоки,1.5,24,Рецепт: minecraft:crafting_shaped,Relayer,supplementaries:relayer
 Передвижной блок,Supplementaries,Блоки,0.5928,9.48,Рецепт: minecraft:crafting_shaped,Sliding Block,supplementaries:slidy_block
 Перьевой блок,Supplementaries,Блоки,0.297,4.75,Рецепт: minecraft:crafting_shaped,Feather Block,supplementaries:feather_block
 Песочные часы,Supplementaries,Блоки,5.62,89.92,Рецепт: minecraft:crafting_shaped,Hourglass,supplementaries:hourglass
@@ -8453,9 +8453,9 @@ Weathered Copper Sconce,Supplementaries,Блоки,,,Нет цены: нет р�
 Эндерняковая лампа,Supplementaries,Блоки,0.5856,9.37,Рецепт: minecraft:crafting_shaped,End Stone Lamp,supplementaries:end_stone_lamp
 Кузнечный шаблон,Supplementaries,Броня,15,240,Рецепт: Базовая цена: шаблон отделки (добыча),Smithing Template,supplementaries:blast_armor_trim_smithing_template
 Блинчик,Supplementaries,Еда,0.075,1.2,Рецепт: minecraft:crafting_shapeless,Pancake,supplementaries:pancake
-Блинчик,Supplementaries,Еда,0.125,2.0,Правило: вариант предмета supplementaries:pancake,Pancake,supplementaries:pancake_disc
+Блинчик,Supplementaries,Еда,0.125,2,Правило: вариант предмета supplementaries:pancake,Pancake,supplementaries:pancake_disc
 Конфета,Supplementaries,Еда,0.0176,0.28,Рецепт: minecraft:crafting_shapeless,Candy,supplementaries:candy
-Гаечный ключ,Supplementaries,Инструменты,2.75,44.0,Рецепт: minecraft:crafting_shaped,Wrench,supplementaries:wrench
+Гаечный ключ,Supplementaries,Инструменты,2.75,44,Рецепт: minecraft:crafting_shaped,Wrench,supplementaries:wrench
 Ключ,Supplementaries,Инструменты,2.83,45.28,Рецепт: minecraft:crafting_shaped,Key,supplementaries:key
 Часовой блок,Supplementaries,Инструменты,12.43,198.88,Рецепт: minecraft:crafting_shaped,Clock Block,supplementaries:clock_block
 Кристаллический дисплей,Supplementaries,Материалы,0.5331,8.53,Рецепт: minecraft:crafting_shaped,Crystal Display,supplementaries:crystal_display
@@ -8574,7 +8574,7 @@ Remington 870 (M870),Timeless and Classics Zero (TACZ),Оружие (TACZ),30.86
 Remington M700,Timeless and Classics Zero (TACZ),Оружие (TACZ),80.4,1286.4,Рецепт: tacz:gun_smith_table_crafting,M700 Sniper Rifle,tacz:gun/m700
 SCAR MK20,Timeless and Classics Zero (TACZ),Оружие (TACZ),218.4,3494.4,Рецепт: tacz:gun_smith_table_crafting,SCAR-MK20 DMR,tacz:gun/scar_mk20
 SCAR-H,Timeless and Classics Zero (TACZ),Оружие (TACZ),196.8,3148.8,Рецепт: tacz:gun_smith_table_crafting,SCAR-H Battle Rifle,tacz:gun/scar_h
-SCAR-L,Timeless and Classics Zero (TACZ),Оружие (TACZ),76.5,1224.0,Рецепт: tacz:gun_smith_table_crafting,SCAR-L Assault Rifle,tacz:gun/scar_l
+SCAR-L,Timeless and Classics Zero (TACZ),Оружие (TACZ),76.5,1224,Рецепт: tacz:gun_smith_table_crafting,SCAR-L Assault Rifle,tacz:gun/scar_l
 SIG MCX SPEAR LT,Timeless and Classics Zero (TACZ),Оружие (TACZ),112.2,1795.2,Рецепт: tacz:gun_smith_table_crafting,MCX Spear LT,tacz:gun/mcx_spear_lt
 sight_p90,Timeless and Classics Zero (TACZ),Оружие (TACZ),,,Нет цены: нет рецепта или база не задана,sight_p90,tacz:attachment/sight_p90
 SPR-15 HB «Стрелец»,Timeless and Classics Zero (TACZ),Оружие (TACZ),145.2,2323.2,Рецепт: tacz:gun_smith_table_crafting,"SPR-15 HB ""Sagittarius""",tacz:gun/spr15hb
@@ -8597,7 +8597,7 @@ Winchester M1866,Timeless and Classics Zero (TACZ),Оружие (TACZ),36.88,590
 §5Оптический прицел QMK-152 3×,Timeless and Classics Zero (TACZ),Оружие (TACZ),19.08,305.28,Рецепт: tacz:gun_smith_table_crafting,§5QMK-152 3x Scope,tacz:attachment/scope_qmk152
 "§5Прицел ""Ретро"" 3×",Timeless and Classics Zero (TACZ),Оружие (TACZ),9.96,159.36,Рецепт: tacz:gun_smith_table_crafting,§5Retro 3x Scope,tacz:attachment/scope_retro_2x
 §5Прицел 4x Elcan,Timeless and Classics Zero (TACZ),Оружие (TACZ),22.8,364.8,Рецепт: tacz:gun_smith_table_crafting,§5Elcan 4x Scope,tacz:attachment/scope_elcan_4x
-§5Прицел LPVO 1-6x,Timeless and Classics Zero (TACZ),Оружие (TACZ),21.24,339.84,Рецепт: tacz:gun_smith_table_crafting,§5LPVO 1-6x Scope ,tacz:attachment/scope_lpvo_1_6
+§5Прицел LPVO 1-6x,Timeless and Classics Zero (TACZ),Оружие (TACZ),21.24,339.84,Рецепт: tacz:gun_smith_table_crafting,§5LPVO 1-6x Scope,tacz:attachment/scope_lpvo_1_6
 §5Прицел ПСО-1,Timeless and Classics Zero (TACZ),Оружие (TACZ),,,Нет цены: нет рецепта или база не задана,§5PSO-1 Optical Scope,tacz:attachment/scope_pso_1
 §5Тактический ЛЦУ Lopro,Timeless and Classics Zero (TACZ),Оружие (TACZ),12.72,203.52,Рецепт: tacz:gun_smith_table_crafting,§5Lopro Tactical Laser,tacz:attachment/laser_lopro
 §6Timeless .50 Z-Type,Timeless and Classics Zero (TACZ),Оружие (TACZ),90,1440,Рецепт: tacz:gun_smith_table_crafting,§6Timeless .50 Z-Type,tacz:gun/timeless50
@@ -8658,7 +8658,7 @@ Winchester M1866,Timeless and Classics Zero (TACZ),Оружие (TACZ),36.88,590
 §eПатроны 7.62×39мм,Timeless and Classics Zero (TACZ),Оружие (TACZ),0.3369,5.39,Рецепт: tacz:gun_smith_table_crafting,§e7.62x39mm Bullet,tacz:ammo/762x39
 §eПатроны с цельнометаллической оболочкой,Timeless and Classics Zero (TACZ),Оружие (TACZ),73.92,1182.72,Рецепт: tacz:gun_smith_table_crafting,§eFull Metal Jacket Ammo,tacz:attachment/ammo_mod_fmj
 §eПуля для дробовика,Timeless and Classics Zero (TACZ),Оружие (TACZ),10.31,164.96,Рецепт: tacz:gun_smith_table_crafting,§eShotgun Slug,tacz:attachment/ammo_mod_slug
-§eРазрывные патроны,Timeless and Classics Zero (TACZ),Оружие (TACZ),8.25,132.0,Рецепт: tacz:gun_smith_table_crafting,§eHigh Explosive Ammo,tacz:attachment/ammo_mod_he
+§eРазрывные патроны,Timeless and Classics Zero (TACZ),Оружие (TACZ),8.25,132,Рецепт: tacz:gun_smith_table_crafting,§eHigh Explosive Ammo,tacz:attachment/ammo_mod_he
 §eЭкспансивные патроны,Timeless and Classics Zero (TACZ),Оружие (TACZ),26.88,430.08,Рецепт: tacz:gun_smith_table_crafting,§eHollow-Point Ammo,tacz:attachment/ammo_mod_hp
 АК-12,Timeless and Classics Zero (TACZ),Оружие (TACZ),105.6,1689.6,Рецепт: tacz:gun_smith_table_crafting,AK-12 Assault Rifle,tacz:gun/ak12
 АК-74М,Timeless and Classics Zero (TACZ),Оружие (TACZ),35.33,565.28,Рецепт: tacz:gun_smith_table_crafting,AK-74M,tacz:gun/ak74m
@@ -8726,7 +8726,7 @@ Winchester M1866,Timeless and Classics Zero (TACZ),Оружие (TACZ),36.88,590
 Пламегаситель Cyclone D2,Timeless and Classics Zero (TACZ),Оружие (TACZ),24,384,Рецепт: tacz:gun_smith_table_crafting,Cyclone D2 Brake,tacz:attachment/muzzle_brake_cyclone_d2
 Пламегаситель Pioneer A3,Timeless and Classics Zero (TACZ),Оружие (TACZ),31.8,508.8,Рецепт: tacz:gun_smith_table_crafting,Pioneer A3 Brake,tacz:attachment/muzzle_brake_pioneer
 Приклад HK Slim Line,Timeless and Classics Zero (TACZ),Оружие (TACZ),20.1,321.6,Рецепт: tacz:gun_smith_table_crafting,HK Slim Line Stock,tacz:attachment/stock_hk_slim_line
-Приклад M4SS,Timeless and Classics Zero (TACZ),Оружие (TACZ),10.5,168.0,Рецепт: tacz:gun_smith_table_crafting,M4SS Stock,tacz:attachment/stock_m4ss
+Приклад M4SS,Timeless and Classics Zero (TACZ),Оружие (TACZ),10.5,168,Рецепт: tacz:gun_smith_table_crafting,M4SS Stock,tacz:attachment/stock_m4ss
 Приклад Magpul CTR,Timeless and Classics Zero (TACZ),Оружие (TACZ),34.32,549.12,Рецепт: tacz:gun_smith_table_crafting,Magpul CTR stock,tacz:attachment/stock_tactical_ar
 Приклад Magpul MOE,Timeless and Classics Zero (TACZ),Оружие (TACZ),15.3,244.8,Рецепт: tacz:gun_smith_table_crafting,Magpul MOE Stock,tacz:attachment/stock_moe
 Приклад Militech B5,Timeless and Classics Zero (TACZ),Оружие (TACZ),20.1,321.6,Рецепт: tacz:gun_smith_table_crafting,Militech B5 Stock,tacz:attachment/stock_militech_b5
@@ -8990,7 +8990,7 @@ Spruce Stool,Unusual Furniture,Инструменты,0.042,0.67,Рецепт: m
 Toolbox,Unusual Furniture,Инструменты,10.73,171.68,Рецепт: minecraft:crafting_shaped,Toolbox,unusual_furniture:toolbox
 Warped Stool,Unusual Furniture,Инструменты,0.042,0.67,Рецепт: minecraft:crafting_shaped,Warped Stool,unusual_furniture:warped_stool
 Wooden Clock,Unusual Furniture,Инструменты,13.17,210.72,Рецепт: minecraft:crafting_shaped,Wooden Clock,unusual_furniture:wooden_clock
-Industrial Coffee Table,Unusual Furniture,Материалы,1.5,24.0,Рецепт: minecraft:crafting_shaped,Industrial Coffee Table,unusual_furniture:industrial_coffee_table
+Industrial Coffee Table,Unusual Furniture,Материалы,1.5,24,Рецепт: minecraft:crafting_shaped,Industrial Coffee Table,unusual_furniture:industrial_coffee_table
 Industrial Table,Unusual Furniture,Материалы,1.64,26.24,Рецепт: minecraft:crafting_shaped,Industrial Table,unusual_furniture:industrial_table
 Screw,Unusual Furniture,Прочее,0.4033,6.45,Рецепт: minecraft:crafting_shaped,Screw,unusual_furniture:screw
 Village Armory,Villager Guard Gunners,Броня,7.06,112.96,Рецепт: minecraft:crafting_shaped,Village Armory,villagerguardgunners:armory
