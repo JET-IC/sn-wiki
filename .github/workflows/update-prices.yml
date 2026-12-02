@@ -1,0 +1,36 @@
+name: Обновить цены из таблицы
+
+on:
+  schedule:
+    - cron: '*/10 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-prices
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Скачать лист «Цены»
+        env:
+          SHEET_CSV_URL: ${{ secrets.SHEET_CSV_URL }}
+        run: |
+          if [ -z "$SHEET_CSV_URL" ]; then echo "Секрет SHEET_CSV_URL не задан"; exit 1; fi
+          curl -sfL "$SHEET_CSV_URL" -o /tmp/prices.csv
+          head -c 200 /tmp/prices.csv | grep -q 'Предмет' || { echo "Ответ не похож на таблицу цен"; exit 1; }
+          [ "$(wc -l < /tmp/prices.csv)" -gt 100 ] || { echo "Слишком мало строк, пропускаю"; exit 1; }
+          cp /tmp/prices.csv data/prices.csv
+      - name: Сохранить, если цены изменились
+        run: |
+          if git diff --quiet -- data/prices.csv; then echo "Цены не менялись"; exit 0; fi
+          git config user.name "sn-wiki-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/prices.csv
+          git commit -m "Цены обновлены из таблицы"
+          git push

@@ -59,19 +59,9 @@ function toRows(table) {
 }
 
 async function loadData() {
-  const url = `https://docs.google.com/spreadsheets/d/${C.sheetId}/export?format=csv&gid=${C.sheetGid}`;
-  try {
-    const r = await fetch(url, { cache: 'no-store' });
-    if (!r.ok) throw new Error(r.status);
-    const t = await r.text();
-    if (t.trimStart().startsWith('<')) throw new Error('таблица закрыта');
-    return toRows(parseCSV(t));
-  } catch (e) {
-    console.warn('Sheet failed, using fallback', e);
-    const t = await (await fetch(C.fallbackCsv)).text();
-    $('#src').textContent = ' Сейчас показан сохранённый снимок: таблица не открылась.';
-    return toRows(parseCSV(t));
-  }
+  const r = await fetch(`${C.pricesCsv}?t=${Date.now()}`, { cache: 'no-store' });
+  if (!r.ok) throw new Error('файл цен недоступен (' + r.status + ')');
+  return toRows(parseCSV(await r.text()));
 }
 
 // ---- иконки ----
