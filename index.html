@@ -6,7 +6,7 @@
 <title>States &amp; Nations — экономика</title>
 <meta name="description" content="Цены всех предметов сборки States & Nations в шестерёнках и монетах Create: Numismatics">
 <link rel="icon" href="img/favicon.png">
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
 <header class="top">
@@ -42,8 +42,8 @@
           <option value="price-desc">Сначала дорогие</option>
           <option value="mod">По моду</option>
         </select>
-        <label class="qty">Кол-во
-          <select id="qty"><option>1</option><option>16</option><option>64</option></select>
+        <label class="qty">Цена за
+          <select id="qty"><option value="lot">лот</option><option value="64">стак (64 шт.)</option></select>
         </label>
         <label class="chk"><input id="priced" type="checkbox" checked> только с ценой</label>
       </div>
@@ -57,13 +57,14 @@
   <section id="page-coins" class="page hidden">
     <div class="card">
       <h2>Номиналы Create: Numismatics</h2>
-      <p>Все цены на сайте указаны в <b>шестерёнках</b>. Рядом — та же сумма, разложенная по монетам.</p>
+      <p>Экономика сервера использует три монеты: <b>шестерёнку</b>, <b>коронку</b> и <b>солнышко</b>. Все цены на сайте — целые числа шестерёнок, рядом та же сумма в монетах.</p>
+      <p>Цена указана <b>за лот</b> — самую маленькую пачку из 1, 2, 4, 8, 16, 32 или 64 шт., которая стоит не меньше 10 шестерёнок. Например: 64 булыжника — 1 шест., 16 медных слитков — 10 шест., 1 алмаз — 12 шест.</p>
       <table class="coins" id="coin-table"></table>
     </div>
     <div class="card">
       <h2>Калькулятор</h2>
       <div class="calc">
-        <label>Сумма в шестерёнках <input id="calc-in" type="number" min="0" step="any" value="10"></label>
+        <label>Сумма в шестерёнках <input id="calc-in" type="number" min="0" step="1" value="100"></label>
         <div id="calc-out" class="calc-out"></div>
       </div>
     </div>
@@ -75,7 +76,7 @@
   <span id="src"></span>
 </footer>
 
-<script src="config.js?v=4"></script>
-<script src="app.js?v=4"></script>
+<script src="config.js?v=5"></script>
+<script src="app.js?v=5"></script>
 </body>
 </html>

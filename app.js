@@ -3,20 +3,23 @@
 const C = window.SN_CONFIG;
 const $ = s => document.querySelector(s);
 
-// ---- Монеты Create: Numismatics (значения в шпорах) ----
+// ---- Монеты Create: Numismatics (значения в шестерёнках) ----
+// Экономика сервера использует только шестерёнку, коронку и солнышко (решение JETIC, 3 декабря).
 const COINS = [
-  { id: 'sun',      ru: 'Солнышко',   val: 4096 },
-  { id: 'crown',    ru: 'Коронка',    val: 512 },
-  { id: 'cog',      ru: 'Шестерёнка', val: 64 },
-  { id: 'sprocket', ru: 'Звёздочка',  val: 16 },
-  { id: 'bevel',    ru: 'Фаска',      val: 8 },
-  { id: 'spur',     ru: 'Шпора',      val: 1 },
+  { id: 'sun',   ru: 'Солнышко',   val: 64 },
+  { id: 'crown', ru: 'Коронка',    val: 8 },
+  { id: 'cog',   ru: 'Шестерёнка', val: 1 },
 ];
-const COG = 64;
+// Лот: самая маленькая пачка из LOTS, которая стоит не меньше LOT_MIN шестерёнок; цена лота округляется до целых.
+const LOTS = [1, 2, 4, 8, 16, 32, 64], LOT_MIN = 10;
+function lotOf(price) {
+  const lot = LOTS.find(n => price * n >= LOT_MIN) || 64;
+  return { lot, cost: Math.max(1, Math.round(price * lot)) };
+}
 
 let ICONS = null, ROWS = [], VIEW = [], shown = 0;
 const PAGE = 120;
-const state = { q: '', mod: '', cat: '', sort: 'name', qty: 1, priced: true };
+const state = { q: '', mod: '', cat: '', sort: 'name', qty: 'lot', priced: true };
 
 // ---- CSV ----
 function parseCSV(text) {
@@ -46,6 +49,7 @@ function toRows(table) {
   const iName = col(x => x === 'Предмет'), iMod = col(x => x === 'Мод'), iCat = col(x => x === 'Категория');
   const iPrice = col(x => x.startsWith('Цена за 1')), iHow = col(x => x.startsWith('Как посчитано'));
   const iEn = col(x => x.startsWith('Название')), iId = col(x => x === 'ID');
+  const iLot = col(x => x.startsWith('Лот')), iLotCost = col(x => x.startsWith('Цена лота'));
   if (iName < 0 || iPrice < 0) throw new Error('В таблице нет столбцов «Предмет» / «Цена за 1»');
   return table.slice(1).filter(r => r.length > 1 && (r[iName] || r[iId])).map(r => ({
     name: (r[iName] || '').trim() || (r[iEn] || '').trim() || r[iId],
@@ -55,7 +59,14 @@ function toRows(table) {
     how: iHow >= 0 ? (r[iHow] || '').trim() : '',
     en: iEn >= 0 ? (r[iEn] || '').trim() : '',
     id: iId >= 0 ? (r[iId] || '').trim() : '',
-  })).map(r => (r.name = r.name.replace(/§./g, ''), r.en = r.en.replace(/§./g, ''), r)).map(r => (r.s = (r.name + ' ' + r.en + ' ' + r.id).toLowerCase(), r));
+    lot: iLot >= 0 ? num(r[iLot]) : null,
+    lotCost: iLotCost >= 0 ? num(r[iLotCost]) : null,
+  })).map(r => {
+    // лот и его цена берутся из таблицы; если столбцов нет — считаются по тем же правилам
+    if (r.price != null && !(r.lot > 0 && r.lotCost > 0)) Object.assign(r, (({ lot, cost }) => ({ lot, lotCost: cost }))(lotOf(r.price)));
+    if (r.price == null) r.lot = r.lotCost = null;
+    return r;
+  }).map(r => (r.name = r.name.replace(/§./g, ''), r.en = r.en.replace(/§./g, ''), r)).map(r => (r.s = (r.name + ' ' + r.en + ' ' + r.id).toLowerCase(), r));
 }
 
 async function loadData() {
@@ -81,17 +92,17 @@ const coinIcon = (c, size) => iconStyle('numismatics:' + c, size) || '';
 
 // ---- монеты ----
 function breakdown(cogs) {
-  let s = Math.round(cogs * COG);
+  let s = Math.round(cogs);
   const parts = [];
   for (const c of COINS) { const n = Math.floor(s / c.val); if (n) { parts.push([c, n]); s -= n * c.val; } }
   return parts;
 }
 function coinsHTML(cogs, size = 18) {
   const p = breakdown(cogs);
-  if (!p.length) return '<span class="coin">меньше 1 шпоры</span>';
+  if (!p.length) return '';
   return p.map(([c, n]) => `<span class="coin" title="${c.ru}"><i style="${coinIcon(c.id, size)}"></i>${n.toLocaleString('ru')}</span>`).join('');
 }
-const fmt = n => n >= 100 ? n.toLocaleString('ru', { maximumFractionDigits: 1 }) : n.toLocaleString('ru', { maximumFractionDigits: n < 1 ? 4 : 2 });
+const fmt = n => Math.round(n).toLocaleString('ru');
 
 // ---- фильтры ----
 const collator = new Intl.Collator('ru');
@@ -130,13 +141,16 @@ function esc(s) { return String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<':
 function rowEl(r) {
   const d = document.createElement('div'); d.className = 'row';
   const st = iconStyle(r.id);
-  const total = r.price == null ? null : r.price * state.qty;
+  // «Лот» — цена одного лота; «Стак» — 64 шт. = (64 / лот) лотов, всегда целое число шестерёнок
+  const stack = state.qty === '64';
+  const total = r.price == null ? null : stack ? r.lotCost * 64 / r.lot : r.lotCost;
+  const per = stack ? 64 : r.lot;
   d.innerHTML =
     `<div class="ico${st ? '' : ' none'}" style="${st || modIcon(r.mod)}"></div>
      <div class="name"><b title="${esc(r.name)}">${esc(r.name)}</b>
        <div class="meta"><span class="mtag"><i style="${modIcon(r.mod)}"></i>${esc(r.mod)}</span>${r.cat ? `<span>· ${esc(r.cat)}</span>` : ''}${r.en && r.en !== r.name ? `<span>· ${esc(r.en)}</span>` : ''}<code>${esc(r.id)}</code></div></div>
      <div class="price" title="${esc(r.how)}">${total == null ? '<span class="na">цена не задана</span>' :
-       `<div class="main">${fmt(total)} <small>шест.${state.qty > 1 ? ' за ' + state.qty : ''}</small></div><div class="coinsrow">${coinsHTML(total)}</div>`}</div>`;
+       `<div class="main">${fmt(total)} <small>шест. за ${per} шт.</small></div><div class="coinsrow">${coinsHTML(total)}</div>`}</div>`;
   return d;
 }
 
@@ -165,14 +179,14 @@ function saveHash() {
   const p = new URLSearchParams();
   for (const k of ['q', 'mod', 'cat']) if (state[k]) p.set(k, state[k]);
   if (state.sort !== 'name') p.set('sort', state.sort);
-  if (state.qty !== 1) p.set('qty', state.qty);
+  if (state.qty !== 'lot') p.set('qty', state.qty);
   if (!state.priced) p.set('all', '1');
   history.replaceState(null, '', '#/' + (p.toString() ? '?' + p : ''));
 }
 function readHash() {
   const p = new URLSearchParams((location.hash.split('?')[1]) || '');
   state.q = p.get('q') || ''; state.mod = p.get('mod') || ''; state.cat = p.get('cat') || '';
-  state.sort = p.get('sort') || 'name'; state.qty = Number(p.get('qty')) || 1; state.priced = !p.get('all');
+  state.sort = p.get('sort') || 'name'; state.qty = p.get('qty') === '64' ? '64' : 'lot'; state.priced = !p.get('all');
 }
 
 function route() {
@@ -183,8 +197,8 @@ function route() {
 }
 
 function coinPage() {
-  $('#coin-table').innerHTML = '<tr><th></th><th>Монета</th><th>В шпорах</th><th>В шестерёнках</th></tr>' +
-    COINS.map(c => `<tr><td><i style="${coinIcon(c.id, 28)}"></i></td><td>${c.ru}</td><td>${c.val.toLocaleString('ru')}</td><td>${fmt(c.val / COG)}</td></tr>`).join('');
+  $('#coin-table').innerHTML = '<tr><th></th><th>Монета</th><th>В шестерёнках</th></tr>' +
+    COINS.map(c => `<tr><td><i style="${coinIcon(c.id, 28)}"></i></td><td>${c.ru}</td><td>${c.val.toLocaleString('ru')}</td></tr>`).join('');
   const upd = () => { const v = num($('#calc-in').value) || 0; $('#calc-out').innerHTML = coinsHTML(v, 24); };
   $('#calc-in').addEventListener('input', upd); upd();
 }
@@ -192,7 +206,7 @@ function coinPage() {
 async function init() {
   route(); window.addEventListener('hashchange', route);
   readHash();
-  $('#q').value = state.q; $('#sort').value = state.sort; $('#qty').value = String(state.qty); $('#priced').checked = state.priced;
+  $('#q').value = state.q; $('#sort').value = state.sort; $('#qty').value = state.qty; $('#priced').checked = state.priced;
   try { ICONS = await (await fetch('icons/index.json')).json(); } catch (e) { ICONS = { items: {}, mods: {}, sheets: [], sizes: [] }; }
   coinPage();
   try { ROWS = await loadData(); }
@@ -202,7 +216,7 @@ async function init() {
   let t; $('#q').addEventListener('input', e => { clearTimeout(t); t = setTimeout(() => { state.q = e.target.value; applyFilters(); }, 150); });
   $('#cat').addEventListener('change', e => { state.cat = e.target.value; applyFilters(); });
   $('#sort').addEventListener('change', e => { state.sort = e.target.value; applyFilters(); });
-  $('#qty').addEventListener('change', e => { state.qty = Number(e.target.value); applyFilters(); });
+  $('#qty').addEventListener('change', e => { state.qty = e.target.value; applyFilters(); });
   $('#priced').addEventListener('change', e => { state.priced = e.target.checked; buildMods(); applyFilters(); });
   $('#mods').addEventListener('click', e => {
     const li = e.target.closest('li[data-mod]'); if (!li) return;
