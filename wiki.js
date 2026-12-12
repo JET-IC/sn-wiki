@@ -6,6 +6,12 @@ const wikiSections = [
     links: [['Цены предметов', './#/'], ['Монеты и калькулятор', './#/coins']],
     icon: '<ellipse cx="16" cy="8" rx="11" ry="4"/><path d="M5 8v16c0 5 22 5 22 0V8M5 16c0 5 22 5 22 0"/>'
   },
+  {
+    id: 'avatars', title: 'Загрузка аватаров', href: 'avatars.html',
+    summary: 'Подготовьте 3D-модель в Blockbench, соберите ZIP и примерьте аватар перед загрузкой.',
+    links: [['Структура ZIP', 'avatars.html#zip'], ['Лимиты', 'avatars.html#limits'], ['Ошибки загрузки', 'avatars.html#errors']],
+    icon: '<path d="M16 2 29 9v14l-13 7-13-7V9zM3 9l13 7 13-7M16 16v14"/>'
+  },
 ];
 
 const navigation = document.querySelector('.wiki-nav');
