@@ -31,13 +31,14 @@
       <a href="#textures"><span>05</span>Текстуры и свечение</a>
       <a href="#animations"><span>06</span>Анимации</a>
       <a href="#lua"><span>07</span>Lua и колесо действий</a>
+      <a href="#lua-animation"><span>07.1</span>Ошибка sn.animation</a>
       <a href="#sounds"><span>08</span>Звуки</a>
       <a href="#errors"><span>09</span>Если аватар не загружается</a>
   </nav>
   <article>
     <a class="back" href="./">← Справочник игрока</a>
     <h1>Как загрузить 3D-аватар</h1>
-    <p class="version">S&amp;N Avatars 0.6.1 · Minecraft 1.21.1 · NeoForge</p>
+    <p class="version">S&amp;N Avatars 0.6.2 · Minecraft 1.21.1 · NeoForge</p>
 <p>Для первого запуска достаточно <strong>одного файла <code>model.bbmodel</code> со встроенными PNG-текстурами в ZIP-архиве</strong>. Скрипты, анимации, звуки и обложка необязательны. Готовые аватары Figura могут потребовать адаптации.</p>
 <h2 id="start"><span>01</span> Быстрый старт</h2>
 <ol>
@@ -120,7 +121,7 @@
 <thead>
 <tr>
 <th>Что проверяется</th>
-<th>Предел для 0.6.1</th>
+<th>Предел для 0.6.2</th>
 </tr>
 </thead>
 <tbody>
@@ -213,7 +214,7 @@
 <ul>
 <li>До <strong>8 анимаций</strong> и <strong>768 ключевых кадров</strong> на всю модель. До 64 аниматоров в одном клипе. Длительность каждого от 0,001 до 60 секунд.</li>
 <li>Уникальные имена длиной 1–48 символов. Разрешены латинские буквы обоих регистров, цифры, точка, дефис и подчёркивание.</li>
-<li>Каналы — <code>position</code>, <code>rotation</code>, <code>scale</code>. Интерполяция — <code>linear</code>, <code>step</code>, <code>catmullrom</code>. Режимы — <code>once</code>, <code>hold</code>, <code>loop</code>.</li>
+<li>Каналы — <code>position</code>, <code>rotation</code>, <code>scale</code>. Интерполяция — <code>linear</code>, <code>step</code>, <code>catmullrom</code>. В BBModel допустимы режимы <code>once</code>, <code>hold</code>, <code>loop</code>. Для запуска через Lua действует <a href="#lua-animation">ограничение на повтор</a>.</li>
 <li>На ось допускаются числовые смещения от −64 до 64, повороты от −360° до 360°, масштаб от 0 до 4. Время ключа должно попадать внутрь клипа. В ключе допускаются одна или две точки данных.</li>
 <li><strong>Bézier не поддерживается.</strong> Преобразуйте кривые в копии проекта и проверьте плавность. При необходимости добавьте промежуточные ключи. Удалите дорожки эффектов и команды таймлайна. Формулы вместо чисел в координатах не поддерживаются.</li>
 </ul>
@@ -232,6 +233,40 @@ end
 <li>Для управляемых деталей и клипов используйте уникальные имена с префиксом <code>fx_</code>. Поддерживаются <code>sn.visible</code>, <code>sn.pos</code>, <code>sn.rot</code>, <code>sn.scale</code>, <code>sn.opacity</code>, <code>sn.animation</code>. Последняя команда запускает клип в цикле, пока условие истинно.</li>
 <li>Частицы — <code>smoke</code>, <code>flame</code>, <code>spark</code>, <code>cloud</code>. Например, внутри <code>events.tick()</code> можно вызвать <code>sn.particle(&quot;smoke&quot;, &quot;mouth&quot;)</code>.</li>
 <li>Исходный файл до 128 КиБ. Парсер дополнительно ограничивает текст 8 192 символами, 384 токенами и 16 вызовами эффектов в коде. Циклы и загрузка дополнительных Lua-модулей не поддерживаются.</li>
+</ul>
+<h2 id="lua-animation"><span>07.1</span> Почему ZIP с <code>sn.animation</code> не загружается</h2>
+<p><strong>Каждая анимация, которую запускает <code>sn.animation()</code>, должна начинаться с <code>fx_</code>.</strong> Проверьте и имя клипа в Blockbench, и первый аргумент команды в <code>script.lua</code>. Они должны совпадать с учётом регистра.</p>
+<blockquote><p>Даже одна строка <code>sn.animation("open", sn.action(2))</code> приводит к отказу всего архива. Проверка выполняется до нажатия кнопок, включая вызовы внутри условий.</p></blockquote>
+<p>В одном из проверенных архивов загрузчик сообщил <code>Unsupported S&amp;N Lua at token 58</code>. Число указывает на позицию в разобранном скрипте. Это не номер строки. В другом скрипте число может отличаться. Интерфейс игры может показать лишь общую ошибку ZIP.</p>
+<h3>Как исправить имена</h3>
+<ol>
+<li>Сохраните копию проекта. В Blockbench откройте список анимаций и переименуйте нужные клипы. Сохраните изменения в <code>.bbmodel</code>.</li>
+<li>В <code>script.lua</code> найдите все вызовы <code>sn.animation(</code>. Замените имена в кавычках по тому же правилу. Сохраните номера кнопок и условия, включая <code>not</code>.</li>
+<li>Соберите ZIP заново. В корне должны лежать обновлённая модель <code>.bbmodel</code> и <code>script.lua</code>. Проверьте <a href="#zip">правила упаковки</a>.</li>
+</ol>
+<div class="table-wrap"><table>
+<thead><tr><th>Было в проекте</th><th>Новое имя клипа</th><th>Вызов в Lua после правки</th></tr></thead>
+<tbody>
+<tr><td><code>open</code></td><td><code>fx_open</code></td><td><code>sn.animation("fx_open", sn.action(2))</code></td></tr>
+<tr><td><code>close</code></td><td><code>fx_close</code></td><td><code>sn.animation("fx_close", not sn.action(2))</code></td></tr>
+<tr><td><code>gun</code></td><td><code>fx_gun</code></td><td><code>sn.animation("fx_gun", sn.action(3))</code></td></tr>
+<tr><td><code>gun2</code></td><td><code>fx_gun2</code></td><td><code>sn.animation("fx_gun2", not sn.action(3))</code></td></tr>
+</tbody></table></div>
+<p>Это пример замены имён в существующем скрипте. Названия <code>fx_sitting</code> и <code>fx_antena</code> уже подходят. Базовые <code>idle</code> и <code>walk</code>, а также <code>mask-up</code> и <code>mask-down</code> оставьте как есть, если ими управляет сам мод.</p>
+<h3>Минимальный скрипт для проверки</h3>
+<p>Если в вашей модели есть клип <code>fx_sitting</code>, временно замените содержимое <code>script.lua</code> этим примером. В файле должна остаться одна функция <code>events.tick()</code>.</p>
+<pre><code class="language-lua">sn.button(1, "Сесть", "switch", "Стоя", "Сидя")
+
+function events.tick()
+    sn.animation("fx_sitting", sn.action(1))
+end
+</code></pre>
+<p>Примените аватар, перейдите к виду от третьего лица и выполните <code>/snavatar action 1</code>. Повторите команду, чтобы выключить действие. В примерочной персонаж остаётся неподвижным.</p>
+<h3>Если ZIP принят, но действие выглядит неправильно</h3>
+<ul>
+<li><strong>Кнопка есть, движения нет.</strong> Если исправить только Lua, скрипт может пройти проверку, но мод не найдёт клип. Сверьте название в сохранённой модели и скрипте. Проверьте, что управляете нужным слотом.</li>
+<li><strong>Деталь скрыта.</strong> Проверьте видимость самой детали и её родительских групп в Blockbench. Для управляемой группы <code>fx_visor</code> можно использовать <code>sn.visible("fx_visor", sn.action(1))</code> внутри <code>events.tick()</code>. Имя группы и имя анимации задаются отдельно.</li>
+<li><strong>Движение повторяется.</strong> В 0.6.2 команда <code>sn.animation</code> зацикливает клип, пока условие истинно, даже если в Blockbench выбран <code>hold</code> или <code>once</code>. При <code>not sn.action(2)</code> обратный клип будет повторяться всё время, пока кнопка выключена. Переименование решает только проблему загрузки. Для простого переключения видимости используйте <code>sn.visible</code>. Однократный переход с удержанием последнего кадра <code>sn.animation</code> пока не поддерживает.</li>
 </ul>
 <h2 id="sounds"><span>08</span> Звуки</h2>
 <p>Используйте до <strong>4 файлов WAV</strong>. Для каждого выберите моно, PCM 16 бит, 22 050 Гц, не более 2 секунд. Экспортируйте простой WAV без дополнительных блоков метаданных. Переименование OGG в WAV не меняет формат. Файл OGG с допустимым именем может пройти проверку ZIP, но <code>sn.sound</code> его не воспроизведёт.</p>
@@ -263,7 +298,7 @@ end
 </tr>
 <tr>
 <td>Без Lua всё работает</td>
-<td>Начните с примера выше. Возвращайте команды по одной. Проверьте имена групп, слоты кнопок и формат WAV.</td>
+<td>Проверьте <a href="#lua-animation">префикс <code>fx_</code> в вызовах <code>sn.animation</code></a>. Верните команды по одной. Проверьте имена групп, слоты кнопок и формат WAV.</td>
 </tr>
 <tr>
 <td>В примерочной персонаж неподвижен</td>
