@@ -114,3 +114,5 @@ table.coins i{width:28px;height:28px;display:inline-block;vertical-align:middle;
  .calc input{max-width:100%}
  .calc label{flex-wrap:wrap}
 }
+@media(max-width:860px){.content{width:100%}.controls select{max-width:100%}.coinsrow{flex-wrap:wrap}.row{grid-template-columns:36px minmax(0,1fr)}}
+.row code{overflow-wrap:anywhere;white-space:normal}
