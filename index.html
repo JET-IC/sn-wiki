@@ -3,29 +3,34 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>States &amp; Nations — экономика</title>
-<meta name="description" content="Цены всех предметов сборки States & Nations в шестерёнках и монетах Create: Numismatics">
+<title>States &amp; Nations Wiki</title>
+<meta name="description" content="Вики States &amp; Nations. Руководства для игроков и справочник игровых механик.">
 <link rel="icon" href="img/favicon.png">
-<link rel="stylesheet" href="style.css?v=5">
+<link rel="stylesheet" href="style.css?v=6">
 </head>
-<body>
+<body data-section="home">
 <header class="top">
-  <div class="brand">
+  <a class="brand" href="./">
     <img class="logo" src="img/logo.webp" alt="" width="56" height="56">
     <div>
       <h1><img class="word" src="img/full-logo.webp" alt="States &amp; Nations"></h1>
-      <p class="sub">Вики по экономике · цены в монетах Create: Numismatics</p>
+      <p class="sub">Вики проекта</p>
     </div>
-  </div>
-  <nav class="tabs">
-    <a href="#/" data-page="prices" class="active">Цены</a>
-    <a href="#/coins" data-page="coins">Монеты</a>
-  </nav>
+  </a>
+  <nav class="wiki-nav" aria-label="Разделы вики"></nav>
 </header>
 
 <main>
+  <section id="home">
+    <h2>Справочник игрока</h2>
+    <div id="directory"></div>
+  </section>
+  <nav class="tabs hidden" aria-label="Экономика">
+    <a href="#/" data-page="prices">Цены</a>
+    <a href="#/coins" data-page="coins">Монеты и калькулятор</a>
+  </nav>
   <!-- ЦЕНЫ -->
-  <section id="page-prices" class="page">
+  <section id="page-prices" class="page hidden">
     <aside class="side">
       <div class="side-head">Моды</div>
       <ul id="mods" class="mods"></ul>
@@ -71,12 +76,13 @@
   </section>
 </main>
 
-<footer class="foot">
+<footer class="foot hidden">
   Цены обновляются автоматически.
   <span id="src"></span>
 </footer>
 
+<script src="wiki.js?v=1"></script>
 <script src="config.js?v=5"></script>
-<script src="app.js?v=5"></script>
+<script src="app.js?v=6"></script>
 </body>
 </html>

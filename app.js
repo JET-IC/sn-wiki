@@ -189,11 +189,28 @@ function readHash() {
   state.sort = p.get('sort') || 'name'; state.qty = p.get('qty') === '64' ? '64' : 'lot'; state.priced = !p.get('all');
 }
 
+let started = false;
 function route() {
+  const economy = location.hash.startsWith('#/');
   const coins = location.hash.startsWith('#/coins');
+  $('#home').classList.toggle('hidden', economy);
+  $('.tabs').classList.toggle('hidden', !economy);
+  $('.foot').classList.toggle('hidden', !economy);
   $('#page-coins').classList.toggle('hidden', !coins);
-  $('#page-prices').classList.toggle('hidden', coins);
-  document.querySelectorAll('.tabs a').forEach(a => a.classList.toggle('active', (a.dataset.page === 'coins') === coins));
+  $('#page-prices').classList.toggle('hidden', !economy || coins);
+  highlightSection(economy ? 'economy' : 'home');
+  document.title = (coins ? 'Монеты' : economy ? 'Цены' : 'Главная') + ' · States & Nations Wiki';
+  document.querySelectorAll('.tabs a').forEach(a => {
+    const active = (a.dataset.page === 'coins') === coins;
+    a.classList.toggle('active', active);
+    if (active) a.setAttribute('aria-current', 'page');
+    else a.removeAttribute('aria-current');
+  });
+  if (economy && !started) {
+    started = true;
+    init();
+  }
+  window.scrollTo(0, 0);
 }
 
 function coinPage() {
@@ -204,7 +221,6 @@ function coinPage() {
 }
 
 async function init() {
-  route(); window.addEventListener('hashchange', route);
   readHash();
   $('#q').value = state.q; $('#sort').value = state.sort; $('#qty').value = state.qty; $('#priced').checked = state.priced;
   try { ICONS = await (await fetch('icons/index.json')).json(); } catch (e) { ICONS = { items: {}, mods: {}, sheets: [], sizes: [] }; }
@@ -225,5 +241,6 @@ async function init() {
   });
   new IntersectionObserver(es => { if (es[0].isIntersecting && shown < VIEW.length) renderMore(); }, { rootMargin: '600px' }).observe($('#more'));
 }
-init();
+window.addEventListener('hashchange', route);
+route();
 })();
